@@ -14,6 +14,14 @@ const APP_DIR = path.join(process.cwd(), "app");
 // Segments that should never appear in the public sitemap.
 const EXCLUDED_SEGMENTS = ["lab", "_not-found", "_global-error", "api", "sitemaps"];
 
+// Exact routes that only redirect elsewhere (permanentRedirect). Listing them in
+// the sitemap wastes crawl budget; the destination URL is already listed.
+const REDIRECT_ONLY_ROUTES = new Set([
+	"/pr",
+	"/trust",
+	"/blog/reduce-rework-computer-vision",
+]);
+
 // True dynamic route folders in the app directory. These are expanded
 // manually from their data sources so the sitemap lists real URLs only.
 const DYNAMIC_SLUG_FOLDER = /\[[^\]]+\]/;
@@ -89,6 +97,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 	const dynamicRoutes = getDynamicRoutes();
 
 	const allRoutes = Array.from(new Set([...staticRoutes, ...dynamicRoutes]))
+		.filter((route) => !REDIRECT_ONLY_ROUTES.has(route))
 		.filter((route) => !EXCLUDED_SEGMENTS.some((seg) => route === `/${seg}` || route.startsWith(`/${seg}/`)))
 		.sort();
 

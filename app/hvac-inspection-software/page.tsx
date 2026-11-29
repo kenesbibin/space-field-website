@@ -5,7 +5,7 @@ import HvacPlumbingSection from "@/components/HvacPlumbingSection";
 import Features from "@/components/Features";
 
 export const metadata: Metadata = {
-  title: "HVAC Inspection Software | Digital Service Forms & Asset History",
+  title: "HVAC Inspection Software",
   description: "AI-powered HVAC inspection software. Track asset history, streamline service calls, and eliminate paper forms for heating and cooling systems.",
   alternates: {
     canonical: "https://spacecapture.ai/hvac-inspection-software",
@@ -16,7 +16,10 @@ const HvacPage = () => {
   return (
     <div className="min-h-screen bg-white">
       <main>
-        <HvacPlumbingSection />
+        <HvacPlumbingSection
+          headingLead="HVAC Inspection Software"
+          headingAccent="Digital Forms & Asset History"
+        />
         
         <div className="bg-slate-50 py-24">
              <div className="container mx-auto px-4 max-w-4xl text-center mb-16">

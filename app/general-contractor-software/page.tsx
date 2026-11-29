@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'General Contractor Software | Software for GCs',
+  title: 'Software for General Contractors',
   description:
     'All-in-one software for general contractors. Project management, field inspections, subcontractor coordination, safety, and AI defect detection in one mobile-first platform.',
   keywords: [

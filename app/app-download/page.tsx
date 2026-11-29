@@ -5,7 +5,7 @@ import Link from 'next/link';
 import WhatsAppButton from '@/components/WhatsappButton'; // Importing the floating button component if needed globally, but adding inline for specific CTA
 
 export const metadata: Metadata = {
-  title: 'Download SpaceCapture | Field Operations App',
+  title: 'Download the Field Operations App',
   description: 'Download the SpaceCapture mobile app for iOS and Android. Manage offline forms, capture photos, and sync field data in real-time.',
   alternates: {
     canonical: 'https://spacecapture.ai/app-download',

@@ -38,8 +38,8 @@ const AiDetectionSection = () => {
               </div>
               
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight mb-6">
-                Upload for <br/>
-                <span className="bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent">AI Detection</span>
+                Upload a Photo for <br/>
+                <span className="bg-gradient-to-r from-purple-600 to-indigo-600 bg-clip-text text-transparent">AI Defect Detection</span>
               </h1>
               
               <p className="text-lg text-slate-600 leading-relaxed mb-8">

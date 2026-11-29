@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Building Inspection Software & App | Structural Inspection Tools',
+  title: 'Building Inspection Software & App',
   description:
     'Mobile building inspection software for structural, facade, and commercial building inspections. Digital checklists, photo evidence, and instant reports for inspectors, engineers, and facility teams.',
   keywords: [

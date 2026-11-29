@@ -9,7 +9,7 @@ import Link from 'next/link';
 
 
 export const metadata: Metadata = {
-  title: 'Field Service Management Software: Complete Guide | SpaceCapture',
+  title: 'Field Service Management Software Guide',
   description: 'The complete guide to Field Service Management Software. Learn how to streamline dispatching, automate work orders, and reduce downtime.',
   keywords: ['Field Service Management Software', 'FSM Guide', 'Construction Dispatch', 'Work Order Automation'],
   alternates: {

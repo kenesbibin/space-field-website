@@ -2,9 +2,10 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { BlogPostLayout } from '@/components/blog/BlogPostLayout';
 import CallToAction from '@/components/CallToAction';
+import { PracticalWorkflowExtension } from '@/components/blog/PracticalWorkflowExtension';
 
 export const metadata: Metadata = {
-  title: 'AI-Powered Safety Compliance for Subcontractors in Construction | SpaceCapture',
+  title: 'AI Safety Compliance for Subcontractors',
   description: 'Learn how AI automates PPE verification, certification checks, and daily safety audits to ensure consistent compliance across all trades—protecting workers, reducing liability, and building a true safety culture.',
   alternates: {
     canonical: 'https://spacecapture.ai/blog/subcontractor-safety-ai',
@@ -178,6 +179,21 @@ export default function ArticlePage() {
           <p className="text-lg mb-8">
             SpaceCapture’s AI-powered safety tools ensure compliance across every trade—protecting your people, your projects, and your reputation. Move from reactive to proactive safety today.
           </p>
+
+          <PracticalWorkflowExtension
+            topic="Responsible AI Support for Subcontractor Safety"
+            intro="Safety technology should help workers and supervisors identify hazards and take action, not turn a computer-vision result into an automatic judgment about a person. A responsible workflow defines what is captured, who reviews an alert and how workers can correct missing context."
+            steps={[
+              { title: 'Select a narrow safety use case', detail: 'Start with an observable condition, such as a blocked access route or a required PPE item, that the team has already defined in its safety plan.' },
+              { title: 'Explain capture and use', detail: 'Tell crews where images may be collected, how records are used, who may see them and how long they remain available.' },
+              { title: 'Review alerts with context', detail: 'A trained safety lead checks the image, task, location and applicable rule before deciding whether an intervention is needed.' },
+              { title: 'Respond and document', detail: 'Address an immediate hazard through site procedures, record the action and provide a route for the worker or subcontractor to add context.' },
+              { title: 'Audit the process', detail: 'Review missed detections, false alerts and uneven performance across conditions before expanding the tool to other workflows.' },
+            ]}
+            limitations="Images can be incomplete, obstructed or misleading. A model may not recognize every PPE type, site rule or unusual condition. Automated monitoring can raise privacy, labor and fairness concerns; consult safety, legal and worker representatives and never rely on an AI flag as the sole basis for discipline or a safety determination."
+            checklist={['Use the site safety plan as the governing standard.', 'Keep a qualified person responsible for review.', 'Provide worker notice and a correction process.', 'Limit capture and access to the stated safety purpose.', 'Test performance across lighting, equipment and site conditions.']}
+            fieldNotes="Include subcontractor foremen and worker representatives when designing the review process. They can identify equipment variations, local work practices and capture conditions that a central team may not understand. Agree who receives an alert, how quickly it should be reviewed and how a worker can add context. Periodically check whether alerts are distributed consistently across trades and shifts, and revise the workflow if the tool creates distraction or unnecessary reporting."
+          />
 
         </div>
       </BlogPostLayout>

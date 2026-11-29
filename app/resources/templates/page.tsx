@@ -1,4 +1,14 @@
 import React from 'react';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Free AI Field Inspection App & Templates',
+  description:
+    'Start with the free SpaceCapture Starter plan: field inspection templates, AI defect detection modules and mobile apps for iOS, Android and web.',
+  alternates: {
+    canonical: 'https://spacecapture.ai/resources/templates',
+  },
+};
 
 import CallToAction from '@/components/CallToAction';
 import { ScanFace, FileText, Smartphone, Tablet, Monitor, Zap, ExternalLink, Bot, BrainCircuit, ShieldAlert, Sparkles } from 'lucide-react';

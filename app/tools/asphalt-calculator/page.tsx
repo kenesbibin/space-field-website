@@ -5,7 +5,7 @@ import CallToAction from '@/components/CallToAction';
 import RelatedTools from '@/components/tools/RelatedTools';
 
 export const metadata: Metadata = {
-    title: 'Free Asphalt Calculator | Estimate Hot Mix Asphalt Tonnage',
+    title: 'Free Asphalt Calculator',
     description: 'Calculate how much asphalt you need for your driveway or parking lot. Accurate estimates for tons and cubic yards including compaction factors.',
     keywords: ['asphalt calculator', 'blacktop calculator', 'paving estimator', 'asphalt tonnage calculator', 'hot mix asphalt calculator'],
     alternates: {

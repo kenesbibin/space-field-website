@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Plumbing Inspection Software | AI-Powered Plumbing Site Inspections',
+  title: 'Plumbing Inspection Software',
   description: 'AI-powered plumbing inspection software for contractors. Document pipe installations, pressure tests, and code compliance with photos and automated reports.',
   keywords: ['plumbing inspection software', 'plumbing inspection app', 'plumbing contractor software'],
   alternates: {

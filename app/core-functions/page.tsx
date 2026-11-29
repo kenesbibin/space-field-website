@@ -5,7 +5,7 @@ import type { Metadata } from 'next';
 
 
 export const metadata: Metadata = {
-  title: 'Core Functions & Features | SpaceCapture',
+  title: 'Core Functions & Features',
   description: 'Explore the core capabilities of SpaceCapture: Visual Form Builder, Dynamic User Profiles, Engagement Flows, Access Control, and Deep Insights.',
   keywords: ['field data app', 'form builder', 'user profiles', 'workflow automation', 'access control', 'analytics', 'SpaceCapture'],
   alternates: {

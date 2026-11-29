@@ -14,7 +14,7 @@ import {
 import { AlertTriangle, Link2, Eye } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Construction Management Software | SpaceCapture',
+  title: 'Construction Management Software',
   description:
     'The complete construction management software for residential, commercial, and civil projects. Manage field inspections, project tracking, daily reports, and team collaboration in one mobile-first platform.',
   keywords: [
@@ -70,6 +70,16 @@ const faqs = [
     question: 'How long does it take to set up SpaceCapture?',
     answer:
       'Most teams are up and running within 5 minutes. Download the mobile app, create a project, and run your first inspection. No training or onboarding required.',
+  },
+  {
+    question: 'How should a team roll out construction management software?',
+    answer:
+      'Choose one project and one repeatable workflow first. Agree on the form, required evidence, review owner and follow-up status, then test the process with the people who capture and review the work before expanding to other teams.',
+  },
+  {
+    question: 'What should project managers review during a field-to-office handoff?',
+    answer:
+      'Review the observation, its photos or notes, location, status, assigned owner and next step. A consistent record helps a project manager distinguish an item that is newly reported from one that has been reviewed or closed.',
   },
 ];
 
@@ -237,6 +247,62 @@ export default function Page() {
           </a>
         </li>
       </ul>
+
+      <section className="my-12 rounded-2xl border border-slate-200 bg-white p-8">
+        <h2 className="!mt-0">A Practical Project-Control Cycle</h2>
+        <p>
+          Construction management connects decisions made in the office with work happening across a changing site. A useful operating cycle makes the information flow visible: plan the activity, record what happened, review exceptions, assign follow-up and keep the closeout record with the project.
+        </p>
+        <h3>Before work begins: agree on the record</h3>
+        <p>
+          Set up the inspection or report template before the site walk. Decide which fields are required, when a photo is needed, who can approve a submission and how teams will identify the project area or asset. Consistent setup makes entries easier to compare later.
+        </p>
+        <h3>During work: capture once, with context</h3>
+        <p>
+          Field staff record the observation where it occurs and attach evidence at the same time. If the device is offline, capture can continue and sync when connectivity returns. This avoids relying on memory to reconstruct the event after the crew leaves the site.
+        </p>
+        <h3>After submission: review, assign and track</h3>
+        <p>
+          A supervisor reviews new items, confirms their status and routes necessary follow-up to the right role. The team can then see what is waiting for review, what is assigned and what needs another inspection. Keep project policy as the source for acceptance and closure decisions.
+        </p>
+        <h3>At closeout: retain the evidence trail</h3>
+        <p>
+          Reports and inspection records provide a history of what was observed and how it was handled. Organize exports and access around the project's retention and client requirements. For related capabilities, see <a href="/reports" className="text-indigo-600 underline">field reporting</a>, <a href="/offline-field-inspection-app" className="text-indigo-600 underline">offline capture</a> and <a href="/access-control" className="text-indigo-600 underline">role-based access</a>.
+        </p>
+      </section>
+
+      <section className="my-12 rounded-2xl bg-slate-50 border border-slate-200 p-8">
+        <p className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Illustrative example</p>
+        <h2 className="!mt-0">A Worked Example: Coordinating a Quality Walk</h2>
+        <p>
+          This example illustrates how project roles can use a shared inspection record. It is not a customer case study and contains no measured outcome.
+        </p>
+        <ol className="list-decimal pl-6 space-y-3 mt-4 marker:text-indigo-600 marker:font-bold">
+          <li><strong>Set the scope:</strong> The project manager chooses the area and checklist, then assigns an inspector and reviewer.</li>
+          <li><strong>Record the walk:</strong> The inspector captures findings, locations, notes and photos on a mobile device. Offline capture supports work in areas without a reliable connection.</li>
+          <li><strong>Review incoming items:</strong> The reviewer checks the evidence and status, requests clarification if needed and identifies items that need corrective work.</li>
+          <li><strong>Coordinate ownership:</strong> The confirmed item is routed to the responsible role. The team can see which work is waiting, in progress or ready for another inspection.</li>
+          <li><strong>Close with evidence:</strong> The follow-up inspection records the current condition and retains the history for project review and closeout.</li>
+        </ol>
+      </section>
+
+      <section className="my-12">
+        <h2>Roll Out Around the People Doing the Work</h2>
+        <p>
+          A project-control process is only useful if field and office roles can follow it. Before a rollout, name a process owner, choose a small set of required fields and explain how a finding moves from capture to review and closeout. Keep initial forms focused on decisions the team actually makes; add fields only when they help identify, route or verify work.
+        </p>
+        <h3>Give each role a clear action</h3>
+        <p>
+          Inspectors need a quick way to capture the observation and supporting evidence. Supervisors need enough context to validate and route the item. Project managers need a view of status and unresolved work. Administrators need to manage forms, access and exports. Role-based access can help organize those responsibilities; the project should still define who approves each action.
+        </p>
+        <h3>Make the record usable on site</h3>
+        <p>
+          Test the workflow on a phone, with the crew&apos;s normal connectivity and the site&apos;s real inspection conditions. Confirm how offline work syncs, how a user finds an asset or location and how the team will handle a submission that needs correction. This surfaces practical gaps before the workflow is used across more projects.
+        </p>
+        <p>
+          For the capture layer, see <a href="/field-inspection-software" className="text-indigo-600 underline">field inspection software</a>. For a narrower quality workflow, review <a href="/construction-inspection-software" className="text-indigo-600 underline">construction inspection software</a> and the <a href="/sample-inspection-reports" className="text-indigo-600 underline">sample inspection reports</a>.
+        </p>
+      </section>
 
       <ComparisonTable
         title="Why Construction Teams Choose SpaceCapture"

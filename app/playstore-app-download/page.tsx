@@ -15,7 +15,7 @@ import WhatsAppButton from "@/components/WhatsappButton";
 
 export const metadata: Metadata = {
   title:
-    "SpaceCapture App – Available on Google Play | Android Field Operations App",
+    "SpaceCapture App for Android",
   description:
     "SpaceCapture is available on Google Play Store. Download the Android field operations app with offline inspections, AI camera, and real-time data sync.",
   keywords: [

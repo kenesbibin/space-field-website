@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Electrical Inspection Software | AI-Powered Electrical Site Inspections',
+  title: 'Electrical Inspection Software',
   description: 'AI-powered electrical inspection software for contractors and inspectors. Automate panel inspections, wiring assessments, and code compliance checks from any mobile device.',
   keywords: ['electrical inspection software', 'electrical inspection app', 'electrical contractor software', 'panel inspection app'],
   alternates: {

@@ -6,7 +6,7 @@ import { Activity, Radio, BarChart3, ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 
 export const metadata: Metadata = {
-  title: 'Real-Time Construction Monitoring & Site Management | SpaceCapture',
+  title: 'Real-Time Construction Monitoring',
   description: 'Gain instant visibility into your jobsites with Real-Time Construction Monitoring. Track progress live, automate daily reports, and manage sites remotely.',
   keywords: ['Real Time Construction Monitoring', 'Construction Site Management', 'Remote Site Monitoring', 'Construction Progress Tracking'],
   alternates: {

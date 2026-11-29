@@ -4,8 +4,8 @@ import { PersonaTemplate } from '@/components/templates/PersonaTemplate';
 import { PERSONAS_DATA } from '@/lib/seo-data';
 
 export const metadata: Metadata = {
-  title: 'Construction Software for General Contractors | SpaceCapture',
-  description: 'Manage field operations, subcontractors, and safety compliance in one app.',
+  title: 'Construction Software for General Contractors',
+  description: 'Construction software for general contractors to coordinate field teams, subcontractor work, safety records and project closeout in one app.',
   alternates: {
     canonical: 'https://spacecapture.ai/who-we-serve/general-contractors',
   },

@@ -12,7 +12,7 @@ import {
 
 // SEO Metadata
 export const metadata: Metadata = {
-  title: 'Developer Integrations & AI Agents | SpaceCapture',
+  title: 'Developer Integrations & AI Agents',
   description: 'Extend SpaceCapture with powerful developer tools. Connect field data to your stack via Webhooks, APIs, and autonomous AI Agent integrations.',
   keywords: ['webhooks', 'api integration', 'ai agents', 'field data automation', 'developer tools', 'SpaceCapture'],
   alternates: {

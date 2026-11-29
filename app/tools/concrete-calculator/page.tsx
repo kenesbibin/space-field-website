@@ -5,7 +5,7 @@ import CallToAction from '@/components/CallToAction';
 import RelatedTools from '@/components/tools/RelatedTools';
 
 export const metadata: Metadata = {
-    title: 'Free Concrete Calculator | Slab, Footing & Bag Estimator',
+    title: 'Free Concrete Calculator',
     description: 'Calculate concrete volume in cubic yards and estimate the number of 80lb or 60lb premix bags needed for your project.',
     keywords: ['concrete calculator', 'cubic yards calculator', 'concrete bag estimator', 'cement calculator', 'slab calculator', 'quikrete calculator'],
     alternates: {

@@ -5,7 +5,7 @@ import { ArrowRight, Scale } from 'lucide-react';
 import CallToAction from '@/components/CallToAction';
 
 export const metadata: Metadata = {
-  title: 'SpaceCapture vs Competitors | Field Software Comparison Hub',
+  title: 'Compare Field Inspection Software',
   description: 'Compare SpaceCapture side-by-side with Raken, PlanRadar, OpenSpace, and SafetyCulture. See which field inspection platform fits your workflow.',
   alternates: {
     canonical: 'https://spacecapture.ai/compare',

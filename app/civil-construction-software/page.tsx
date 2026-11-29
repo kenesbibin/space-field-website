@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Civil Construction Software for Infrastructure & Heavy Civil',
+  title: 'Civil Construction Software for Heavy Civil',
   description:
     'Field software for civil construction, heavy civil, and infrastructure projects. Road, bridge, and utility inspections with offline mobile capture, AI defect detection, and audit-ready reports.',
   keywords: [

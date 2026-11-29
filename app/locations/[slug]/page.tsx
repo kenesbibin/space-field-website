@@ -282,6 +282,66 @@ export default async function LocationPage({ params }: Props) {
         </div>
       </section>
 
+      {/* Local Workflow Planning Guide */}
+      <section className="py-20 bg-white border-t border-slate-100">
+        <div className="container mx-auto max-w-4xl px-4">
+          <p className="text-sm font-bold uppercase tracking-wider text-indigo-700">
+            Local workflow guide · {regionLabel}
+          </p>
+          <h2 className="mt-2 text-3xl font-bold text-slate-900">
+            Planning a Field Inspection in {location.city}
+          </h2>
+          <p className="mt-4 leading-relaxed text-slate-600">
+            Inspection needs vary by asset, project type and local requirements. Start each visit by identifying the site, the work area and the purpose of the inspection. Teams in {regionLabel} can use this page's local references as a planning prompt, then confirm the current checklist and acceptance criteria with the project owner and relevant local authority. This information is general workflow guidance, not legal or engineering advice.
+          </p>
+          <ol className="mt-7 space-y-4 list-decimal pl-6 marker:font-bold marker:text-indigo-700">
+            <li className="pl-1 text-slate-700">
+              <strong>Set the scope:</strong> Identify the {location.city} site, the assets or areas to inspect, the responsible inspector and the project procedure that governs the visit.
+            </li>
+            <li className="pl-1 text-slate-700">
+              <strong>Choose relevant checks:</strong> Review local compliance references and industry considerations listed above. Apply only those that fit the asset, permit, contract and inspection purpose.
+            </li>
+            <li className="pl-1 text-slate-700">
+              <strong>Capture evidence:</strong> Record the location, observation, date and useful photos. Note inaccessible areas, weather or visibility conditions that limit what the inspector could verify.
+            </li>
+            <li className="pl-1 text-slate-700">
+              <strong>Review and route:</strong> Have the authorized reviewer confirm the observation against the project's criteria, assign follow-up when required and document the next step.
+            </li>
+            <li className="pl-1 text-slate-700">
+              <strong>Keep the history:</strong> Retain the original capture and later review or closeout records according to the organization's retention and privacy policies.
+            </li>
+          </ol>
+          <div className="mt-8 rounded-xl border border-slate-200 bg-slate-50 p-6">
+            <h3 className="text-xl font-bold text-slate-900">Local topics to review in {location.city}</h3>
+            <p className="mt-2 leading-relaxed text-slate-600">
+              The following page details provide starting points for a project discussion. They do not establish which rule applies to a particular site or confirm that a project is compliant.
+            </p>
+            <ul className="mt-4 space-y-3">
+              {location.compliance?.slice(0, 3).map((item) => (
+                <li key={item.name} className="text-slate-700">
+                  <strong>{item.name}:</strong> {item.description} Confirm applicability and current requirements with the responsible professional or authority.
+                </li>
+              ))}
+              {location.industryCallouts?.slice(0, 3).map((item) => (
+                <li key={item.name} className="text-slate-700">
+                  <strong>{item.name}:</strong> {item.description} Define the inspection area and evidence needed for the specific project.
+                </li>
+              ))}
+            </ul>
+            {(!location.compliance?.length && !location.industryCallouts?.length) && (
+              <ul className="mt-4 space-y-2 list-disc pl-5 text-slate-700">
+                {location.features.slice(0, 3).map((feature) => (
+                  <li key={feature.title}><strong>{feature.title}:</strong> {feature.description}</li>
+                ))}
+              </ul>
+            )}
+          </div>
+          <p className="mt-6 leading-relaxed text-slate-600">
+            For a general field-capture process, review the <Link href="/field-inspection-software" className="text-indigo-700 underline">field inspection workflow</Link>. See <Link href="/sample-inspection-reports" className="text-indigo-700 underline">sample inspection reports</Link> for an example of how observations and evidence may be organized.
+          </p>
+        </div>
+      </section>
+
       {/* Related solutions */}
       <section className="py-20 bg-slate-50 border-t border-slate-200">
         <div className="container mx-auto px-4 max-w-6xl text-center">

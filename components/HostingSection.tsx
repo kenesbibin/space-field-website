@@ -36,10 +36,10 @@ const HostingSection = () => {
                  <span className="text-sm font-bold text-indigo-700 uppercase tracking-wider">Deployment</span>
               </div>
               
-              <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight mb-6">
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight mb-6">
                 Flexible Hosting <br/>
                 <span className="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">Your Way</span>
-              </h2>
+              </h1>
               
               <p className="text-lg text-slate-600 leading-relaxed mb-8">
                 SpaceCapture offers the most flexible hosting options in the market. Whether you need the speed of our global SaaS cloud, the isolation of a private instance, or total control via on-premise deployment—we've got you covered.

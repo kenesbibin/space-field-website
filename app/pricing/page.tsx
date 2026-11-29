@@ -2,6 +2,8 @@ import React from 'react';
 import type { Metadata } from 'next';
 import CallToAction from '@/components/CallToAction';
 import { Check, MessageSquare, ArrowRight } from 'lucide-react';
+import StructuredData from '@/components/seo/StructuredData';
+import { getFaqSchema } from '@/components/seo/FaqSchema';
 
 export const metadata: Metadata = {
   title: 'Pricing — Free Starter & Enterprise Plans',
@@ -40,6 +42,34 @@ const pricingSchema = {
       },
     },
   ],
+};
+
+const pricingFaqs = [
+    {
+        question: 'What is included in the free Starter plan?',
+        answer: 'Starter is listed at $0 and includes five active projects, 500MB storage, the basic visual form builder, web and mobile access, and standard community support.',
+    },
+    {
+        question: 'When should a team ask about Enterprise?',
+        answer: 'Contact the team when you need capabilities listed on Enterprise such as unlimited projects and storage, AI defect detection, SSO, full API access, granular roles, audit logs, onboarding or dedicated support. Enterprise pricing is custom.',
+    },
+    {
+        question: 'Is the Enterprise price fixed on this page?',
+        answer: 'No. Enterprise is shown as custom pricing. Request a walkthrough to discuss the team size, deployment needs and capabilities you require before receiving a quote.',
+    },
+    {
+        question: 'Can I start with Starter and discuss Enterprise later?',
+        answer: 'The page lists both a free Starter plan and an Enterprise plan. Teams can begin by trying the Starter workflow, then contact the team to discuss Enterprise requirements when they are ready.',
+    },
+    {
+        question: 'What should I compare before selecting a plan?',
+        answer: 'Compare project and storage limits, the number of people who need access, required inspection and AI features, identity and API requirements, support expectations, and deployment needs.',
+    },
+];
+
+const pricingFaqSchema = {
+    '@context': 'https://schema.org',
+    ...getFaqSchema(pricingFaqs),
 };
 
 export default function PricingPage() {
@@ -160,6 +190,52 @@ export default function PricingPage() {
                             Try For Free
                         </a>
                     </div>
+                </div>
+            </section>
+
+            <section className="container mx-auto max-w-5xl px-6 pb-16">
+                <div className="grid md:grid-cols-2 gap-10">
+                    <div>
+                        <h2 className="text-2xl font-bold text-slate-900">Which plan fits your workflow?</h2>
+                        <p className="text-slate-600 mt-4 leading-relaxed">
+                            Starter gives an individual inspector or small team a place to try mobile inspections, basic forms and reporting within the listed project and storage limits. It is a useful starting point for testing how capture, evidence and report handoff fit one real inspection process.
+                        </p>
+                        <p className="text-slate-600 mt-4 leading-relaxed">
+                            Enterprise is shown with custom pricing for organizations that need the broader feature set, larger-scale project and storage capacity, identity controls, API access or dedicated support. The right quote depends on what the organization needs, so use a walkthrough to clarify requirements before comparing cost.
+                        </p>
+                        <p className="text-slate-600 mt-4 leading-relaxed">
+                            Pricing is only one part of the decision. Also check how inspectors capture work offline, how reviewers find evidence, which exports or integrations are required and what access controls your organization expects.
+                        </p>
+                        <p className="text-slate-600 mt-4 leading-relaxed">
+                            The Starter limits and Enterprise feature list above are the published plan details. If a capability, usage limit or support level is important to your team and is not specified here, confirm it with the SpaceCapture team before making a purchase decision.
+                        </p>
+                    </div>
+                    <div className="rounded-2xl border border-slate-200 bg-white p-7">
+                        <h2 className="text-2xl font-bold text-slate-900">Questions to bring to a plan review</h2>
+                        <ul className="mt-4 space-y-3 text-slate-600 list-disc pl-5">
+                            <li>How many active projects and how much storage will the first workflow use?</li>
+                            <li>Do inspectors need to work offline and sync later?</li>
+                            <li>Are AI-assisted defect review, SSO, API access or audit logs required?</li>
+                            <li>Which people need capture, review, administration or read-only access?</li>
+                            <li>What support and onboarding does the team need for rollout?</li>
+                        </ul>
+                        <p className="text-slate-600 mt-5 leading-relaxed">
+                            Use these questions to compare the listed plan scope with your actual inspection process. If a requirement is not clear from the page, ask before committing.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section className="container mx-auto max-w-4xl px-6 pb-20">
+                <StructuredData data={pricingFaqSchema} />
+                <h2 className="text-3xl font-bold text-slate-900 mb-8 text-center">Pricing FAQs</h2>
+                <div className="space-y-6">
+                    {pricingFaqs.map((faq) => (
+                        <article key={faq.question} className="rounded-xl border border-slate-200 bg-white p-6">
+                            <h3 className="text-lg font-bold text-slate-900">{faq.question}</h3>
+                            <p className="mt-2 leading-relaxed text-slate-600">{faq.answer}</p>
+                        </article>
+                    ))}
                 </div>
             </section>
 

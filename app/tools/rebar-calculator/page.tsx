@@ -5,7 +5,7 @@ import CallToAction from '@/components/CallToAction';
 import RelatedTools from '@/components/tools/RelatedTools';
 
 export const metadata: Metadata = {
-    title: 'Free Rebar Calculator | Bar Count, Length & Weight',
+    title: 'Free Rebar Calculator',
     description: 'Calculate rebar needed for a slab: bar count each way, total cut length, and steel weight from bar size, spacing, and edge cover.',
     keywords: ['rebar calculator', 'rebar weight calculator', 'rebar count calculator', 'steel bar calculator', 'slab reinforcement calculator', 'rebar estimating'],
     alternates: {

@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { BlogPostLayout } from '@/components/blog/BlogPostLayout';
 import CallToAction from '@/components/CallToAction';
+import { PracticalWorkflowExtension } from '@/components/blog/PracticalWorkflowExtension';
 
 export const metadata: Metadata = {
   title: 'Real-Time Construction Progress Tracking',
@@ -170,6 +171,21 @@ export default function ArticlePage() {
           <p className="text-lg mb-8">
             SpaceCapture’s real-time progress tracking delivers the objective insights needed to keep schedules on track, payments fair, and stakeholders aligned. Move beyond “What did you do today?” and start knowing exactly what’s built—right now.
           </p>
+
+          <PracticalWorkflowExtension
+            topic="Evidence-Based Progress Reviews"
+            intro="Progress tracking becomes more useful when teams agree on what each activity means and what evidence supports its status. A capture can document visible conditions, but percentage complete and schedule status still depend on project definitions, quantities and review by the responsible controls team."
+            steps={[
+              { title: 'Define measurable activities', detail: 'Break work into areas or deliverables that can be observed and link each activity to the approved schedule or work package.' },
+              { title: 'Set the evidence standard', detail: 'Specify the photos, walkthroughs, quantities or approvals needed before an activity status can be updated.' },
+              { title: 'Capture at a consistent cadence', detail: 'Use a repeatable route and identify the area and capture date so reviewers can compare like with like.' },
+              { title: 'Reconcile evidence with the schedule', detail: 'Have project controls staff compare observations with planned dates, installed quantities and documented constraints.' },
+              { title: 'Record assumptions and changes', detail: 'Note inaccessible work, scope changes, rework or dependencies so a dashboard does not imply more certainty than the evidence supports.' },
+            ]}
+            limitations="Visual capture can show visible progress; it may not establish concealed work, contractual completion or earned value on its own. Schedule forecasts require current logic, calendars, quantities and human review. Keep contractual payment certification and formal schedule updates with the authorized project roles."
+            checklist={['Use approved activity and quantity definitions.', 'Record capture date, area and route.', 'Identify work that cannot be seen in the capture.', 'Separate observed progress from forecast or payment status.', 'Review exceptions with the project controls owner.']}
+            fieldNotes="Progress reporting is easier to interpret when the same activity boundaries are used from one reporting period to the next. If a scope package changes, record the revision and the effective date rather than comparing unlike quantities. Include reasons for variance—such as access constraints, design changes or material availability—alongside the visual record. A project-controls professional should reconcile the capture with the schedule and approve any status used for forecasts, pay applications or contractual reporting."
+          />
 
         </div>
       </BlogPostLayout>

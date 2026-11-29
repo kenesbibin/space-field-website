@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Fire Safety Inspection Software | AI-Powered Fire Code Compliance',
+  title: 'Fire Safety Inspection Software',
   description: 'AI-powered fire safety inspection software for compliance officers and contractors. Automate fire extinguisher checks, alarm system tests, and egress assessments.',
   keywords: ['fire safety inspection software', 'fire inspection app', 'fire code compliance software'],
   alternates: {

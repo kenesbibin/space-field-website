@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Property Inspection Software for Real Estate Inspectors',
+  title: 'Property Inspection Software & App',
   description:
     'Mobile property inspection software for residential and commercial property managers. Standardize move-in, move-out, and routine property inspections with digital checklists and instant reports.',
   keywords: [

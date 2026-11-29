@@ -23,7 +23,13 @@ const HVAC_FEATURES = [
   }
 ];
 
-const HvacPlumbingSection = () => {
+const HvacPlumbingSection = ({
+  headingLead = "Master Your Service",
+  headingAccent = "Workflows",
+}: {
+  headingLead?: string;
+  headingAccent?: string;
+}) => {
   const containerVariants: Variants = {
     hidden: { opacity: 0 },
     visible: {
@@ -73,9 +79,9 @@ const HvacPlumbingSection = () => {
               </motion.div>
               
               <motion.h1 variants={itemVariants} className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight">
-                Master Your Service <br/>
+                {headingLead} <br/>
                 <span className="bg-gradient-to-r from-teal-600 to-cyan-600 bg-clip-text text-transparent">
-                  Workflows
+                  {headingAccent}
                 </span>
               </motion.h1>
               

@@ -9,7 +9,7 @@ import { INDUSTRIES_DATA } from '@/lib/seo-data';
 
 // SEO Metadata
 export const metadata: Metadata = {
-  title: 'Utility Field Management Software | SpaceCapture',
+  title: 'Utility Field Management Software',
   description: 'Modernize utility operations with Space Field. Manage grid inspections, smart meter deployments, and outage response with our offline-capable mobile app.',
   keywords: ['utility software', 'grid maintenance', 'outage management', 'smart meter deployment', 'field service', 'Space Field'],
   alternates: {

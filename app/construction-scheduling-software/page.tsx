@@ -14,7 +14,7 @@ import {
 import { AlertTriangle, Link2, Eye } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Construction Scheduling Software | SpaceCapture',
+  title: 'Construction Scheduling Software',
   description:
     'The complete construction scheduling software for project planning and execution. Create Gantt charts, track dependencies, manage resources, and collaborate in real-time.',
   keywords: [

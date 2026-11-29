@@ -3,6 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
+import { CompetitorEvaluationGuide } from '@/components/seo/CompetitorEvaluationGuide';
 import {
     CheckCircle2,
     XCircle,
@@ -165,6 +166,8 @@ const FieldwireComparisonPage = () => {
                     </div>
                 </div>
             </section>
+
+            <CompetitorEvaluationGuide competitor="Fieldwire" category="compare" />
 
             {/* 4. SWITCHING SECTION */}
             <section className="py-24 bg-slate-900 text-white relative overflow-hidden">

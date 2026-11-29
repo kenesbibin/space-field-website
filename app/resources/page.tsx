@@ -6,7 +6,7 @@ import CallToAction from "@/components/CallToAction";
 import { BookOpen, FileText, Calculator, ArrowRight, ShieldCheck, TrendingUp, Newspaper } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Resources & Field Operations Guides | SpaceCapture",
+  title: "Resources & Field Operations Guides",
   description: "Expert insights, case studies, and tools for modernizing field operations. Learn how to move from reactive paper trails to predictive digital intelligence.",
   alternates: {
     canonical: 'https://spacecapture.ai/resources',

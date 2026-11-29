@@ -11,7 +11,7 @@ import {
 } from "@/components/seo/BreadcrumbListSchema";
 
 export const metadata: Metadata = {
-  title: "Offline Field Inspection App for Construction & Remote Sites | SpaceCapture",
+  title: "Offline Field Inspection App for Remote Sites",
   description: "Offline field inspection app. Capture inspection data in basements, tunnels, or remote sites without WiFi. Auto-sync when online. No data loss.",
   alternates: {
     canonical: 'https://spacecapture.ai/offline-field-inspection-app',

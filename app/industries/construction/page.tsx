@@ -11,7 +11,7 @@ import { INDUSTRIES_DATA } from "@/lib/seo-data";
 
 
 export const metadata: Metadata = {
-  title: "Automated Construction Punch Lists | SpaceCapture",
+  title: "Automated Construction Punch Lists",
   description: "Close out projects faster. Turn site walks into automated punch lists using video capture. Reduce rework and subcontractor disputes.",
   alternates: {
     canonical: 'https://spacecapture.ai/industries/construction',

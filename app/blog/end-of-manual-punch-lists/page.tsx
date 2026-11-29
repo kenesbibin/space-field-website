@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { BlogPostLayout } from '@/components/blog/BlogPostLayout';
 import CallToAction from '@/components/CallToAction';
+import { PracticalWorkflowExtension } from '@/components/blog/PracticalWorkflowExtension';
 
 export const metadata: Metadata = {
   title: 'AI Punch Lists: Faster Construction Closeout',
@@ -148,6 +149,21 @@ export default function ArticlePage() {
           <p className="text-lg mb-8">
             SpaceCapture’s AI-powered defect detection and automated punch list generation deliver objective, instant, and actionable quality insights. Stop relying on subjective clipboard walks and start closing out projects faster—with confidence.
           </p>
+
+          <PracticalWorkflowExtension
+            topic="A Fair and Repeatable Punch-List Process"
+            intro="A well-run punch list depends on shared acceptance criteria, usable evidence and clear ownership. Digital tools can make capture and routing more consistent, but they do not define what counts as acceptable work; that remains governed by contract documents, specifications and the authorized project team."
+            steps={[
+              { title: 'Agree on categories and standards', detail: 'Align the owner, design team and contractor on defect categories, severity, location naming and the documents used to assess completion.' },
+              { title: 'Capture findings with context', detail: 'Include a location, description and supporting photo that allows the assigned trade to find and understand the item.' },
+              { title: 'Review before assignment', detail: 'A designated reviewer checks that the item is actionable, not a duplicate and within the project’s agreed scope.' },
+              { title: 'Assign and track ownership', detail: 'Record the responsible trade, requested date and status using the project’s closeout process.' },
+              { title: 'Verify the correction', detail: 'Revisit the item or review suitable evidence, then document acceptance or any remaining work.' },
+            ]}
+            limitations="Image analysis may miss a condition or flag something that is not a defect. Lighting, distance, occlusion and workmanship standards all matter. Use automated flags to help organize human review, never as the sole basis for rejecting work, assessing contractual compliance or releasing payment."
+            checklist={['Publish acceptance criteria before the walk.', 'Use a consistent location convention.', 'Require clear evidence for each finding.', 'Set a reviewer and owner for every item.', 'Keep the correction and verification record together.']}
+            fieldNotes="Set an agreed status vocabulary before the first digital punch walk—for example, submitted, under review, assigned, ready for verification and closed. Define who may change each status and what evidence is required to do so. Group duplicate observations before assignment, but preserve their source captures. At closeout, review unresolved items, exceptions and any owner-specific acceptance steps with the authorized project participants."
+          />
 
         </div>
       </BlogPostLayout>

@@ -9,7 +9,7 @@ import { getFaqSchema } from '@/components/seo/FaqSchema';
 import { buildBreadcrumbsFromPath, getBreadcrumbListSchema } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Frequently Asked Questions | SpaceCapture',
+  title: 'Frequently Asked Questions',
   description: 'Find answers to common questions about SpaceCapture, from pricing and support to technical integrations and security.',
   alternates: {
     canonical: 'https://spacecapture.ai/faq',

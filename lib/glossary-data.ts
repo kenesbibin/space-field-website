@@ -1,6 +1,7 @@
 export type GlossaryTerm = {
   term: string;
   definition: string;
+  metaDescription?: string;
   category: string;
   slug: string;
   details: string;
@@ -33,6 +34,7 @@ Modern field inspections are captured on mobile apps that work offline, attach p
   {
     term: "Site Inspection",
     slug: "site-inspection",
+    metaDescription: "Learn what a site inspection covers, how teams document hazards and progress, and what to include in a repeatable field checklist.",
     definition:
       "A documented walk-through of a job site to verify safety compliance, identify hazards, and document progress.",
     category: "Inspection",
@@ -210,6 +212,7 @@ A **pre-building inspection** is another name for a pre-construction inspection.
   {
     term: "Pre-Site Inspection",
     slug: "pre-site-inspection",
+    metaDescription: "A pre-site inspection checks readiness, access and existing conditions before mobilization. See common steps and records to prepare.",
     definition:
       "An inspection performed before mobilization to verify site readiness, access, and existing conditions.",
     category: "Inspection",
@@ -628,6 +631,7 @@ A **construction audit** is a systematic, independent examination of a construct
   {
     term: "Regulatory Compliance",
     slug: "compliance",
+    metaDescription: "Understand regulatory compliance in construction, including how teams track applicable rules, standards, specifications and records.",
     definition:
       "The act of adhering to laws, regulations, standards, and specifications applicable to a construction project.",
     category: "Inspection",
@@ -761,6 +765,7 @@ const constructionTerms: GlossaryTerm[] = [
   {
     term: "Building Construction",
     slug: "building-construction",
+    metaDescription: "Explore building construction across residential, commercial and industrial projects, from planning through site delivery and handover.",
     definition:
       "The process of creating buildings, including residential, commercial, industrial, and mixed-use structures.",
     category: "Construction",
@@ -782,6 +787,7 @@ const constructionTerms: GlossaryTerm[] = [
   {
     term: "Civil Construction",
     slug: "civil-construction",
+    metaDescription: "Learn what civil construction includes, from roads and bridges to water systems and utilities, and how infrastructure work is organized.",
     definition:
       "Construction of public infrastructure including roads, bridges, water systems, sewers, and utilities.",
     category: "Construction",
@@ -803,6 +809,7 @@ Civil construction requires field inspection, daily reports, and compliance docu
   {
     term: "Residential Construction",
     slug: "residential-construction",
+    metaDescription: "Learn how residential construction covers single-family homes, apartments and townhouses, including common project phases and teams.",
     definition:
       "Construction of housing — single-family homes, multi-family developments, townhouses, and apartments.",
     category: "Construction",
@@ -986,6 +993,7 @@ A **green building** is designed to reduce environmental impact across its lifec
   {
     term: "Construction Management",
     slug: "construction-management",
+    metaDescription: "Understand construction management, the planning and coordination of project scope, schedule, teams, field work and closeout.",
     definition:
       "The planning, coordination, and control of a construction project from inception to completion.",
     category: "Construction",
@@ -1132,6 +1140,7 @@ Modern punch lists are created from a mobile app during the inspection, with eac
   {
     term: "Snag List",
     slug: "snag-list",
+    metaDescription: "A snag list records items that need correction before handover. Learn how it relates to punch lists, inspections and closeout workflows.",
     definition:
       "UK term for a punch list — a document listing items that need to be corrected before project handover.",
     category: "Quality",
@@ -1467,6 +1476,7 @@ const documentationTerms: GlossaryTerm[] = [
   {
     term: "Daily Report",
     slug: "daily-report",
+    metaDescription: "Learn what a construction daily report records, including site conditions, workforce, equipment, materials, progress and notable events.",
     definition:
       "A daily record of job site activity, including weather, workforce, equipment, materials, and progress.",
     category: "Documentation",
@@ -1607,6 +1617,7 @@ A **building condition report** (BCR or PCA) is a comprehensive assessment of a 
   {
     term: "RFI (Request for Information)",
     slug: "rfi",
+    metaDescription: "An RFI is a formal construction question used to clarify plans or specifications. Learn who submits it and how teams track a response.",
     definition:
       "A formal process used in construction to clarify details in the plans or specifications.",
     category: "Project Management",
@@ -1735,6 +1746,7 @@ Modern computer-vision systems can detect PPE compliance from site photos and vi
   {
     term: "Toolbox Talk",
     slug: "toolbox-talk",
+    metaDescription: "A toolbox talk is a short jobsite safety meeting about specific hazards and safe practices. Learn how teams record attendance and topics.",
     definition:
       "A short safety meeting held on the job site to discuss specific hazards and safe work practices.",
     category: "Safety",
@@ -1781,6 +1793,7 @@ Construction software like SpaceCapture includes pre-built OSHA-aligned safety c
   {
     term: "Site Safety Inspection",
     slug: "site-safety-inspection",
+    metaDescription: "Learn how a site safety inspection identifies jobsite hazards, records observations and supports follow-up under the applicable safety plan.",
     definition:
       "A documented walk-through of a job site to identify safety hazards and verify OSHA compliance.",
     category: "Safety",
@@ -2143,6 +2156,7 @@ Named after Henry Gantt, this chart illustrates a project schedule. Modern digit
   {
     term: "VDC (Virtual Design and Construction)",
     slug: "vdc",
+    metaDescription: "Virtual Design and Construction (VDC) coordinates project models, people and processes. Learn how it relates to BIM and construction delivery.",
     definition:
       "The management of integrated multi-disciplinary performance models of design-construction projects.",
     category: "Technology",
@@ -2160,6 +2174,7 @@ Named after Henry Gantt, this chart illustrates a project schedule. Modern digit
   {
     term: "Work Order",
     slug: "work-order",
+    metaDescription: "A work order assigns and tracks a maintenance or service task. Learn what details it includes and how facility teams use it in operations.",
     definition:
       "A task or job that can be scheduled or assigned to someone, used heavily in facility management.",
     category: "Operations",
@@ -2179,6 +2194,7 @@ A **work order** is a task or job that can be scheduled or assigned. In facility
   {
     term: "Takeoff",
     slug: "takeoff",
+    metaDescription: "A construction takeoff estimates material quantities from project plans. Learn how estimators organize measurements before pricing work.",
     definition:
       "The process of estimating the quantities of materials required from the project plans.",
     category: "Estimation",

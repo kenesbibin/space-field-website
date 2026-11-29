@@ -14,7 +14,7 @@ import {
 import { AlertTriangle, Link2, Eye } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Contractor Management Software | SpaceCapture',
+  title: 'Contractor Management Software',
   description:
     'The complete contractor management software for general contractors and subcontractors. Manage subcontractors, track performance, coordinate schedules, and ensure compliance in one mobile-first platform.',
   keywords: [

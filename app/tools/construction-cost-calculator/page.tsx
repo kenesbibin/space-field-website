@@ -5,7 +5,7 @@ import CallToAction from '@/components/CallToAction';
 import RelatedTools from '@/components/tools/RelatedTools';
 
 export const metadata: Metadata = {
-  title: 'Free Construction Cost Calculator | Building Estimate Tool',
+  title: 'Free Construction Cost Calculator',
   description: 'Estimate your construction project costs instantly. Calculate materials, labor, and permits with our free building cost estimator tool.',
   keywords: ['construction cost calculator', 'building cost estimator', 'project budgeting', 'residential construction estimate', 'construction quote tool'],
   alternates: {

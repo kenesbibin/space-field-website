@@ -4,6 +4,7 @@ import { BlogPostLayout } from '@/components/blog/BlogPostLayout';
 import { AuthorBio } from '@/components/blog/AuthorBio';
 import Link from 'next/link';
 import CallToAction from '@/components/CallToAction';
+import { PracticalWorkflowExtension } from '@/components/blog/PracticalWorkflowExtension';
 
 export const metadata: Metadata = {
   title: 'Remote Site Monitoring for Construction',
@@ -186,6 +187,21 @@ export default function RemoteMonitoringPage() {
           <p className="text-lg font-medium mt-8">
             Ready to manage more projects with less travel? Explore SpaceCapture’s remote site monitoring capabilities in our <Link href="/site-inspection-software" className="text-orange-600 hover:underline">Site Inspection Software overview</Link>.
           </p>
+
+          <PracticalWorkflowExtension
+            topic="Remote Site Monitoring"
+            intro="Remote monitoring works best as a deliberate review routine. Teams should decide which questions can be answered from captured evidence and which still require an on-site visit, direct measurement or specialist assessment. A consistent record helps leaders focus their visits where physical presence matters most."
+            steps={[
+              { title: 'Choose the review question', detail: 'Decide whether the review concerns visible progress, a reported issue, housekeeping, access or another defined site condition.' },
+              { title: 'Ask the field team for specific capture', detail: 'Give a location, angle and date range so remote reviewers receive evidence relevant to the question.' },
+              { title: 'Review with site context', detail: 'Check the capture date, project area, work phase and any limitations described by the person on site.' },
+              { title: 'Resolve what can be handled remotely', detail: 'Use a call or written clarification for items that do not require measurement or direct inspection.' },
+              { title: 'Escalate what cannot', detail: 'Arrange an in-person review when evidence is incomplete, a safety concern is suspected or a qualified inspection is required.' },
+            ]}
+            limitations="A remote view is limited to the captured area and time. It cannot replace required site inspections, regulatory checks, physical measurements or emergency response. Camera placement, network availability, privacy restrictions and site access can all affect what a remote reviewer can see."
+            checklist={['Define capture frequency and ownership.', 'Identify critical views and blind spots.', 'Label each capture with location and date.', 'Agree what conditions require an in-person visit.', 'Protect access to video and site records according to policy.']}
+            fieldNotes="Set expectations for how quickly the field team should respond to a remote question and what constitutes enough evidence to close it. A reviewer should be able to request another view without implying that the first capture proves the whole area is clear. Use a simple escalation path for urgent hazards, restricted access, missing coverage or conditions that require a specialist. This keeps remote monitoring a coordination aid rather than a substitute for on-site responsibility."
+          />
 
         </div>
 

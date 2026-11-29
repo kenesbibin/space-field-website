@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Construction & Field Inspections | The SpaceCapture Platform',
+  title: 'Construction & Field Inspections Platform',
   description:
     'The all-in-one platform for construction and field inspections. AI defect detection, mobile-first inspections, daily reports, and safety compliance for every jobsite.',
   keywords: [

@@ -6,7 +6,7 @@ import CallToAction from '@/components/CallToAction';
 import { LOCATION_DATA } from '@/lib/location-data';
 
 export const metadata: Metadata = {
-  title: 'Field Inspection Software by Location | SpaceCapture',
+  title: 'Field Inspection Software by Location',
   description: 'Find AI-powered field inspection software for your region. SpaceCapture supports construction teams across the US, UK, UAE, Canada, Australia, India, and more.',
   alternates: {
     canonical: 'https://spacecapture.ai/locations',

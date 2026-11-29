@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Construction Site Inspection Software | Site Inspection Tools',
+  title: 'Construction Site Inspection Software',
   description:
     'Field software for construction site inspections. Daily safety walks, OSHA compliance, AI defect detection, and audit-ready reports — all from your phone.',
   keywords: [

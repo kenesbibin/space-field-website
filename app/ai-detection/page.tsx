@@ -9,7 +9,7 @@ import { SOLUTIONS_DATA } from '@/lib/seo-data'; // Adjust path if needed
 
 // SEO Metadata
 export const metadata: Metadata = {
-  title: 'AI Field Detection & Analysis | SpaceCapture',
+  title: 'AI Field Detection & Analysis',
   description: 'Leverage AI to automatically analyze inspection photos, detect defects, and generate structured field reports instantly. Reduce manual data entry by 80%.',
   keywords: ['AI inspection', 'computer vision', 'automated defect detection', 'ocr field data', 'asset recognition', 'SpaceCapture'],
   alternates: {

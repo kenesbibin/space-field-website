@@ -42,7 +42,19 @@ const faqs = [
   {
     question: "Does it integrate with Procore or Autodesk?",
     answer: "Yes, detected defects can be automatically pushed as observations or punch list items to major project management platforms via our API integrations."
-  }
+  },
+  {
+    question: "Does AI replace the inspector's review?",
+    answer: "No. AI flags potential issues in captured imagery so an inspector or quality lead can review the evidence, confirm whether it is a defect, and decide what action to take.",
+  },
+  {
+    question: "What should a team prepare before using defect detection?",
+    answer: "Start with clear images of the areas and conditions you want to inspect. Define the defect categories and review process for your project, then have a qualified person confirm flagged items before they become work orders or quality records.",
+  },
+  {
+    question: "Can AI detect a defect that was not captured in a photo?",
+    answer: "No. Image analysis can only assess the visual information present in the submitted capture. Teams should plan coverage, take clear images and use other inspection methods where a condition cannot be seen in a photo.",
+  },
 ];
 
 const faqSchema = getFaqSchema(faqs);
@@ -155,6 +167,83 @@ export default function Page() {
             Need to spot a specific type of installation error? Our platform allows for custom model tuning to adapt to your specific project needs or specialized equipment.
         </p>
       </div>
+
+      <section className="my-12 rounded-2xl border border-slate-200 bg-white p-8">
+        <h2 className="!mt-0">What Happens After a Defect Is Flagged?</h2>
+        <p>
+          A useful detection workflow does not stop at an alert. The image, finding and review decision need to stay connected so a project team can understand what was observed and what happened next. Treat AI output as a review queue: confirm the item, add project context, then route the confirmed issue through the team's existing quality process.
+        </p>
+        <h3>1. Capture the condition clearly</h3>
+        <p>
+          Photograph the area from a useful distance and angle, and include enough context to identify its location. If a detail is obscured, capture an additional view rather than asking the model to infer what the image does not show.
+        </p>
+        <h3>2. Review the suggested category</h3>
+        <p>
+          Compare the flagged condition with the project's inspection criteria. A computer-vision suggestion is a prompt for human review, not a final engineering judgment. Confirm the category and severity using the team's standards and the complete site context.
+        </p>
+        <h3>3. Record the decision and follow-up</h3>
+        <p>
+          Keep the confirmed finding with its image evidence and inspection record. Where corrective work is needed, assign an owner and document the next inspection or closeout step. This makes later review more useful than keeping an AI alert separate from the project record.
+        </p>
+        <h3>4. Improve the capture and review process</h3>
+        <p>
+          Review false positives and missed conditions as part of quality assurance. Use those observations to improve image capture guidance, adjust the review checklist and determine whether custom model tuning is appropriate for the project.
+        </p>
+        <p>
+          For the end-to-end inspection workflow, see <Link href="/field-inspection-software" className="text-indigo-600 underline">field inspection software</Link>. To test detection on an image, visit the <Link href="/ai-detection" className="text-indigo-600 underline">AI detection tool</Link>.
+        </p>
+      </section>
+
+      <section className="my-12 rounded-2xl bg-slate-50 border border-slate-200 p-8">
+        <p className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Illustrative example</p>
+        <h2 className="!mt-0">A Worked Example: Reviewing a Concrete Surface</h2>
+        <p>
+          This scenario describes a possible inspection workflow. It is not a customer case study, does not report measured product performance and should not replace a qualified inspection.
+        </p>
+        <ol className="list-decimal pl-6 space-y-3 mt-4 marker:text-indigo-600 marker:font-bold">
+          <li><strong>Capture the surface:</strong> The inspector takes a clear photo of the concrete area and records its project location and inspection context.</li>
+          <li><strong>Review the suggestion:</strong> The AI flags an area that may be a crack. The inspector checks the image, captures a closer view if needed and compares the condition with the project's acceptance criteria.</li>
+          <li><strong>Record a decision:</strong> The reviewer confirms, reclassifies or dismisses the suggestion. The finding keeps the relevant photo and review note together.</li>
+          <li><strong>Route follow-up:</strong> If the condition needs attention, the team assigns the next action under its quality process and returns to the location for verification when appropriate.</li>
+        </ol>
+        <p className="mt-4">
+          In this workflow, AI helps organize visual review; the inspector remains responsible for confirming the condition and determining the appropriate response.
+        </p>
+      </section>
+
+      <section className="my-12">
+        <h2>Prepare a Consistent Image Review</h2>
+        <p>
+          The quality of an image-based review depends on what the image shows. Before a site walk, agree on the areas to cover, how inspectors should identify each location, what viewpoints are useful and which conditions require a second image. A consistent capture guide makes it easier for a reviewer to compare observations from one area or inspection to another.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 mt-4 marker:text-indigo-600">
+          <li>Capture the surrounding area as well as a close view of the condition.</li>
+          <li>Keep the project, room, elevation or asset identity with the observation.</li>
+          <li>Use the project&apos;s agreed defect categories and severity definitions.</li>
+          <li>Record when visibility, access or image quality limits what can be assessed.</li>
+          <li>Have a qualified reviewer confirm flagged findings before assigning corrective work.</li>
+        </ul>
+        <p className="mt-4">
+          For the broader process, see <Link href="/field-inspection-software" className="text-indigo-600 underline">field inspection software</Link>. Teams that need to tune recognition for project-specific items can review the <Link href="/lab/ai-tuning" className="text-indigo-600 underline">AI Tuning Station</Link> information.
+        </p>
+      </section>
+
+      <section className="my-12 rounded-2xl border border-slate-200 bg-white p-8">
+        <h2 className="!mt-0">A Short Checklist for Reviewing AI Flags</h2>
+        <p>
+          Before turning an AI suggestion into a quality record, make the review repeatable. Confirm the image is readable, the project location is known, the suggested category matches the project terminology and the reviewer has enough context to decide what action is appropriate.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 mt-4 marker:text-indigo-600">
+          <li>Is the relevant area visible, in focus and adequately lit?</li>
+          <li>Does the image include enough context to identify the surface, component or location?</li>
+          <li>Does the suggested category match the team's inspection checklist?</li>
+          <li>Does the severity decision follow the project's stated criteria?</li>
+          <li>Should the team capture another view or ask a qualified specialist to inspect it?</li>
+        </ul>
+        <p className="mt-4">
+          Record whether the suggestion was confirmed, changed or dismissed, and keep that decision with the capture. The team can then review how its capture practices and inspection criteria work over time. Learn more about <Link href="/glossary/computer-vision" className="text-indigo-600 underline">computer vision</Link> or review <Link href="/field-inspection-software" className="text-indigo-600 underline">the field inspection workflow</Link>.
+        </p>
+      </section>
 
       <FaqSection items={faqs} />
 

@@ -17,7 +17,7 @@ import CallToAction from '@/components/CallToAction';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'About Us - SpaceCapture',
+  title: 'About Us',
   description: 'Learn about SpaceCapture\'s mission to organize the world\'s spatial data and our global team powering field operations in 40+ countries.',
   alternates: {
     canonical: 'https://spacecapture.ai/about-us',

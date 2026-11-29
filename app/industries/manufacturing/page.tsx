@@ -8,7 +8,7 @@ import { INDUSTRIES_DATA } from '@/lib/seo-data';
 
 // SEO Metadata
 export const metadata: Metadata = {
-  title: 'Manufacturing Field Management Software | SpaceCapture',
+  title: 'Manufacturing Field Management Software',
   description: 'Digitize manufacturing operations with Space Field. Streamline equipment maintenance, quality inspections, and shop floor management with our app.',
   keywords: ['manufacturing software', 'preventive maintenance', 'quality control', 'shop floor management', 'work order app', 'Space Field'],
   alternates: {

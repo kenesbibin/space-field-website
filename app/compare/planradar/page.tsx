@@ -3,6 +3,7 @@
 import React from 'react';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
+import { CompetitorEvaluationGuide } from '@/components/seo/CompetitorEvaluationGuide';
 import { CheckCircle2, XCircle, ArrowRight, BrainCircuit, ScanSearch } from 'lucide-react';
 
 const PlanRadarPage = () => {
@@ -141,7 +142,8 @@ const PlanRadarPage = () => {
         </div>
       </section>
 
-    </div>
+            <CompetitorEvaluationGuide competitor="PlanRadar" category="compare" />
+        </div>
   );
 };
 

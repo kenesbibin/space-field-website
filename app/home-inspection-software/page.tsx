@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Home Inspection Software & App | House Inspection Tools',
+  title: 'Home Inspection Software & App',
   description:
     'AI-powered home inspection software for residential inspectors. Run faster home and house inspections, generate digital reports, and manage client deliverables from your phone or tablet.',
   keywords: [

@@ -3,6 +3,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { ArrowRight, Check, X, Sparkles, ChevronsRight } from 'lucide-react';
+import { CompetitorEvaluationGuide } from '@/components/seo/CompetitorEvaluationGuide';
 
 interface AlternativesTemplateProps {
   competitor: string;
@@ -235,6 +236,8 @@ export const AlternativesTemplate: React.FC<AlternativesTemplateProps> = ({
             </div>
           </div>
         </section>
+
+        <CompetitorEvaluationGuide competitor={competitor} category="alternative" />
 
         {related && related.length > 0 && (
           <section className="py-20 bg-white">

@@ -28,7 +28,7 @@ export interface PersonaData {
 export const PERSONAS_DATA: Record<string, PersonaData> = {
   'general-contractors': {
     slug: 'general-contractors',
-    title: 'Construction Software for General Contractors | SpaceCapture',
+    title: 'Construction Software for General Contractors',
     description: 'Keep projects on schedule. Manage subs, safety, and closeouts in one app.',
     hero: {
       title: 'Command Your Jobsite',
@@ -98,7 +98,7 @@ export const PERSONAS_DATA: Record<string, PersonaData> = {
   },
   'subcontractors': {
     slug: 'subcontractors',
-    title: 'AI Field App for Subcontractors | SpaceCapture',
+    title: 'AI Field App for Subcontractors',
     description: 'SpaceCapture for subcontractors uses AI to help you get paid faster. The best AI integrated field inspection module for tracking work.',
     hero: {
       title: 'AI Integrated SpaceCapture for Subcontractors',
@@ -231,7 +231,7 @@ export interface SolutionData {
 export const SOLUTIONS_DATA: Record<string, SolutionData> = {
   'ai-detection': {
     slug: 'ai-detection',
-    title: 'AI Defect Detection Software & API | SpaceCapture',
+    title: 'AI Defect Detection Software & API',
     description: 'Automate construction inspections with Computer Vision. Detect cracks, corrosion, and safety hazards instantly from site photos.',
     hero: {
       badge: 'AI-POWERED INSPECTIONS',
@@ -263,7 +263,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionData> = {
   },
   'visual-form-builder': {
     slug: 'visual-form-builder',
-    title: 'No-Code Visual Form Builder for Construction | SpaceCapture',
+    title: 'No-Code Visual Form Builder for Construction',
     description: 'Build custom field forms in minutes. Drag-and-drop interface for safety checklists, daily logs, and inspection reports.',
     hero: {
       badge: 'NO-CODE EDITOR',
@@ -295,7 +295,7 @@ export const SOLUTIONS_DATA: Record<string, SolutionData> = {
   },
   'access-control': {
     slug: 'access-control',
-    title: 'Role-Based Access Control (RBAC) for Field Teams | SpaceCapture',
+    title: 'Role-Based Access Control (RBAC) for Field Teams',
     description: 'Secure your field data with granular permissions. Assign tasks, manage user roles, and control access to specific projects or forms.',
     hero: {
       badge: 'SECURITY FIRST',

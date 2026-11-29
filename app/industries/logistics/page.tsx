@@ -8,7 +8,7 @@ import { INDUSTRIES_DATA } from '@/lib/seo-data';
 
 // SEO Metadata
 export const metadata: Metadata = {
-  title: 'Logistics & Fleet Management Software | SpaceCapture',
+  title: 'Logistics & Fleet Management Software',
   description: 'Optimize your delivery fleet with Space Field. Real-time tracking, route optimization, and digital proof of delivery (POD) for modern logistics operations.',
   keywords: ['logistics software', 'fleet management', 'proof of delivery', 'route optimization', 'delivery app', 'Space Field'],
   alternates: {

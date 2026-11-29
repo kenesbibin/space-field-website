@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { CompetitorEvaluationGuide } from '@/components/seo/CompetitorEvaluationGuide';
 
 export const metadata: Metadata = {
   title:
-    "SpaceCapture vs OpenSpace — Construction Inspection Software Comparison 2026",
+    "SpaceCapture vs OpenSpace: Inspections",
   description:
     "Compare SpaceCapture vs OpenSpace for construction inspections, AI defect detection, snagging, and site documentation. Discover which platform is right for contractors and engineers.",
   keywords: [
@@ -153,6 +154,8 @@ export default function Page() {
             platform.
           </p>
         </section>
+
+        <CompetitorEvaluationGuide competitor="OpenSpace" category="compare" />
 
         {/* FAQ — IMPORTANT FOR SEO */}
         <section>

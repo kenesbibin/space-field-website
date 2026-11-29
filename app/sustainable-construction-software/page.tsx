@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Sustainable Construction Software for Green Builders',
+  title: 'Sustainable Construction Software',
   description:
     'Field software for sustainable, green, and eco-friendly construction. Track LEED, BREEAM, and net-zero compliance from your phone with AI-powered verification.',
   keywords: [

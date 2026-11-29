@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { BlogPostLayout } from '@/components/blog/BlogPostLayout';
 import CallToAction from '@/components/CallToAction';
+import { PracticalWorkflowExtension } from '@/components/blog/PracticalWorkflowExtension';
 
 export const metadata: Metadata = {
   title: 'AI for Construction Insurance Claims',
@@ -167,6 +168,21 @@ export default function ArticlePage() {
           <p>
             The message is clear: in 2026 and beyond, the contractors with the best documentation will win the fastest settlements, the lowest premiums, and the strongest reputations.
           </p>
+
+          <PracticalWorkflowExtension
+            topic="Organizing Construction Claim Evidence"
+            intro="Visual records can help a reviewer understand site conditions, but they do not determine liability, coverage or claim value. Establish an evidence process before an incident: know what records are collected, protect originals and preserve a clear chain of custody for anything shared with an insurer or investigator."
+            steps={[
+              { title: 'Preserve the original record', detail: 'Keep source images and logs unchanged, with the original capture date, device or account context and any processing history.' },
+              { title: 'Create a clear timeline', detail: 'Organize relevant captures, inspection reports, work orders and notices in chronological order without presenting inference as fact.' },
+              { title: 'Label observation and interpretation separately', detail: 'State what an image visibly shows, who reviewed it and which questions remain unresolved.' },
+              { title: 'Control sharing and access', detail: 'Follow company retention, privacy, contract and insurer requirements when preparing a claim package.' },
+              { title: 'Escalate formal decisions', detail: 'Let qualified claims professionals, legal counsel and technical experts interpret evidence and determine next steps.' },
+            ]}
+            limitations="AI can organize or summarize visual records, but an image may omit relevant context and automated analysis may be wrong. Evidence should be reviewed by qualified people; it does not by itself prove causation, negligence, policy coverage or entitlement to payment. Follow legal holds and insurer instructions when a claim is active."
+            checklist={['Preserve originals and document any transformations.', 'Use synchronized timestamps and note clock or device limitations.', 'Restrict access to people authorized for the claim.', 'Keep a record of what was shared and when.', 'Ask counsel or the insurer before changing or deleting relevant records.']}
+            fieldNotes="When an incident occurs, distinguish routine project documentation from records prepared specifically for a claim. Follow the organization's incident-response, notification and preservation procedures. Avoid editing or annotating the only copy of an image; create a derivative when a reviewer needs marks or labels and retain the original. Share information through approved channels, record recipients and dates, and let claims professionals decide what evidence is relevant to coverage or liability."
+          />
 
         </div>
       </BlogPostLayout>

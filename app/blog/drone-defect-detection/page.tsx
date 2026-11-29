@@ -3,6 +3,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { BlogPostLayout } from '@/components/blog/BlogPostLayout';
 import CallToAction from '@/components/CallToAction';
+import { PracticalWorkflowExtension } from '@/components/blog/PracticalWorkflowExtension';
 
 export const metadata: Metadata = {
   title: 'Drone-Based AI Defect Detection',
@@ -184,6 +185,21 @@ export default function ArticlePage() {
           <p className="text-lg mb-8">
             SpaceCapture’s drone integration and automated defect detection make high-reach inspections safer, faster, and more accurate. Whether managing buildings, infrastructure, or renewable energy assets, it’s time to take your inspection program to new heights.
           </p>
+
+          <PracticalWorkflowExtension
+            topic="Drone Inspection Planning"
+            intro="A drone mission starts with the inspection question, not the camera. Define which asset or surface needs review, what evidence will support a decision and which limits apply to the flight. The capture plan should be checked by the responsible operator and coordinated with the site before equipment is launched."
+            steps={[
+              { title: 'Define the inspection scope', detail: 'List the structures, elevations or asset areas to inspect and the visible conditions the team needs to document.' },
+              { title: 'Check permissions and hazards', detail: 'Confirm airspace, site access, weather, privacy and operator requirements under local rules and the site plan.' },
+              { title: 'Plan image coverage', detail: 'Choose a safe route, camera angle and overlap suitable for the intended review or photogrammetry output.' },
+              { title: 'Review image quality', detail: 'Check focus, lighting, scale and coverage before relying on imagery; recapture areas that are obscured or ambiguous.' },
+              { title: 'Route findings for verification', detail: 'Attach a flagged condition to its asset location and have a qualified inspector confirm any maintenance or engineering decision.' },
+            ]}
+            limitations="A drone image is a visual record, not a complete condition assessment. It may not show concealed damage, surfaces blocked from view or defects smaller than the image resolution. Thermal readings, photogrammetry and automated flags require suitable equipment, calibration and review; do not treat an algorithmic label as a structural diagnosis."
+            checklist={['Check operator, site and airspace approvals.', 'Plan exclusion zones and people safety.', 'Use consistent asset identifiers and capture dates.', 'Retain original imagery and note processing steps.', 'Escalate uncertain or safety-critical conditions for expert inspection.']}
+            fieldNotes="For a repeat inspection, keep the asset identifier, flight route, camera setup and capture conditions with the record. When comparing images from different dates, note changes in weather, lighting, vegetation, surface cleanliness or camera angle that could affect interpretation. If the team sees a possible defect, preserve the original capture and arrange a closer inspection using an appropriate method. A drone can reduce exposure to difficult access, but it does not remove the need for safe operating procedures or qualified assessment."
+          />
 
         </div>
       </BlogPostLayout>

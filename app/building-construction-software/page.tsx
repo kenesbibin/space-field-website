@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Building Construction Software | Build Smarter, Faster',
+  title: 'Building Construction Software',
   description:
     'AI-powered building construction software for residential, commercial, and industrial builders. Inspections, project management, daily reports, and safety compliance in one mobile-first platform.',
   keywords: [

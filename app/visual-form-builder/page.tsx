@@ -9,7 +9,7 @@ import { SOLUTIONS_DATA } from '@/lib/seo-data';
 
 // SEO Metadata
 export const metadata: Metadata = {
-  title: 'No-Code Visual Form Builder | SpaceCapture',
+  title: 'No-Code Visual Form Builder',
   description: 'Build field data forms in minutes without coding. Use SpaceCapture�s drag-and-drop editor and templates for safety, quality, and maintenance.',
   keywords: ['form builder', 'no code app builder', 'field data collection', 'operational templates', 'digital forms', 'SpaceCapture'],
   alternates: {

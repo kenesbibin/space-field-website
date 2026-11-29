@@ -29,8 +29,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return { title: "Term Not Found" };
   }
   return {
-    title: `What Is ${term.term}? | SpaceCapture Glossary`,
-    description: term.definition,
+    title: term.slug === 'vdc' ? 'What Is VDC?' : `What Is ${term.term}?`,
+    description: term.metaDescription || term.definition,
     keywords: [
       `${term.slug} definition`,
       `what is ${term.slug}`,
@@ -44,7 +44,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     openGraph: {
       type: "article",
       title: `What Is ${term.term}? | SpaceCapture Glossary`,
-      description: term.definition,
+      description: term.metaDescription || term.definition,
       url: `https://spacecapture.ai/glossary/${slug}`,
       siteName: "SpaceCapture",
     },

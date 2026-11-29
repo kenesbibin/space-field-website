@@ -13,7 +13,7 @@ import {
 import { AlertTriangle, Link2, Eye } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Construction Software for Every Trade & Project Type',
+  title: 'Construction Software for Every Project Type',
   description:
     'The complete construction software platform for residential, commercial, civil, and industrial projects. Field inspections, project management, daily reports, and AI defect detection in one mobile-first app.',
   keywords: [
@@ -85,6 +85,16 @@ const faqs = [
     question: 'How do I get started?',
     answer:
       'Sign up at the pricing page, download the mobile app, and run your first inspection in under 5 minutes. No training required.',
+  },
+  {
+    question: 'Which construction workflow should a team digitize first?',
+    answer:
+      'Start with a repeatable field task that already creates delays or duplicate entry, such as a safety walk, quality checklist or daily report. Define who captures the information, who reviews it and what follow-up is expected before expanding to additional workflows.',
+  },
+  {
+    question: 'Can the platform support teams that work offline?',
+    answer:
+      'The mobile inspection workflow supports offline capture and synchronization when connectivity returns. Teams can record field information at the site, then review the synced record through their project process.',
   },
 ];
 
@@ -250,6 +260,68 @@ export default function Page() {
           </a>
         </li>
       </ul>
+
+      <section className="my-12 rounded-2xl border border-slate-200 bg-white p-8">
+        <h2 className="!mt-0">How to Choose a Construction Software Workflow</h2>
+        <p>
+          Construction software covers many different jobs. A contractor evaluating a platform should begin with the work the team needs to coordinate, rather than assuming every tool needs to be replaced at once. Map one workflow from the field to its final record: who captures the information, who checks it, where it is stored and who must act on it.
+        </p>
+        <h3>Start with a repeatable field process</h3>
+        <p>
+          Inspections, safety observations and punch lists are practical starting points because they happen repeatedly and create evidence that must be shared. List the required fields, photo requirements, sign-offs and handoff steps. This gives the team a clear test for whether a digital process fits the work.
+        </p>
+        <h3>Connect project roles to the handoff</h3>
+        <p>
+          The person entering a field observation may not be the person assigning corrective work or approving closeout. Define each role and what information it needs. Keep the captured evidence with the observation so office reviewers do not have to reconstruct context from chats or separate files.
+        </p>
+        <h3>Use the project type to shape the checklist</h3>
+        <p>
+          A residential handover, a civil infrastructure inspection and a facility maintenance walk use different terminology and acceptance criteria. Build checklists around the actual work and governing requirements for each project; do not copy a generic form across unrelated trades without review.
+        </p>
+        <h3>Expand only after the first workflow is clear</h3>
+        <p>
+          Once the team can capture, review and retrieve one workflow consistently, assess where another capability would help. Add reporting, asset tracking or image-based defect review where those functions serve a documented need. For focused pages, explore <a href="/field-inspection-software" className="text-indigo-600 underline">field inspection</a>, <a href="/construction-management-software" className="text-indigo-600 underline">construction management</a> and <a href="/pricing" className="text-indigo-600 underline">pricing and plans</a>.
+        </p>
+      </section>
+
+      <section className="my-12 rounded-2xl bg-slate-50 border border-slate-200 p-8">
+        <p className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Illustrative example</p>
+        <h2 className="!mt-0">A Worked Example: From Site Walk to Closeout</h2>
+        <p>
+          Consider a team preparing one building area for handover. This is an illustrative workflow, not a customer result. It shows how field inspection, evidence and follow-up can connect inside a construction process.
+        </p>
+        <ol className="list-decimal pl-6 space-y-3 mt-4 marker:text-indigo-600 marker:font-bold">
+          <li><strong>Prepare:</strong> A supervisor selects the appropriate checklist, confirms who will inspect and identifies the rooms or assets included in the walk.</li>
+          <li><strong>Capture:</strong> The inspector records observations on a mobile device, attaching photos and notes to the relevant location. If an area has no signal, the inspection can continue offline.</li>
+          <li><strong>Review:</strong> A project lead checks submitted findings, asks for clarification where evidence is incomplete and confirms which items require work.</li>
+          <li><strong>Assign:</strong> The team routes confirmed items to the responsible role and tracks their status under the project's existing closeout process.</li>
+          <li><strong>Verify:</strong> A follow-up walk records whether work is complete and keeps the new evidence with the original inspection history.</li>
+        </ol>
+        <p className="mt-4">
+          The key is not the number of tools in the project; it is whether each handoff has an owner, a usable record and a clear next step.
+        </p>
+      </section>
+
+      <section className="my-12">
+        <h2>Questions to Ask Before Rolling Out a Platform</h2>
+        <p>
+          A short pilot helps teams test the actual workflow before changing every project. Choose a representative site and a recurring inspection. Ask the field team to capture real observations, then have the office reviewer locate the evidence and explain what they would do next.
+        </p>
+        <ul className="list-disc pl-6 space-y-2 mt-4 marker:text-indigo-600">
+          <li>Can inspectors complete the form and attach evidence on the device they already use?</li>
+          <li>What happens to captured work when the site has no internet connection?</li>
+          <li>Can project roles find the finding, its location and the latest status without asking the inspector to resend it?</li>
+          <li>Can forms and exports match the project&apos;s quality, safety and client requirements?</li>
+          <li>Which integrations or data exports must be confirmed before rollout?</li>
+        </ul>
+        <p className="mt-4">
+          Start with a specific workflow such as <a href="/construction-inspection-software" className="text-indigo-600 underline">construction inspections</a> or <a href="/construction-management-software" className="text-indigo-600 underline">project coordination</a>, then expand based on what the pilot shows the team actually needs.
+        </p>
+      </section>
+
+      <p className="my-8 text-slate-600 leading-relaxed">
+        Keep the initial rollout narrow enough to learn from. A checklist that field staff can complete and a report that office reviewers can use are more useful starting points than enabling many modules before the underlying handoff is clear.
+      </p>
 
       <ComparisonTable
         title="SpaceCapture vs Single-Purpose Construction Software"

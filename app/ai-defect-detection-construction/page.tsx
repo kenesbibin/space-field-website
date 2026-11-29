@@ -112,6 +112,38 @@ export default function AiDefectDetectionPage() {
                             </tbody>
                         </table>
                     </div>
+
+                    <section className="my-12 rounded-2xl border border-slate-200 bg-slate-50 p-7 md:p-9 not-prose">
+                        <h2 className="text-2xl font-bold text-slate-900">What Happens Between an Image and a Reviewed Finding?</h2>
+                        <p className="mt-4 leading-relaxed text-slate-700">
+                            An image-based inspection has several stages: capture, processing, candidate detection, human review and follow-up. Understanding the stages helps teams decide where automation is useful and where project-specific judgment remains necessary. The output depends on image quality, model scope, site conditions and the review criteria selected for the work.
+                        </p>
+                        <h3 className="mt-6 text-xl font-bold text-slate-900">Capture and image preparation</h3>
+                        <p className="mt-2 leading-relaxed text-slate-700">
+                            A mobile phone, drone or 360-degree camera records a visible condition. The image should be clear enough to see the relevant surface and include location context. Blur, glare, distance, occlusion and poor lighting can limit what a model or reviewer can assess. If the image is not suitable, capture another view rather than interpreting missing detail.
+                        </p>
+                        <h3 className="mt-6 text-xl font-bold text-slate-900">Detection and review</h3>
+                        <p className="mt-2 leading-relaxed text-slate-700">
+                            Computer-vision models compare visual patterns with the categories they were designed to identify. A model may return a candidate label, location or confidence measure, but those outputs are suggestions for review. A qualified person compares the image with the project specification, applicable code and inspection process before confirming a defect or deciding on corrective work.
+                        </p>
+                        <h3 className="mt-6 text-xl font-bold text-slate-900">Follow-up and feedback</h3>
+                        <p className="mt-2 leading-relaxed text-slate-700">
+                            After a finding is confirmed, the team can attach a responsible role, status and next inspection to the record. False positives and missed observations should also be documented and reviewed. That feedback can help teams improve capture guidance and determine whether a model or checklist needs adjustment; it does not guarantee a particular accuracy rate.
+                        </p>
+                        <div className="mt-6 rounded-xl bg-white border border-slate-200 p-6">
+                            <h3 className="text-lg font-bold text-slate-900">Questions for an inspection team</h3>
+                            <ul className="mt-3 list-disc pl-5 space-y-2 text-slate-700">
+                                <li>Which defect categories are in scope for this inspection?</li>
+                                <li>What image views and context does the reviewer need?</li>
+                                <li>Who confirms severity and approves corrective action?</li>
+                                <li>How will uncertainty, false alerts and missed conditions be recorded?</li>
+                                <li>Which project criteria remain the authority for acceptance?</li>
+                            </ul>
+                        </div>
+                        <p className="mt-6 leading-relaxed text-slate-700">
+                            For general implementation guidance, see the <Link href="/ai-defect-detection" className="text-indigo-700 underline">AI defect detection overview</Link> and the <Link href="/field-inspection-software" className="text-indigo-700 underline">field inspection workflow</Link>.
+                        </p>
+                    </section>
                     
                     {/* FAQ Section with Schema */}
                     <h2 className="text-2xl font-bold text-slate-900 mt-12 mb-6">Frequently Asked Questions</h2>

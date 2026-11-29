@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { AlternativesTemplate } from "@/components/seo/AlternativesTemplate";
 
 export const metadata: Metadata = {
-  title: "Revizto Alternative | SpaceCapture",
+  title: "Revizto Alternative",
   description:
     "Looking for a Revizto alternative? SpaceCapture offers mobile-first field inspections, AI defect detection, and offline capability for construction teams.",
   keywords: [

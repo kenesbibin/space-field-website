@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Oil and Gas Inspection Software | Hazardous Digital Forms',
+  title: 'Oil and Gas Inspection Software',
   description: 'Specialized Oil and Gas Inspection Software for offshore and refinery operations. intrinsically safe compliant workflows, offline mobile app, and corrosion monitoring.',
   keywords: ['Oil and Gas Inspection Software', 'Pipeline Inspection App', 'Refinery Maintenance Software', 'Explosion Proof Digital Forms'],
   alternates: {

@@ -5,7 +5,7 @@ import {
   Menu,
   X,
   ChevronDown,
-  ChevronRight,
+  Camera,
   Phone,
   Hammer,
   Wifi,
@@ -33,6 +33,9 @@ import {
   Ruler,
   ScanSearch,
   FileText,
+  MessageSquare,
+  BookOpenCheck,
+  Scale,
 } from "lucide-react";
 import Link from "next/link";
 import NextImage from "next/image";
@@ -186,6 +189,64 @@ const productsMenuItems: {
       description: "Hands-free site documentation.",
     },
   ],
+  Solutions: [
+    {
+      name: "Field Inspection Software",
+      href: "/field-inspection-software",
+      icon: ScanSearch,
+      description: "Mobile, offline-first inspections for any field team.",
+    },
+    {
+      name: "AI Defect Detection",
+      href: "/ai-defect-detection",
+      icon: BrainIcon,
+      description: "Computer vision that flags defects from photos.",
+    },
+    {
+      name: "Construction Management",
+      href: "/construction-management-software",
+      icon: HardHat,
+      description: "One place for tasks, reports and site oversight.",
+    },
+    {
+      name: "Construction Software",
+      href: "/construction-software",
+      icon: Building2,
+      description: "Software for every project type and trade.",
+    },
+    {
+      name: "Home & Property Inspection",
+      href: "/home-inspection-software",
+      icon: FileText,
+      description: "Reports built for residential and property inspectors.",
+    },
+    {
+      name: "Offline Inspection App",
+      href: "/offline-field-inspection-app",
+      icon: Wifi,
+      description: "Capture in dead zones and sync when back online.",
+    },
+  ],
+  Learn: [
+    {
+      name: 'How SpaceCapture Works',
+      href: '/how-it-works',
+      icon: GitBranch,
+      description: 'Follow capture through to an attributed answer.',
+    },
+    {
+      name: 'Construction & Inspection Glossary',
+      href: '/glossary',
+      icon: FileText,
+      description: 'Definitions for field and construction terminology.',
+    },
+    {
+      name: 'Frequently Asked Questions',
+      href: '/faq',
+      icon: MessageSquare,
+      description: 'Answers about product workflows and capabilities.',
+    },
+  ],
   "For Developers": [
     {
       name: "Integrations",
@@ -265,6 +326,74 @@ const productsMenuItems: {
     },
   ],
 };
+
+const navGroups = [
+  {
+    label: 'Solutions',
+    sections: [
+      { heading: 'Industries', items: industriesItems },
+      { heading: 'Teams', items: productsMenuItems['Who We Serve'] },
+      { heading: 'Workflows', items: productsMenuItems.Solutions },
+    ],
+  },
+  {
+    label: 'Product',
+    sections: [
+      { heading: 'Features', items: productsMenuItems.Features },
+      { heading: 'AI Intelligence', items: productsMenuItems['AI Intelligence'] },
+      { heading: 'Integrations & Deployment', items: productsMenuItems['For Developers'] },
+    ],
+  },
+  {
+    label: 'Learn',
+    sections: [
+      {
+        heading: 'Guides and concepts',
+        items: [
+          { name: 'How SpaceCapture Works', href: '/how-it-works', icon: GitBranch, description: 'Follow capture through to an attributed answer.' },
+          { name: 'Construction & Inspection Glossary', href: '/glossary', icon: FileText, description: 'Definitions for field and construction terminology.' },
+          { name: 'Frequently Asked Questions', href: '/faq', icon: MessageSquare, description: 'Answers about product workflows and capabilities.' },
+          { name: 'Blog', href: '/blog', icon: BookOpenCheck, description: 'Practical field operations articles and product education.' },
+        ],
+      },
+    ],
+  },
+  {
+    label: 'Resources',
+    sections: [
+      {
+        heading: 'Tools and materials',
+        items: [
+          { name: 'Resource Library', href: '/resources', icon: FileText, description: 'Guides and materials for field teams.' },
+          { name: 'Construction Tools', href: '/tools', icon: Wrench, description: 'Calculators and practical site tools.' },
+          { name: 'Sample Inspection Reports', href: '/sample-inspection-reports', icon: FileText, description: 'Review sample report formats.' },
+          { name: 'Inspection Templates', href: '/resources/templates', icon: Layout, description: 'Explore forms and workflow templates.' },
+          { name: 'Videos', href: '/videos', icon: Camera, description: 'Product and workflow videos.' },
+          { name: 'ISO 9001 Guide', href: '/resources/iso-9001-guide', icon: ShieldCheck, description: 'Prepare digital evidence for quality reviews.' },
+        ],
+      },
+    ],
+  },
+  {
+    label: 'Compare',
+    sections: [
+      {
+        heading: 'Product comparisons',
+        items: [
+          { name: 'All Comparisons', href: '/compare', icon: Scale, description: 'Browse product comparison guides.' },
+          { name: 'SpaceCapture vs Procore', href: '/compare/procore', icon: Factory, description: 'Compare field workflows and project platforms.' },
+          { name: 'SpaceCapture vs Fieldwire', href: '/compare/fieldwire', icon: ScanSearch, description: 'Compare inspection and task workflows.' },
+          { name: 'SpaceCapture vs Raken', href: '/compare/raken', icon: FileText, description: 'Compare daily reporting workflows.' },
+          { name: 'SpaceCapture vs PlanRadar', href: '/compare/planradar', icon: ScanSearch, description: 'Compare issue tracking and inspections.' },
+          { name: 'SpaceCapture vs OpenSpace', href: '/compare/openspace', icon: Camera, description: 'Compare reality capture and inspection needs.' },
+          { name: 'SpaceCapture vs SafetyCulture', href: '/compare/safety-culture', icon: ShieldCheck, description: 'Compare checklists and construction workflows.' },
+          ...productsMenuItems.Comparisons,
+          { name: 'Alternatives to Buildertrend and Revizto', href: '/alternatives', icon: Building2, description: 'Browse alternatives pages.' },
+        ],
+      },
+    ],
+  },
+];
 
 // --- Contact Dropdown Data ---
 const contactLocations = [
@@ -413,13 +542,7 @@ const EmailModal = ({
 export default function Navbar() {
   // State
   const [isMenuOpen, setIsMenuOpen] = useState(false);
-  const [showIndustries, setShowIndustries] = useState(false);
-  const [hoveredIndustries, setHoveredIndustries] = useState(false);
-
-  const [showProducts, setShowProducts] = useState(false);
-  const [hoveredProducts, setHoveredProducts] = useState(false);
-  const [activeProductCategory, setActiveProductCategory] =
-    useState<string>("Features");
+  const [activeNavMenu, setActiveNavMenu] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
 
   // Modal State
@@ -460,12 +583,7 @@ export default function Navbar() {
         dropdownRef.current &&
         !dropdownRef.current.contains(event.target as Node)
       ) {
-        setShowIndustries(false);
-        setHoveredIndustries(false);
-        setShowProducts(false);
-        setHoveredProducts(false);
-        setShowProducts(false);
-        setHoveredProducts(false);
+        setActiveNavMenu(null);
       }
       if (
         phoneDropdownRef.current &&
@@ -489,34 +607,15 @@ export default function Navbar() {
     };
   }, [isMenuOpen]);
 
-  // Dropdown Handlers
-  const handleIndustriesMouseEnter = () => {
+  // Shared top-level navigation dropdown handlers.
+  const handleNavMouseEnter = (label: string) => {
     if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
-    setHoveredIndustries(true);
-    setShowIndustries(true);
-    setShowProducts(false);
-    setHoveredProducts(false);
+    setActiveNavMenu(label);
   };
 
-  const handleIndustriesMouseLeave = () => {
+  const handleNavMouseLeave = () => {
     hoverTimeoutRef.current = setTimeout(() => {
-      setHoveredIndustries(false);
-      setShowIndustries(false);
-    }, 150);
-  };
-
-  const handleProductsMouseEnter = () => {
-    if (hoverTimeoutRef.current) clearTimeout(hoverTimeoutRef.current);
-    setHoveredProducts(true);
-    setShowProducts(true);
-    setShowIndustries(false);
-    setHoveredIndustries(false);
-  };
-
-  const handleProductsMouseLeave = () => {
-    hoverTimeoutRef.current = setTimeout(() => {
-      setHoveredProducts(false);
-      setShowProducts(false);
+      setActiveNavMenu(null);
     }, 150);
   };
 
@@ -584,202 +683,64 @@ export default function Navbar() {
               </Link>
             </div>
 
-            {/* Desktop: Products & Industries Dropdowns */}
-            <div className="hidden lg:flex items-center gap-8 flex-1 justify-center" ref={dropdownRef}>
-              {/* Products Dropdown */}
-              <div
-                className="relative group inline-block"
-                onMouseEnter={handleProductsMouseEnter}
-                onMouseLeave={handleProductsMouseLeave}
-              >
-                    <a
-                      href="#"
-                      className="flex items-center gap-1 text-gray-700 font-semibold transition-colors hover:text-purple-600 cursor-pointer relative py-2"
-                      onClick={(e) => {
-                        e.preventDefault();
-                        if (showProducts) {
-                          setShowProducts(false);
-                          setHoveredProducts(false);
-                        }
-                      }}
-                    >
-                      Products
-                      <ChevronDown
-                        className={`w-4 h-4 transition-transform duration-200 ${showProducts ? "rotate-180" : ""}`}
-                      />
-                      <span
-                        className={`absolute bottom-0 left-0 h-0.5 bg-purple-500 transition-all duration-300 ${hoveredProducts ? "w-full" : "w-0"
-                          }`}
-                      />
-                    </a>
-
-                    {/* Products Dropdown Panel */}
-                    {showProducts && (
-                      <div
-                        className="absolute top-full left-0 mt-2 w-[720px] rounded-2xl bg-white shadow-2xl shadow-blue-500/10 border border-slate-100 z-50 overflow-hidden"
-                        onMouseEnter={() => {
-                          if (hoverTimeoutRef.current)
-                            clearTimeout(hoverTimeoutRef.current);
-                        }}
-                        onMouseLeave={handleProductsMouseLeave}
-                      >
-                        <div className="flex">
-                          {/* Left: categories */}
-                          <div className="w-[220px] flex-shrink-0 bg-[linear-gradient(135deg,#fafbfc,#f1f4fb_35%,#f6ecf9_70%,#fef3f8_101%)] p-4 border-r border-gray-200">
-                            <div className="space-y-1">
-                              {Object.keys(productsMenuItems).map(
-                                (category) => (
-                                  <button
-                                    key={category}
-                                    onMouseEnter={() =>
-                                      setActiveProductCategory(category)
-                                    }
-                                    className={`w-full text-left px-3 py-2.5 rounded-md text-sm font-semibold transition-colors flex items-center justify-between ${activeProductCategory === category
-                                      ? "bg-violet-50 text-violet-700"
-                                      : "text-gray-600 hover:bg-white/50"
-                                      }`}
-                                  >
-                                    <span>{category}</span>
-                                    <ChevronRight
-                                      className={`w-4 h-4 transition-opacity duration-200 ${activeProductCategory === category ? "opacity-100" : "opacity-0"}`}
-                                    />
-                                  </button>
-                                ),
-                              )}
-                            </div>
-                          </div>
-
-                          {/* Right: items for active category */}
-                          <div className="flex-1 p-6 bg-white">
-                            <div className="grid grid-cols-2 gap-x-6 gap-y-4">
-                              {productsMenuItems[activeProductCategory]?.map(
-                                (item) => (
-                                  <a
-                                    key={item.name}
-                                    href={item.href}
-                                    className="group flex items-start gap-4 p-3 rounded-lg hover:bg-blue-100/75 transition-colors cursor-pointer"
-                                    onClick={() => {
-                                      setShowProducts(false);
-                                      setHoveredProducts(false);
-                                    }}
-                                  >
-                                    <item.icon className="w-5 h-5 text-gray-500 group-hover:text-violet-600 flex-shrink-0 mt-0.5" />
-                                    <div>
-                                      <p className="text-sm font-semibold text-gray-900">
-                                        {item.name}
-                                      </p>
-                                      <p className="text-xs text-gray-500 mt-1 leading-snug">
-                                        {item.description}
-                                      </p>
-                                    </div>
-                                  </a>
-                                ),
-                              )}
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    )}
-                  </div>
-
-                  {/* Industries Dropdown */}
+            {/* Desktop navigation: five grouped menus */}
+            <nav className="hidden lg:flex items-center gap-5 flex-1 justify-center" ref={dropdownRef} aria-label="Main navigation">
+              {navGroups.map((group) => {
+                const isOpen = activeNavMenu === group.label;
+                return (
                   <div
-                    className="relative group inline-block"
-                    onMouseEnter={handleIndustriesMouseEnter}
-                    onMouseLeave={handleIndustriesMouseLeave}
+                    key={group.label}
+                    className="relative"
+                    onMouseEnter={() => handleNavMouseEnter(group.label)}
+                    onMouseLeave={handleNavMouseLeave}
                   >
-                    <a
-                      href="#"
-                      className="flex items-center gap-1 text-gray-700 font-semibold transition-colors hover:text-purple-600 cursor-pointer relative py-2"
-                      onClick={(e) => {
-                        e.preventDefault();
-                        if (showIndustries) {
-                          setShowIndustries(false);
-                          setHoveredIndustries(false);
-                        }
-                      }}
+                    <button
+                      type="button"
+                      className="flex items-center gap-1.5 rounded-lg px-2 py-2 text-sm font-semibold text-gray-700 transition-colors hover:text-purple-600 focus-visible:outline focus-visible:outline-2 focus-visible:outline-purple-600"
+                      aria-haspopup="true"
+                      aria-expanded={isOpen}
+                      onClick={() => setActiveNavMenu(isOpen ? null : group.label)}
                     >
-                      Industries
-                      <ChevronDown
-                        className={`w-4 h-4 transition-transform duration-200 ${showIndustries ? "rotate-180" : ""}`}
-                      />
-                      <span
-                        className={`absolute bottom-0 left-0 h-0.5 bg-purple-500 transition-all duration-300 ${hoveredIndustries ? "w-full" : "w-0"
-                          }`}
-                      />
-                    </a>
+                      {group.label}
+                      <ChevronDown className={`h-4 w-4 transition-transform ${isOpen ? 'rotate-180' : ''}`} />
+                    </button>
 
-                    {/* Dropdown Panel */}
-                    {showIndustries && (
+                    {isOpen && (
                       <div
-                        className="absolute top-full left-0 mt-2 w-[600px] rounded-2xl bg-[linear-gradient(135deg,#fafbfc,#f1f4fb_35%,#f6ecf9_70%,#fef3f8_101%)] shadow-2xl shadow-blue-500/10 border border-slate-100 z-50 overflow-hidden"
-                        onMouseEnter={() => {
-                          if (hoverTimeoutRef.current)
-                            clearTimeout(hoverTimeoutRef.current);
-                        }}
-                        onMouseLeave={handleIndustriesMouseLeave}
+                        className="absolute left-1/2 top-full z-50 mt-2 max-h-[75vh] w-[min(90vw,900px)] -translate-x-1/2 overflow-y-auto rounded-2xl border border-slate-100 bg-white p-6 shadow-2xl shadow-blue-500/10"
+                        onMouseEnter={() => hoverTimeoutRef.current && clearTimeout(hoverTimeoutRef.current)}
                       >
-                        <div className="p-6">
-                          <div className="grid grid-cols-2 gap-x-6 gap-y-2">
-                            {industriesItems.map((item) => (
-                              <a
-                                key={item.name}
-                                href={item.href}
-                                className="group flex items-start gap-4 p-3 rounded-lg hover:bg-blue-100/75 transition-colors cursor-pointer"
-                                onClick={() => {
-                                  setShowIndustries(false);
-                                  setHoveredIndustries(false);
-                                }}
-                              >
-                                <item.icon className="w-5 h-5 text-gray-500 group-hover:text-violet-600 flex-shrink-0 mt-0.5" />
-                                <div>
-                                  <p className="text-sm font-semibold text-gray-900">
-                                    {item.name}
-                                  </p>
-                                  <p className="text-xs text-gray-500 mt-1 leading-snug">
-                                    {item.description}
-                                  </p>
-                                </div>
-                              </a>
-                            ))}
-                          </div>
+                        <div className="grid gap-7 md:grid-cols-2 xl:grid-cols-3">
+                          {group.sections.map((section) => (
+                            <section key={section.heading}>
+                              <h3 className="mb-3 border-b border-slate-100 pb-2 text-xs font-bold uppercase tracking-wider text-slate-500">
+                                {section.heading}
+                              </h3>
+                              <div className="space-y-1">
+                                {section.items.map((item) => (
+                                  <a
+                                    key={`${item.href}-${item.name}`}
+                                    href={item.href}
+                                    className="group flex items-start gap-3 rounded-lg p-2.5 transition-colors hover:bg-indigo-50"
+                                    onClick={() => setActiveNavMenu(null)}
+                                  >
+                                    <item.icon className="mt-0.5 h-4 w-4 shrink-0 text-slate-500 group-hover:text-indigo-600" />
+                                    <span className="min-w-0">
+                                      <span className="block text-sm font-semibold text-slate-900 group-hover:text-indigo-700">{item.name}</span>
+                                      <span className="mt-0.5 block text-xs leading-snug text-slate-500">{item.description}</span>
+                                    </span>
+                                  </a>
+                                ))}
+                              </div>
+                            </section>
+                          ))}
                         </div>
                       </div>
                     )}
                   </div>
-
-                  {/* Blog Link */}
-                  <Link
-                    href="/blog"
-                    className="inline-block text-gray-700 font-semibold transition-colors hover:text-purple-600 cursor-pointer py-2"
-                  >
-                    Blog
-                  </Link>
-
-                  {/* Tools Link */}
-                  <Link
-                    href="/tools"
-                    className="inline-block text-gray-700 font-semibold transition-colors hover:text-purple-600 cursor-pointer py-2"
-                  >
-                    Tools
-                  </Link>
-
-                  {/* Compare Link */}
-                  <Link
-                    href="/compare"
-                    className="inline-block text-gray-700 font-semibold transition-colors hover:text-purple-600 cursor-pointer py-2"
-                  >
-                    Compare
-                  </Link>
-
-                  {/* Resources Link */}
-                  <Link
-                    href="/resources"
-                    className="inline-block text-gray-700 font-semibold transition-colors hover:text-purple-600 cursor-pointer py-2"
-                  >
-                    Resources
-                  </Link>
-                </div>
+                );
+              })}
+            </nav>
 
                 {/* Desktop: Contact & Actions */}
                 <div className="hidden lg:flex items-center gap-4">
@@ -915,99 +876,39 @@ export default function Navbar() {
               >
                 Home
               </Link>
-              <Link
-                href="/blog"
-                className="block border-b border-gray-200 py-3 text-lg text-gray-700 transition-colors hover:text-purple-600 cursor-pointer"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                Blog
-              </Link>
-              <Link
-                href="/tools"
-                className="block border-b border-gray-200 py-3 text-lg text-gray-700 transition-colors hover:text-purple-600 cursor-pointer"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                Tools
-              </Link>
-              <Link
-                href="/compare"
-                className="block border-b border-gray-200 py-3 text-lg text-gray-700 transition-colors hover:text-purple-600 cursor-pointer"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                Compare
-              </Link>
-              <Link
-                href="/resources"
-                className="block border-b border-gray-200 py-3 text-lg text-gray-700 transition-colors hover:text-purple-600 cursor-pointer"
-                onClick={() => setIsMenuOpen(false)}
-              >
-                Resources
-              </Link>
-
-              {/* Products Accordion */}
-              <details className="group border-b border-gray-200">
-                <summary className="flex cursor-pointer list-none items-center justify-between py-3 text-lg font-medium text-gray-700 transition-colors hover:text-purple-600">
-                  Products
-                  <ChevronDown className="h-4 w-4 text-gray-500 transition-transform group-open:rotate-180" />
-                </summary>
-                <div className="pb-4 pl-2">
-                  {Object.entries(productsMenuItems).map(([category, items]) => (
-                    <div key={category} className="mb-4 last:mb-0">
-                      <div className="mb-2 text-xs font-bold uppercase tracking-wider text-gray-500">
-                        {category}
+              {navGroups.map((group) => (
+                <details key={group.label} className="group border-b border-gray-200">
+                  <summary className="flex cursor-pointer list-none items-center justify-between py-3 text-lg font-medium text-gray-700 transition-colors hover:text-purple-600">
+                    {group.label}
+                    <ChevronDown className="h-4 w-4 text-gray-500 transition-transform group-open:rotate-180" />
+                  </summary>
+                  <div className="pb-4 pl-2">
+                    {group.sections.map((section) => (
+                      <div key={section.heading} className="mb-4 last:mb-0">
+                        <div className="mb-2 text-xs font-bold uppercase tracking-wider text-gray-500">
+                          {section.heading}
+                        </div>
+                        <div className="space-y-1">
+                          {section.items.map((item) => (
+                            <a
+                              key={`${item.href}-${item.name}`}
+                              href={item.href}
+                              className="flex items-start gap-3 rounded-lg p-2 text-gray-700 transition-colors hover:bg-purple-100 hover:text-purple-700 cursor-pointer"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              <item.icon className="h-4 w-4 flex-shrink-0 mt-0.5" />
+                              <div className="flex-1">
+                                <span className="text-sm block font-medium">{item.name}</span>
+                                <span className="text-xs text-gray-500 block mt-1">{item.description}</span>
+                              </div>
+                            </a>
+                          ))}
+                        </div>
                       </div>
-                      <div className="space-y-1">
-                        {items.map((item) => (
-                          <a
-                            key={item.name}
-                            href={item.href}
-                            className="flex items-start gap-3 rounded-lg p-2 text-gray-700 transition-colors hover:bg-purple-100 hover:text-purple-700 cursor-pointer"
-                            onClick={() => setIsMenuOpen(false)}
-                          >
-                            <item.icon className="h-4 w-4 flex-shrink-0 mt-0.5" />
-                            <div className="flex-1">
-                              <span className="text-sm block font-medium">
-                                {item.name}
-                              </span>
-                              <span className="text-xs text-gray-500 block mt-1">
-                                {item.description}
-                              </span>
-                            </div>
-                          </a>
-                        ))}
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </details>
-
-              {/* Industries Accordion */}
-              <details className="group border-b border-gray-200">
-                <summary className="flex cursor-pointer list-none items-center justify-between py-3 text-lg font-medium text-gray-700 transition-colors hover:text-purple-600">
-                  Industries
-                  <ChevronDown className="h-4 w-4 text-gray-500 transition-transform group-open:rotate-180" />
-                </summary>
-                <div className="pb-4 pl-2 space-y-1">
-                  {industriesItems.map((item) => (
-                    <a
-                      key={item.name}
-                      href={item.href}
-                      className="flex items-start gap-3 rounded-lg p-2 text-gray-700 transition-colors hover:bg-purple-100 hover:text-purple-700 cursor-pointer"
-                      onClick={() => setIsMenuOpen(false)}
-                    >
-                      <item.icon className="h-4 w-4 flex-shrink-0 mt-0.5" />
-                      <div className="flex-1">
-                        <span className="text-sm block font-medium">
-                          {item.name}
-                        </span>
-                        <span className="text-xs text-gray-500 block mt-1">
-                          {item.description}
-                        </span>
-                      </div>
-                    </a>
-                  ))}
-                </div>
-              </details>
+                    ))}
+                  </div>
+                </details>
+              ))}
 
               {/* Contact Accordion */}
               <details className="group border-b border-gray-200">

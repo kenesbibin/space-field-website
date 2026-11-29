@@ -4,7 +4,7 @@ import { PersonaTemplate } from '@/components/templates/PersonaTemplate';
 import { PERSONAS_DATA } from '@/lib/seo-data';
 
 export const metadata: Metadata = {
-  title: PERSONAS_DATA['property-developers'].title,
+  title: 'Property Development Field Inspections',
   description: PERSONAS_DATA['property-developers'].description,
   alternates: {
     canonical: 'https://spacecapture.ai/who-we-serve/property-developers',

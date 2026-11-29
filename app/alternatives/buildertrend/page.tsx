@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import { AlternativesTemplate } from "@/components/seo/AlternativesTemplate";
 
 export const metadata: Metadata = {
-  title: "Buildertrend Alternative | SpaceCapture",
+  title: "Buildertrend Alternative",
   description:
     "Looking for a Buildertrend alternative? SpaceCapture offers mobile-first field inspections, AI defect detection, and offline capability for construction teams.",
   keywords: [

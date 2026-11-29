@@ -12,7 +12,7 @@ import {
 } from "@/components/seo/BreadcrumbListSchema";
 
 export const metadata = {
-  title: "Construction & Field Inspection Glossary | SpaceCapture",
+  title: "Construction & Field Inspection Glossary",
   description:
     "The complete construction and field inspection glossary. Learn key terms like punch list, site inspection, BIM, AI defect detection, RFI, change order, and more.",
   keywords: [

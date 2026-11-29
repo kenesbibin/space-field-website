@@ -6,7 +6,7 @@ import HostingSection from '@/components/HostingSection';
 
 // SEO Metadata
 export const metadata: Metadata = {
-  title: 'Hosting & Deployment Options | SpaceCapture',
+  title: 'Hosting & Deployment Options',
   description: 'Choose from SaaS, Private Cloud, or On-Premise hosting. SpaceCapture offers flexible deployment models for enterprise security and data residency.',
   keywords: ['saas hosting', 'on-premise software', 'private cloud', 'data residency', 'self-hosted', 'enterprise security', 'SpaceCapture'],
   alternates: {

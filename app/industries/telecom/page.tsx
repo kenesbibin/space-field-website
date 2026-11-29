@@ -8,7 +8,7 @@ import { INDUSTRIES_DATA } from '@/lib/seo-data';
 
 // SEO Metadata
 export const metadata: Metadata = {
-  title: 'Telecommunication Field Management Software | SpaceCapture',
+  title: 'Telecommunication Field Management Software',
   description: 'Manage telecom infrastructure, fiber deployment, and tower maintenance with Space Field. An offline-capable app for telecom field technicians.',
   keywords: ['telecom software', 'tower inspection', 'fiber deployment', 'field service management', '5G rollout', 'Space Field'],
   alternates: {

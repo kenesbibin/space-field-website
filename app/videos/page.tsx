@@ -5,7 +5,7 @@ import { VIDEOS } from '@/lib/video-data';
 import { Play, Film } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Video Gallery | SpaceCapture',
+  title: 'Video Gallery',
   description: 'Watch tutorial videos and demos for SpaceCapture field inspection software. Learn how AI-powered defect detection transforms your construction workflows.',
   alternates: {
     canonical: 'https://spacecapture.ai/videos',

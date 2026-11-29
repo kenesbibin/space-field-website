@@ -5,7 +5,7 @@ import ReportsSection from '@/components/ReportSection';
 
 // SEO Metadata
 export const metadata: Metadata = {
-  title: 'Deep Insights & Analytics | SpaceCapture',
+  title: 'Deep Insights & Analytics',
   description: 'Transform field data into actionable intelligence with SpaceCapture. Real-time dashboards, custom PDF reporting, and automated analytics for smarter decisions.',
   keywords: ['field analytics', 'reporting dashboard', 'construction data', 'custom reports', 'business intelligence', 'SpaceCapture'],
   alternates: {

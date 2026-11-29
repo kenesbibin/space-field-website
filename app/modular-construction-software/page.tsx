@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Modular Construction Software for Off-Site Builders',
+  title: 'Modular Construction Software',
   description:
     'Field software for modular and prefab construction. Track factory production, site delivery, and on-site assembly in one mobile platform with AI defect detection.',
   keywords: [

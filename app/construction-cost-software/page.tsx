@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Construction Cost Software | Estimating & Cost Tracking',
+  title: 'Construction Cost Software',
   description:
     'Field-aware construction cost software. Estimating, bidding, daily cost tracking, and budget alerts in one platform. Integrates with Procore, QuickBooks, Xero, and Sage.',
   keywords: [

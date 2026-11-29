@@ -5,7 +5,7 @@ import { ComparisonTable } from '@/components/seo/ComparisonTable';
 import { FaqSection } from '@/components/seo/FaqSection';
 
 export const metadata: Metadata = {
-  title: 'Field Data Capture Software | Accurate Construction Data',
+  title: 'Field Data Capture Software',
   description: 'Capture accurate field data with ease. Our mobile software simplifies forms, photos, and daily logs for construction teams.',
   keywords: ['field data capture software', 'mobile forms', 'data collection app', 'construction data', 'field reporting'],
   alternates: {

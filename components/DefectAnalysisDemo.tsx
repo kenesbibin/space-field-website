@@ -167,9 +167,9 @@ const DefectAnalysisDemo = () => {
                 </div>
 
                 <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
-                    See What Others <br/>
+                    AI Construction Defect Detection: <br/>
                     <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-indigo-500">
-                        Miss Completely.
+                        See What Others Miss.
                     </span>
                 </h1>
 

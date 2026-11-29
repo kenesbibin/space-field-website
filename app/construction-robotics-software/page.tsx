@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Construction Robotics Software | AI for Modern Builders',
+  title: 'Construction Robotics Software',
   description:
     'Field software for construction robotics, automation, and AI. Integrate drone inspections, robotic layout, and AI defect detection into your construction workflow.',
   keywords: [

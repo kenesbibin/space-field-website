@@ -13,7 +13,7 @@ const TOOLS = [
 ];
 
 export const metadata: Metadata = {
-    title: 'Free Construction Tools & Project Automation Calculators | SpaceCapture',
+    title: 'Free Construction Tools & Calculators',
     description: 'Access our suite of free construction tools and project automation calculators: asphalt and concrete estimators, labor burden tools, CAD viewers, and more. Built for field engineers to automate workflows.',
     keywords: [
         'construction tools',

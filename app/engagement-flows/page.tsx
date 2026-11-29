@@ -6,7 +6,7 @@ import EngagementFlowsSection from '@/components/EngagementFLowSection';
 
 
 export const metadata: Metadata = {
-  title: 'Automated Engagement Flows | SpaceCapture',
+  title: 'Automated Engagement Flows',
   description: 'Automate field operations with SpaceCaptures visual workflow builder. Create triggers, route tasks, and send notifications using real-time data.',
   keywords: ['workflow automation', 'field operations logic', 'if this then that', 'process automation', 'automated dispatch', 'SpaceCapture'],
   alternates: {

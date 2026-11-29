@@ -6,7 +6,7 @@ import SwitchingCalculator from "@/components/SwitchingCalculator";
 import CallToAction from "@/components/CallToAction";
 
 export const metadata: Metadata = {
-  title: "Switching Cost Calculator | SpaceCapture",
+  title: "Switching Cost Calculator",
   description: "Calculate how much money you are wasting on manual data entry and static forms. See your potential ROI with SpaceCapture AI.",
   alternates: {
     canonical: 'https://spacecapture.ai/tools/switching-calculator',

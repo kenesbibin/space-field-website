@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Cladding Inspection Software for Facade & Wall Systems',
+  title: 'Cladding Inspection Software',
   description:
     'Field software for cladding, facade, and wall-system inspections. Mobile capture, AI defect detection, and audit-ready reports for high-rise and low-rise buildings.',
   keywords: [

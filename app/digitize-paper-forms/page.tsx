@@ -5,7 +5,7 @@ import DigitizePaperSection from "@/components/DigitizePaperSection";
 import Features from "@/components/Features";
 
 export const metadata: Metadata = {
-  title: "Convert Excel Checklists to Mobile App | Paperless Construction Forms",
+  title: "Convert Excel Checklists to Mobile App",
   description: "Transform paper forms and Excel sheets into a digital daily construction report app. AI-powered paperless safety audit software for field teams.",
   alternates: {
     canonical: "https://spacecapture.ai/digitize-paper-forms",

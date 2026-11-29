@@ -5,7 +5,7 @@ import CallToAction from '@/components/CallToAction';
 import RelatedTools from '@/components/tools/RelatedTools';
 
 export const metadata: Metadata = {
-    title: 'Free Online CAD Viewer | View DWG & DXF Files Instantly',
+    title: 'Free Online CAD Viewer',
     description: 'View AutoCAD files online for free. No software installation needed. Supports .dwg and .dxf formats. Secure, fast, and easy to use.',
     keywords: ['online cad viewer', 'free dwg viewer', 'view dwg online', 'dxf viewer', 'autocad viewer online', 'free cad viewer'],
     alternates: {

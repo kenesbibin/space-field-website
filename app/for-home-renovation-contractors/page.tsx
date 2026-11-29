@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Software for Home Renovation Contractors | SpaceCapture',
+  title: 'Software for Home Renovation Contractors',
   description:
     'Field software for home renovation, remodel, and renovation contractors. Document work, prove progress, manage change orders, and get paid faster — all from your phone.',
   keywords: [

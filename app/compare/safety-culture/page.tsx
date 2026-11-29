@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
+import { CompetitorEvaluationGuide } from '@/components/seo/CompetitorEvaluationGuide';
 
 export const metadata: Metadata = {
   title:
-    "SpaceCapture vs SafetyCulture (iAuditor) — Construction Inspection Software Comparison",
+    "SpaceCapture vs SafetyCulture: Inspections",
   description:
     "Compare SpaceCapture and SafetyCulture (iAuditor) for construction inspections. Explore AI defect detection, snagging workflows, offline inspections, and smart reporting for construction teams.",
   keywords: [
@@ -152,6 +153,8 @@ export default function Page() {
             SpaceCapture provides a more specialized solution.
           </p>
         </section>
+
+        <CompetitorEvaluationGuide competitor="SafetyCulture" category="compare" />
 
         {/* FAQ — HUGE SEO BOOST */}
         <section>

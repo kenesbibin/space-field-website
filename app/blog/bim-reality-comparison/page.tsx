@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import { BlogPostLayout } from '@/components/blog/BlogPostLayout';
 import CallToAction from '@/components/CallToAction';
+import { PracticalWorkflowExtension } from '@/components/blog/PracticalWorkflowExtension';
 
 export const metadata: Metadata = {
   title: 'BIM-to-Reality AI for Construction Rework',
@@ -152,6 +153,21 @@ export default function ArticlePage() {
           <p className="text-lg mb-8">
             SpaceCapture makes BIM-to-reality comparison accessible, automated, and field-friendly. If rework from installation deviations is eating into your profitability, it’s time to close the gap between design intent and physical reality.
           </p>
+
+          <PracticalWorkflowExtension
+            topic="BIM-to-Reality Verification"
+            intro="A model overlay can support a field review only when model coordinates, capture alignment and acceptance tolerances are understood. Treat the comparison as a way to surface a question for the project team, then use approved survey methods and design review to determine whether the condition is acceptable."
+            steps={[
+              { title: 'Choose a verifiable checkpoint', detail: 'Select an installation stage before work is concealed, such as a sleeve layout or equipment placement that can be visually checked.' },
+              { title: 'Confirm model and revision', detail: 'Use the approved model revision and identify the coordinate system and area relevant to the comparison.' },
+              { title: 'Capture with alignment in mind', detail: 'Record sufficient visual context and control points for the chosen comparison method; note any capture limitations.' },
+              { title: 'Review deviations against tolerances', detail: 'Compare the surfaced difference with project specifications and have the authorized design or quality role assess its significance.' },
+              { title: 'Document resolution', detail: 'Record whether the team accepted the condition, requested correction or needs a survey or specialist check.' },
+            ]}
+            limitations="A visual overlay is not a survey and cannot establish precise dimensional compliance without suitable controls and verified measurement methods. Model revisions may be incomplete, captures may be misaligned, and concealed elements may not be visible. Follow the project’s approved BIM, survey and design-change procedures."
+            checklist={['Verify model revision and coordinate reference.', 'Set tolerance criteria with the design team.', 'Capture before the element becomes concealed.', 'Validate critical dimensions with approved measurement tools.', 'Keep the deviation review and disposition in the project record.']}
+            fieldNotes="Choose checkpoints where the cost of correction increases after the next trade begins. Record which model version was used and who is authorized to interpret a difference. If a comparison flags a discrepancy, route it through the project's RFI, non-conformance or field-change process; do not direct a crew to alter installed work from an unverified visual overlay alone. Keep the issue, response and verified disposition linked for later coordination."
+          />
 
         </div>
       </BlogPostLayout>

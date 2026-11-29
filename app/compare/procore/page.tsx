@@ -1,5 +1,16 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Check, ClipboardCheck, Eye, Layers3, Scale, Workflow } from 'lucide-react';
+import { CompetitorEvaluationGuide } from '@/components/seo/CompetitorEvaluationGuide';
+
+export const metadata: Metadata = {
+  title: 'SpaceCapture vs Procore: Field Comparison',
+  description:
+    'Compare SpaceCapture and Procore for field inspections, project coordination, evidence capture, integrations and your team’s day-to-day construction workflow.',
+  alternates: {
+    canonical: 'https://spacecapture.ai/compare/procore',
+  },
+};
 
 const comparisonRows = [
   { feature: 'Primary focus', space: 'Field inspections, visual evidence, and AI-assisted workflows', procore: 'Broad construction project management and collaboration' },
@@ -114,6 +125,8 @@ export default function ProcoreComparisonPage() {
           ))}
         </div>
       </section>
+
+      <CompetitorEvaluationGuide competitor="Procore" category="compare" />
 
       <section className="bg-blue-700 py-14 text-white sm:py-16">
         <div className="container mx-auto flex max-w-6xl flex-col gap-6 px-4 sm:px-6 md:flex-row md:items-center md:justify-between">

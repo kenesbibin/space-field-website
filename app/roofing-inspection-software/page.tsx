@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Roofing Inspection Software | AI-Powered Roof Condition Assessments',
+  title: 'Roofing Inspection Software',
   description: 'AI-powered roofing inspection software for contractors and adjusters. Document roof conditions, storm damage, and material assessments with drone and mobile capture.',
   keywords: ['roofing inspection software', 'roof inspection app', 'roof damage assessment'],
   alternates: {

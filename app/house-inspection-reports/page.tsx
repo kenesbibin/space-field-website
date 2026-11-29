@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'House & Building Inspection Reports Software | Sample Templates',
+  title: 'House & Building Inspection Reports Software',
   description:
     'Generate house, building, and property inspection reports in minutes. Branded PDF reports with photo evidence, e-signatures, and AI defect detection — all from your phone.',
   keywords: [

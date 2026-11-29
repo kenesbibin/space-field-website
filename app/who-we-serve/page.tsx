@@ -11,7 +11,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Industries & Teams We Serve | SpaceCapture Field Software',
+  title: 'Industries & Teams We Serve',
   description: 'SpaceCapture is built for general contractors, subcontractors, facility managers, property developers, and architects who need AI-powered field inspections.',
   alternates: {
     canonical: 'https://spacecapture.ai/who-we-serve',

@@ -42,7 +42,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroSubtitle:
       "Cal/OSHA-aligned field inspections, seismic and Title 24 reporting, and AI defect detection for California's $400B construction market.",
     metaTitle:
-      "Field Inspection Software California | SpaceCapture",
+      "Field Inspection Software California",
     metaDescription:
       "AI-powered field inspection software for California construction, energy, and infrastructure projects. Cal/OSHA-aligned safety checks, Title 24 documentation, and offline mobile capture.",
     metaKeywords: [
@@ -130,7 +130,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Texas",
     heroSubtitle:
       "Heat-safe, OSHA-aligned field inspections for Texas construction, oil & gas, and wind energy projects.",
-    metaTitle: "Field Inspection Software Texas | SpaceCapture",
+    metaTitle: "Field Inspection Software Texas",
     metaDescription:
       "AI field inspection software for Texas construction, oil & gas, and energy projects. Heat illness prevention, OSHA compliance, and offline mobile capture.",
     metaKeywords: [
@@ -211,7 +211,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in New York",
     heroSubtitle:
       "FISP / Local Law 11, NYC DOB, and NYS DEC compliance in one mobile platform.",
-    metaTitle: "Field Inspection Software New York | SpaceCapture",
+    metaTitle: "Field Inspection Software New York",
     metaDescription:
       "AI field inspection software for New York construction. FISP / Local Law 11 facade inspections, NYC DOB compliance, NYS DEC reporting, and offline capture.",
     metaKeywords: [
@@ -271,7 +271,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Florida",
     heroSubtitle:
       "Hurricane-ready, FBC-compliant field inspections for Florida construction and insurance claims.",
-    metaTitle: "Field Inspection Software Florida | SpaceCapture",
+    metaTitle: "Field Inspection Software Florida",
     metaDescription:
       "AI field inspection software for Florida construction. FBC compliance, hurricane inspections, insurance claims, and offline mobile capture.",
     metaKeywords: [
@@ -346,7 +346,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Illinois",
     heroSubtitle:
       "IDOL, IEPA, and Chicago Building Code compliance in one mobile platform.",
-    metaTitle: "Field Inspection Software Illinois | SpaceCapture",
+    metaTitle: "Field Inspection Software Illinois",
     metaDescription:
       "AI field inspection software for Illinois and Chicago construction. IDOL, IEPA, and Chicago Building Code compliance, with offline mobile capture.",
     metaKeywords: [
@@ -398,7 +398,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Pennsylvania",
     heroSubtitle:
       "UCC, DEP, and Philadelphia compliance for Pennsylvania construction.",
-    metaTitle: "Field Inspection Software Pennsylvania | SpaceCapture",
+    metaTitle: "Field Inspection Software Pennsylvania",
     metaDescription:
       "AI field inspection software for Pennsylvania construction. UCC, PA DEP, and Philadelphia code compliance, with offline mobile capture.",
     metaKeywords: [
@@ -449,7 +449,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Ohio",
     heroSubtitle:
       "Ohio Building Code, Ohio EPA, and BWC compliance for Ohio construction and manufacturing.",
-    metaTitle: "Field Inspection Software Ohio | SpaceCapture",
+    metaTitle: "Field Inspection Software Ohio",
     metaDescription:
       "AI field inspection software for Ohio construction and manufacturing. Ohio Building Code, Ohio EPA, and BWC compliance, with offline mobile capture.",
     metaKeywords: [
@@ -503,7 +503,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Georgia",
     heroSubtitle:
       "Georgia State Codes, EPD, and OSHA-aligned inspections for Georgia construction.",
-    metaTitle: "Field Inspection Software Georgia | SpaceCapture",
+    metaTitle: "Field Inspection Software Georgia",
     metaDescription:
       "AI field inspection software for Georgia construction. State codes, GA EPD, and OSHA-aligned inspections, with offline mobile capture.",
     metaKeywords: [
@@ -554,7 +554,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in North Carolina",
     heroSubtitle:
       "NC Building Code, NCDEQ, and Charlotte-Mecklenburg compliance for North Carolina construction.",
-    metaTitle: "Field Inspection Software North Carolina | SpaceCapture",
+    metaTitle: "Field Inspection Software North Carolina",
     metaDescription:
       "AI field inspection software for North Carolina construction. NC Building Code, NCDEQ, and Charlotte-Mecklenburg compliance, with offline mobile capture.",
     metaKeywords: [
@@ -605,7 +605,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Michigan",
     heroSubtitle:
       "Michigan Building Code, EGLE, and Detroit compliance for Michigan construction and manufacturing.",
-    metaTitle: "Field Inspection Software Michigan | SpaceCapture",
+    metaTitle: "Field Inspection Software Michigan",
     metaDescription:
       "AI field inspection software for Michigan construction and manufacturing. Michigan Building Code, EGLE, and Detroit compliance, with offline mobile capture.",
     metaKeywords: [
@@ -656,7 +656,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in New Jersey",
     heroSubtitle:
       "NJ UCC, NJDEP, and DCA compliance for New Jersey construction.",
-    metaTitle: "Field Inspection Software New Jersey | SpaceCapture",
+    metaTitle: "Field Inspection Software New Jersey",
     metaDescription:
       "AI field inspection software for New Jersey construction. NJ UCC, NJDEP, and DCA compliance, with offline mobile capture.",
     metaKeywords: [
@@ -706,7 +706,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Virginia",
     heroSubtitle:
       "USBC, VDEQ, and VOSH compliance for Virginia construction and data centers.",
-    metaTitle: "Field Inspection Software Virginia | SpaceCapture",
+    metaTitle: "Field Inspection Software Virginia",
     metaDescription:
       "AI field inspection software for Virginia construction. USBC, VDEQ, and VOSH compliance, with offline mobile capture.",
     metaKeywords: [
@@ -758,7 +758,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Washington",
     heroSubtitle:
       "Washington State Building Code, Department of Labor & Industries, and Seattle-specific compliance.",
-    metaTitle: "Field Inspection Software Washington | SpaceCapture",
+    metaTitle: "Field Inspection Software Washington",
     metaDescription:
       "AI field inspection software for Washington state construction. WSBC, L&I, and Seattle compliance, with offline mobile capture.",
     metaKeywords: [
@@ -808,7 +808,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Arizona",
     heroSubtitle:
       "ICA, ADEQ, and OSHA-Arizona compliance for Arizona construction and heat-safety.",
-    metaTitle: "Field Inspection Software Arizona | SpaceCapture",
+    metaTitle: "Field Inspection Software Arizona",
     metaDescription:
       "AI field inspection software for Arizona construction. ICA, ADEQ, and OSHA-Arizona compliance, with offline mobile capture.",
     metaKeywords: [
@@ -859,7 +859,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Massachusetts",
     heroSubtitle:
       "Mass Building Code, DEP, and Boston-specific compliance for Massachusetts construction.",
-    metaTitle: "Field Inspection Software Massachusetts | SpaceCapture",
+    metaTitle: "Field Inspection Software Massachusetts",
     metaDescription:
       "AI field inspection software for Massachusetts construction. Mass Building Code, DEP, and Boston-specific compliance, with offline mobile capture.",
     metaKeywords: [
@@ -909,7 +909,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Tennessee",
     heroSubtitle:
       "State Fire Marshal, TDEC, and TN DOL compliance for Tennessee construction.",
-    metaTitle: "Field Inspection Software Tennessee | SpaceCapture",
+    metaTitle: "Field Inspection Software Tennessee",
     metaDescription:
       "AI field inspection software for Tennessee construction. State Fire Marshal, TDEC, and TN DOL compliance, with offline mobile capture.",
     metaKeywords: [
@@ -959,7 +959,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Indiana",
     heroSubtitle:
       "Indiana Building Code, IDEM, and IOSHA compliance for Indiana construction and life sciences.",
-    metaTitle: "Field Inspection Software Indiana | SpaceCapture",
+    metaTitle: "Field Inspection Software Indiana",
     metaDescription:
       "AI field inspection software for Indiana construction. Indiana Building Code, IDEM, and IOSHA compliance, with offline mobile capture.",
     metaKeywords: [
@@ -1009,7 +1009,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Missouri",
     heroSubtitle:
       "Missouri Building Code, MDNR, and MoDOL compliance for Missouri construction.",
-    metaTitle: "Field Inspection Software Missouri | SpaceCapture",
+    metaTitle: "Field Inspection Software Missouri",
     metaDescription:
       "AI field inspection software for Missouri construction. Missouri Building Code, MDNR, and MoDOL compliance, with offline mobile capture.",
     metaKeywords: [
@@ -1059,7 +1059,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Maryland",
     heroSubtitle:
       "Maryland Building Code, MDE, and MOSH compliance for Maryland construction.",
-    metaTitle: "Field Inspection Software Maryland | SpaceCapture",
+    metaTitle: "Field Inspection Software Maryland",
     metaDescription:
       "AI field inspection software for Maryland construction. Maryland Building Code, MDE, and MOSH compliance, with offline mobile capture.",
     metaKeywords: [
@@ -1110,7 +1110,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Colorado",
     heroSubtitle:
       "Colorado Building Code, CDPHE, and OSHA-aligned inspections for Colorado construction.",
-    metaTitle: "Field Inspection Software Colorado | SpaceCapture",
+    metaTitle: "Field Inspection Software Colorado",
     metaDescription:
       "AI field inspection software for Colorado construction. Colorado Building Code, CDPHE, and OSHA-aligned inspections, with offline mobile capture.",
     metaKeywords: [
@@ -1159,7 +1159,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Dubai",
     heroSubtitle:
       "Dubai Municipality and Trakhees-compliant field inspections for UAE construction and real estate.",
-    metaTitle: "Field Inspection Software Dubai | SpaceCapture",
+    metaTitle: "Field Inspection Software Dubai",
     metaDescription:
       "AI field inspection software for Dubai construction. DM and Trakhees compliance, heat-stress tracking, multilingual support, and offline mobile capture.",
     metaKeywords: [
@@ -1214,7 +1214,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Singapore",
     heroSubtitle:
       "BCA, CONQUAS, and Smart Nation-aligned field inspections for Singapore construction.",
-    metaTitle: "Field Inspection Software Singapore | SpaceCapture",
+    metaTitle: "Field Inspection Software Singapore",
     metaDescription:
       "AI field inspection software for Singapore construction. BCA, CONQUAS, and Smart Nation IDD compliance, with offline mobile capture.",
     metaKeywords: [
@@ -1268,7 +1268,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in London",
     heroSubtitle:
       "Building Regulations, CDM 2015, and BREEAM-compliant field inspections for UK construction.",
-    metaTitle: "Field Inspection Software London | SpaceCapture",
+    metaTitle: "Field Inspection Software London",
     metaDescription:
       "AI field inspection software for London and UK construction. Building Regulations, CDM 2015, and BREEAM compliance, with offline mobile capture.",
     metaKeywords: [
@@ -1323,7 +1323,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Toronto",
     heroSubtitle:
       "OBC, Toronto Green Standard, and OH&S-compliant field inspections for Canadian construction.",
-    metaTitle: "Field Inspection Software Toronto | SpaceCapture",
+    metaTitle: "Field Inspection Software Toronto",
     metaDescription:
       "AI field inspection software for Toronto and Canadian construction. OBC, Toronto Green Standard, and OH&S compliance, with offline mobile capture.",
     metaKeywords: [
@@ -1372,7 +1372,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Sydney",
     heroSubtitle:
       "NCC, SafeWork NSW, and Green Star-compliant field inspections for Australian construction.",
-    metaTitle: "Field Inspection Software Sydney | SpaceCapture",
+    metaTitle: "Field Inspection Software Sydney",
     metaDescription:
       "AI field inspection software for Sydney and Australian construction. NCC, SafeWork NSW, and Green Star compliance, with offline mobile capture.",
     metaKeywords: [
@@ -1420,7 +1420,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Mumbai",
     heroSubtitle:
       "NBC, MCGM, and BIS-compliant field inspections for Indian construction and infrastructure.",
-    metaTitle: "Field Inspection Software Mumbai | SpaceCapture",
+    metaTitle: "Field Inspection Software Mumbai",
     metaDescription:
       "AI field inspection software for Mumbai and Indian construction. NBC, MCGM, and BIS compliance, with offline mobile capture.",
     metaKeywords: [
@@ -1469,7 +1469,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Abu Dhabi",
     heroSubtitle:
       "DMT, ADNOC, and ADM-compliant field inspections for Abu Dhabi construction and oil & gas.",
-    metaTitle: "Field Inspection Software Abu Dhabi | SpaceCapture",
+    metaTitle: "Field Inspection Software Abu Dhabi",
     metaDescription:
       "AI field inspection software for Abu Dhabi construction. DMT, ADNOC, and ADM compliance, with offline mobile capture.",
     metaKeywords: [
@@ -1517,7 +1517,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Riyadh",
     heroSubtitle:
       "Saudi Building Code, NEOM, and ROSHN-grade field inspections for Saudi construction and giga-projects.",
-    metaTitle: "Field Inspection Software Riyadh | SpaceCapture",
+    metaTitle: "Field Inspection Software Riyadh",
     metaDescription:
       "AI field inspection software for Riyadh construction. Saudi Building Code, NEOM, and ROSHN compliance, with offline mobile capture.",
     metaKeywords: [
@@ -1565,7 +1565,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Doha",
     heroSubtitle:
       "QCS, Ashghal, and FIFA-grade field inspections for Qatar construction and infrastructure.",
-    metaTitle: "Field Inspection Software Doha | SpaceCapture",
+    metaTitle: "Field Inspection Software Doha",
     metaDescription:
       "AI field inspection software for Doha construction. QCS, Ashghal, and FIFA-grade compliance, with offline mobile capture.",
     metaKeywords: [
@@ -1613,7 +1613,7 @@ export const LOCATION_DATA: Record<string, LocationData> = {
     heroTitle: "Field Inspection Software in Hong Kong",
     heroSubtitle:
       "Buildings Department, BEAM Plus, and CIC-compliant field inspections for Hong Kong construction.",
-    metaTitle: "Field Inspection Software Hong Kong | SpaceCapture",
+    metaTitle: "Field Inspection Software Hong Kong",
     metaDescription:
       "AI field inspection software for Hong Kong construction. Buildings Department, BEAM Plus, and CIC compliance, with offline mobile capture.",
     metaKeywords: [

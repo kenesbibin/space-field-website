@@ -13,7 +13,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Field Data Capture Software & Mobile App | SpaceCapture',
+  title: 'Field Data Capture Software & Mobile App',
   description: 'AI-powered field management app for construction. Capture photos, daily logs, and inspection forms offline on iOS and Android.',
   keywords: ['Field Data Capture Software', 'Field Management App', 'Construction Field Software', 'Mobile Construction App'],
   alternates: {

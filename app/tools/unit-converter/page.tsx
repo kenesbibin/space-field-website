@@ -5,7 +5,7 @@ import CallToAction from '@/components/CallToAction';
 import RelatedTools from '@/components/tools/RelatedTools';
 
 export const metadata: Metadata = {
-    title: 'Free Construction Unit Converter | Feet, Inches, Yards, Meters',
+    title: 'Free Construction Unit Converter',
     description: 'Convert jobsite units instantly: length, area, volume, and weight between imperial and metric, plus a feet-and-inches helper.',
     keywords: ['unit converter construction', 'feet to meters converter', 'cubic yard converter', 'construction calculator conversions', 'jobsite unit converter', 'inches to cm'],
     alternates: {

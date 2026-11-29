@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Prefab Construction Software | Prefabricated Building Tools',
+  title: 'Prefab Construction Software',
   description:
     'Field software for prefab and prefabricated construction. Track factory production, transport, and site assembly in one platform with AI defect detection.',
   keywords: [

@@ -4,6 +4,7 @@ import { BlogPostLayout } from '@/components/blog/BlogPostLayout';
 import { AuthorBio } from '@/components/blog/AuthorBio';
 import Link from 'next/link';
 import CallToAction from '@/components/CallToAction';
+import { PracticalWorkflowExtension } from '@/components/blog/PracticalWorkflowExtension';
 
 export const metadata: Metadata = {
   title: 'Geofencing for Large Construction Sites',
@@ -185,6 +186,21 @@ export default function GeofencingPage() {
           <p className="text-lg font-medium mt-8">
             Ready to secure your job site perimeter and your bottom line? Discover how SpaceCapture’s geofencing and <Link href="/field-workforce-management" className="text-orange-600 hover:underline">Field Workforce Management</Link> tools can transform your labor tracking.
           </p>
+
+          <PracticalWorkflowExtension
+            topic="Construction-Site Geofencing"
+            intro="A geofence is only useful when its purpose, boundary and data use are clear to the people affected by it. Treat the setup as an operational policy decision involving workers, site management, payroll and privacy stakeholders—not simply a map setting."
+            steps={[
+              { title: 'Choose the use case', detail: 'Decide whether the boundary supports site check-in, safety muster, a work zone or another documented purpose.' },
+              { title: 'Map the real boundary', detail: 'Use the approved site plan and account for gates, adjacent public areas, temporary entrances and GPS uncertainty.' },
+              { title: 'Set transparent rules', detail: 'Explain what location events are collected, when they are collected, who can view them and how long they are kept.' },
+              { title: 'Test with workers', detail: 'Check entry and exit behavior on supported devices in typical site conditions and provide a clear correction process for missed or inaccurate events.' },
+              { title: 'Review exceptions fairly', detail: 'Have an authorized supervisor review exceptions before using location data for payroll, discipline or compliance decisions.' },
+            ]}
+            limitations="GPS can drift near tall buildings, indoors or around dense infrastructure. A location event is not proof of work performed, nor should it be treated as a definitive attendance record without policy review and a way to correct errors. Requirements for employee monitoring and location-data retention vary by jurisdiction."
+            checklist={['Document the purpose and policy before enabling tracking.', 'Consult worker representatives and privacy or legal advisors.', 'Set approved access, retention and deletion rules.', 'Offer a manual correction route for device or GPS errors.', 'Do not use geofence data as the sole basis for a high-impact decision.']}
+            fieldNotes="Treat boundary changes as controlled operational changes. A large project may open a temporary gate, relocate a work area or share an edge with a public road; each change can affect how an entry event is interpreted. Assign a person to maintain the map, record the effective date and notify workers when the boundary or purpose changes. Review unusual events with the person involved and allow a correction before a time record is finalized."
+          />
 
         </div>
 

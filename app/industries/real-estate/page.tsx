@@ -7,7 +7,7 @@ import { INDUSTRIES_DATA } from '@/lib/seo-data';
 
 // SEO Metadata
 export const metadata: Metadata = {
-  title: 'Real Estate Property Management Software | SpaceCapture',
+  title: 'Real Estate Property Management Software',
   description: 'Streamline property inspections, tenant moved-ins/outs, and maintenance requests with AI-powered field software.',
   keywords: ['property management software', 'real estate inspections', 'tenant turnover', 'field maintenance app', 'Space Field'],
   alternates: {

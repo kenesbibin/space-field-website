@@ -5,7 +5,7 @@ import { Camera, Network, FileCheck, GitBranch, AlertCircle } from 'lucide-react
 import { VERITASGRAPH_FAQS } from '@/lib/veritasgraph-faqs';
 
 export const metadata: Metadata = {
-  title: 'How It Works — Capture to Knowledge Graph to Attributed Answer',
+  title: 'How It Works: Capture to Attributed Answer',
   description:
     'How SpaceCapture turns photos, scans, and 360° captures into a verifiable knowledge graph. Search and AI answers are grounded by VeritasGraph with full source attribution.',
   alternates: {
@@ -127,6 +127,30 @@ export default function HowItWorksPage() {
                 </div>
               ))}
             </div>
+          </div>
+        </section>
+
+        <section className="py-16 bg-white">
+          <div className="container mx-auto max-w-4xl px-6">
+            <h2 className="text-3xl font-bold text-slate-900">How to Verify an Attributed Answer</h2>
+            <p className="text-slate-600 mt-4 leading-relaxed">
+              A useful answer should make it possible to inspect its evidence. When an answer includes source attribution, the reviewer can follow the reference to the capture or record, check whether it supports the claim and decide if the answer is suitable for the task.
+            </p>
+            <ol className="mt-8 space-y-5 list-decimal pl-6 marker:font-bold marker:text-indigo-600">
+              <li><strong>Check the source:</strong> Open the cited capture or record and confirm it belongs to the right project, asset and time period.</li>
+              <li><strong>Compare claim and evidence:</strong> Verify that the source actually supports the statement. A citation makes a claim reviewable; it does not make an incomplete or ambiguous capture conclusive.</li>
+              <li><strong>Review missing context:</strong> Consider whether the question needs information outside the available captures, such as a later inspection, an approved drawing or a specialist assessment.</li>
+              <li><strong>Decide and record:</strong> Use the evidence and your team's procedures to make the operational decision, and record any follow-up needed.</li>
+            </ol>
+            <div className="mt-8 rounded-xl bg-indigo-50 border border-indigo-100 p-6">
+              <h3 className="text-xl font-bold text-indigo-900">What source attribution does—and does not—mean</h3>
+              <p className="text-indigo-900 mt-2 leading-relaxed">
+                Attribution gives a reviewer a path back to source material so they can check a statement. It does not prove that the capture contains every relevant fact, that the capture is current or that an automated interpretation is correct. Keep human review and the team's inspection criteria in the decision loop.
+              </p>
+            </div>
+            <p className="mt-8 text-slate-600 leading-relaxed">
+              The capture step can start with an <a href="/offline-field-inspection-app" className="text-indigo-700 underline">offline field inspection</a>. Teams reviewing images can also explore <a href="/ai-defect-detection" className="text-indigo-700 underline">AI defect detection</a> and confirm suggested findings against the captured evidence.
+            </p>
           </div>
         </section>
 

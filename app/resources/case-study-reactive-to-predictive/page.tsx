@@ -1,4 +1,14 @@
 import React from 'react';
+import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: 'Reactive to Predictive Maintenance',
+  description:
+    'How offline AI inspection can surface a mechanical failure before paper reports arrive, and what that means for predictive maintenance workflows.',
+  alternates: {
+    canonical: 'https://spacecapture.ai/resources/case-study-reactive-to-predictive',
+  },
+};
 import { ArrowRight, TrendingUp, AlertTriangle, CheckCircle, Clock } from 'lucide-react';
 import Link from 'next/link';
 

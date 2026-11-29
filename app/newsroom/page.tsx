@@ -6,7 +6,7 @@ import { BLOG_ARTICLES } from '@/lib/blog-data';
 export const metadata: Metadata = {
   title: 'Newsroom and Company Updates',
   description:
-    'Read SpaceCapture product updates, customer stories, and field operations insights from our team.',
+    'Read SpaceCapture product updates, field operations insights, company news and announcements, with links to related resources.',
   alternates: {
     canonical: 'https://spacecapture.ai/newsroom',
   },

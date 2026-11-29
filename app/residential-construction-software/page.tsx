@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Residential Construction Software for Home Builders',
+  title: 'Residential Construction Software',
   description:
     'Field software for residential construction. Manage single-family, multi-family, and custom home builds from your phone. Inspections, daily reports, and warranty tracking in one platform.',
   keywords: [

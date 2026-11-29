@@ -5,7 +5,7 @@ import CallToAction from '@/components/CallToAction';
 import RelatedTools from '@/components/tools/RelatedTools';
 
 export const metadata: Metadata = {
-    title: 'Free Roofing Shingle Calculator | Squares & Bundles',
+    title: 'Free Roofing Shingle Calculator',
     description: 'Calculate roofing shingles from roof footprint and pitch: roof area, squares, and bundles with a waste factor included.',
     keywords: ['shingle calculator', 'roofing calculator', 'roof squares calculator', 'how many bundles of shingles', 'roof pitch calculator', 'asphalt shingle estimator'],
     alternates: {

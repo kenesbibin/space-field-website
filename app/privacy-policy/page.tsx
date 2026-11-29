@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 export const metadata: Metadata = {
   title: 'Privacy Policy',
   description:
-    'Learn how SpaceCapture collects, uses, shares, and safeguards personal and project information.',
+    'Learn how SpaceCapture collects, uses, shares, and safeguards personal and project information, including account controls and privacy choices.',
   alternates: {
     canonical: 'https://spacecapture.ai/privacy-policy',
   },

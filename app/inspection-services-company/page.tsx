@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Inspection Services Company Software | Inspection Company Tools',
+  title: 'Inspection Services Company Software',
   description:
     'Run an inspection services company with one platform. Schedule, dispatch, capture, report, and invoice — all from a single mobile-first system. Built for multi-inspector firms and franchise networks.',
   keywords: [

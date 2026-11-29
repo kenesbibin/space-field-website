@@ -12,7 +12,7 @@ import {
 } from '@/components/seo/BreadcrumbListSchema';
 
 export const metadata: Metadata = {
-  title: 'Pre-Construction Inspection Software | Pre-Build Site Audits',
+  title: 'Pre-Construction Inspection Software',
   description:
     'Field software for pre-construction, pre-building, and pre-site inspections. Document existing conditions, identify risks, and create a baseline before work begins.',
   keywords: [

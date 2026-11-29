@@ -6,7 +6,7 @@ import { ComparisonTable } from '@/components/seo/ComparisonTable';
 import { FaqSection } from '@/components/seo/FaqSection';
 
 export const metadata: Metadata = {
-  title: 'Construction Inspection Software | Digital QA/QC Checklists',
+  title: 'Construction Inspection Software',
   description: 'Digitize your quality control with our construction inspection software. Create custom checklists, capture photos, and automate punch lists.',
   keywords: ['construction inspection software', 'qa/qc software', 'inspection checklists', 'punch list app', 'digital inspections'],
   alternates: {

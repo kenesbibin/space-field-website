@@ -5,7 +5,7 @@ import CallToAction from '@/components/CallToAction';
 import RelatedTools from '@/components/tools/RelatedTools';
 
 export const metadata: Metadata = {
-  title: 'Free Paint Calculator | Room Painting Estimator',
+  title: 'Free Paint Calculator',
   description: 'Calculate how many gallons of paint and primer you need for your room. accurate paint estimator for walls and ceilings.',
   keywords: ['paint calculator', 'room painting estimator', 'interior painting calculator', 'how much paint do I need', 'wall paint calculator'],
   alternates: {

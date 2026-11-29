@@ -4,9 +4,31 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CallToAction from "@/components/CallToAction";
 import { CheckSquare, FileCheck, RefreshCw, Eye } from "lucide-react";
+import StructuredData from "@/components/seo/StructuredData";
+import { getFaqSchema } from "@/components/seo/FaqSchema";
+
+const ISO_FAQS = [
+  {
+    question: "Are digital signatures valid for ISO 9001?",
+    answer:
+      "Yes. SpaceCapture signatures are time-stamped and legally binding, compliant with e-signature regulations and fully accepted by ISO auditors.",
+  },
+  {
+    question: "Can this work without internet?",
+    answer:
+      "Absolutely. Our offline-first architecture allows full inspection capabilities in remote areas. Data syncs automatically when connectivity is restored.",
+  },
+  {
+    question: "How do I export data for the auditor?",
+    answer:
+      'You can give the auditor "Read-Only" guest access, or export ZIP files containing all PDF reports and high-resolution original photos organized by date or asset ID.',
+  },
+];
+
+const isoFaqSchema = { "@context": "https://schema.org", ...getFaqSchema(ISO_FAQS) };
 
 export const metadata: Metadata = {
-  title: "ISO 9001 Audit Autopilot | SpaceCapture Guide",
+  title: "ISO 9001 Audit Autopilot Guide",
   description: "5 Ways to automate your next ISO Audit using visual proof. Ensure QMS compliance without the paperwork scramble.",
   alternates: {
     canonical: 'https://spacecapture.ai/resources/iso-9001-guide',
@@ -16,6 +38,7 @@ export const metadata: Metadata = {
 const IsoGuidePage = () => {
   return (
     <div className="min-h-screen bg-slate-50">
+      <StructuredData data={isoFaqSchema} />
       <main>
         {/* Header */}
         <section className="pt-32 pb-20 bg-white border-b border-slate-200">
@@ -110,18 +133,12 @@ const IsoGuidePage = () => {
                 <div className="mt-16 border-t border-slate-200 pt-16">
                     <h2 className="text-2xl font-bold text-slate-900 mb-8">Frequently Asked Questions</h2>
                     <div className="space-y-6">
-                        <div>
-                            <h3 className="font-bold text-slate-900 mb-2">Are digital signatures valid for ISO 9001?</h3>
-                            <p className="text-slate-600 text-sm">Yes. SpaceCapture signatures are time-stamped and legally binding, compliant with e-signature regulations and fully accepted by ISO auditors.</p>
-                        </div>
-                        <div>
-                            <h3 className="font-bold text-slate-900 mb-2">Can this work without internet?</h3>
-                            <p className="text-slate-600 text-sm">Absolutely. Our offline-first architecture allows full inspection capabilities in remote areas. Data syncs automatically when connectivity is restored.</p>
-                        </div>
-                         <div>
-                            <h3 className="font-bold text-slate-900 mb-2">How do I export data for the auditor?</h3>
-                            <p className="text-slate-600 text-sm">You can give the auditor "Read-Only" guest access, or export ZIP files containing all PDF reports and high-resolution original photos organized by date or asset ID.</p>
-                        </div>
+                        {ISO_FAQS.map((faq) => (
+                            <div key={faq.question}>
+                                <h3 className="font-bold text-slate-900 mb-2">{faq.question}</h3>
+                                <p className="text-slate-600 text-sm">{faq.answer}</p>
+                            </div>
+                        ))}
                     </div>
                 </div>
                 </div>

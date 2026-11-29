@@ -5,7 +5,7 @@ import { ComparisonTable } from '@/components/seo/ComparisonTable';
 import { FaqSection } from '@/components/seo/FaqSection';
 
 export const metadata: Metadata = {
-  title: 'Defect Detection AI | Automated Construction Quality Analysis',
+  title: 'Defect Detection AI',
   description: 'Automate your defect detection process with AI. Identify construction issues faster and more accurately than manual inspections.',
   keywords: ['defect detection ai', 'automated defect detection', 'ai quality control', 'construction ai', 'visual analysis'],
   alternates: {

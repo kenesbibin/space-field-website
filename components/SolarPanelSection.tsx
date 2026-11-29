@@ -27,12 +27,12 @@ const SolarPanelSection = () => {
                             <span>Solar AI Inspection</span>
                         </div>
 
-                        <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
-                            Maximize Yield with <br/>
+                        <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white leading-tight mb-6">
+                            Solar Panel Inspection AI: <br/>
                             <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-orange-500">
-                                Thermal AI.
+                                Maximize Yield with Thermal AI.
                             </span>
-                        </h2>
+                        </h1>
 
                         <p className="text-xl text-slate-400 mb-8 leading-relaxed">
                             Detect hotspots, micro-cracks, and string failures instantly. Integrate drone thermal imagery with SpaceCapture to audit megawatts of solar assets in minutes, not days.

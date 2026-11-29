@@ -22,7 +22,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
   buildertrend: {
     slug: 'buildertrend',
     competitor: 'Buildertrend',
-    metaTitle: 'Buildertrend Alternative | SpaceCapture AI',
+    metaTitle: 'Buildertrend Alternative',
     metaDescription:
       'Buildertrend is built for home builder scheduling. SpaceCapture adds AI field inspections, mobile-first QA/QC, and customer selections. Compare features.',
     metaKeywords: [
@@ -296,7 +296,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
   coconstruct: {
     slug: 'coconstruct',
     competitor: 'CoConstruct',
-    metaTitle: 'CoConstruct Alternative | SpaceCapture AI',
+    metaTitle: 'CoConstruct Alternative',
     metaDescription:
       'CoConstruct is a custom-home builder tool. SpaceCapture is the modern, AI-native alternative for custom builders and remodelers.',
     metaKeywords: [
@@ -489,7 +489,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
   plangrid: {
     slug: 'plangrid',
     competitor: 'PlanGrid',
-    metaTitle: 'PlanGrid Alternative | SpaceCapture AI',
+    metaTitle: 'PlanGrid Alternative',
     metaDescription:
       'PlanGrid is a sheet-markup and document tool. SpaceCapture adds AI field inspections, native mobile capture, and modern reporting.',
     metaKeywords: [
@@ -553,7 +553,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
   buildern: {
     slug: 'buildern',
     competitor: 'Buildern',
-    metaTitle: 'Buildern Alternative | SpaceCapture AI',
+    metaTitle: 'Buildern Alternative',
     metaDescription:
       'Buildern is a home builder project management tool. SpaceCapture is the AI-native alternative for home builders with mobile inspections.',
     metaKeywords: [
@@ -610,7 +610,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
   revizto: {
     slug: 'revizto',
     competitor: 'Revizto',
-    metaTitle: 'Revizto Alternative | SpaceCapture',
+    metaTitle: 'Revizto Alternative',
     metaDescription:
       'Looking for a Revizto alternative? SpaceCapture offers mobile-first field inspections, AI defect detection, and offline capability for construction teams.',
     metaKeywords: [
@@ -792,7 +792,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
   gocanvas: {
     slug: 'gocanvas',
     competitor: 'GoCanvas',
-    metaTitle: 'GoCanvas Alternative | SpaceCapture AI',
+    metaTitle: 'GoCanvas Alternative',
     metaDescription:
       'Eliminate form fatigue. SpaceCapture replaces manual typing with AI visual capture. The right GoCanvas alternative for speed and accuracy.',
     metaKeywords: [
@@ -878,7 +878,7 @@ export const ALTERNATIVES_DATA: Record<string, AlternativesData> = {
   procore: {
     slug: 'procore',
     competitor: 'Procore',
-    metaTitle: 'Procore Alternative | SpaceCapture AI',
+    metaTitle: 'Procore Alternative',
     metaDescription:
       'Procore handles the office. SpaceCapture handles the field. Switch to the specialized tool for field data capture, visual automation, and defects.',
     metaKeywords: [

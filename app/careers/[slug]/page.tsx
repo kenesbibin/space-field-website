@@ -50,7 +50,14 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     // `absolute` keeps the layout template from appending a second
     // "| SpaceCapture" to this fully-written title.
-    title: { absolute: `${role.title} | SpaceCapture Careers` },
+    title: {
+      absolute:
+        role.slug === 'full-stack-developer'
+          ? 'Full-Stack Developer | SpaceCapture Careers'
+          : role.slug === 'python-developer-ai-cv'
+            ? 'Python Developer, AI Vision | SpaceCapture Careers'
+            : `${role.title} | SpaceCapture Careers`,
+    },
     description: role.summary,
     alternates: {
       canonical: `https://spacecapture.ai/careers/${role.slug}`,

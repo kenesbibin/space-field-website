@@ -102,12 +102,12 @@ const CoreFunctionsSection = () => {
                <span className="text-sm font-bold text-indigo-700 uppercase tracking-wider">SpaceCapture</span>
             </motion.div>
 
-            <motion.h2 variants={itemVariants} className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight mb-6">
+            <motion.h1 variants={itemVariants} className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-slate-900 leading-tight mb-6">
               Core Features <br/>
               <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
                 Overview
               </span>
-            </motion.h2>
+            </motion.h1>
             
             <motion.p variants={itemVariants} className="text-lg text-slate-600 leading-relaxed mb-8">
               SpaceCapture includes all the powerful field data tools you need at an enterprise scale. Create professional, intelligent forms using our extensive list of modules, smart logic, and deep branding options.

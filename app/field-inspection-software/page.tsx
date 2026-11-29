@@ -14,7 +14,7 @@ import {
 import { AlertTriangle, Clock, DollarSign } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Field Inspection Software & App | Mobile Field Inspections',
+  title: 'Field Inspection Software & App',
   description:
     'AI-powered field inspection software for construction, utilities, oil & gas, and telecom teams. Run mobile field inspections offline, capture photo evidence, and generate instant reports from any device.',
   keywords: [
@@ -82,6 +82,16 @@ const faqs = [
     question: 'How quickly can we deploy?',
     answer:
       'Most teams run their first inspection the same day. We provide pre-built templates for the most common inspection types, and our team can help you customize within 24–48 hours for enterprise rollouts.',
+  },
+  {
+    question: 'What does a finished inspection report contain?',
+    answer:
+      'Each report lists every finding with its photos, voice notes, rating, location and the inspector who recorded it, followed by the digital signature. You can export reports as PDF, CSV or JSON, and review sample reports before you start.',
+  },
+  {
+    question: 'Who can see the data inspectors capture?',
+    answer:
+      'Access is role-based. Inspectors capture and submit findings, supervisors review and assign follow-ups, and administrators manage templates, users and exports. Each person sees only what their role allows.',
   },
 ];
 
@@ -207,6 +217,83 @@ export default function Page() {
         </li>
       </ol>
 
+      <h2>How Each Capability Helps in Practice</h2>
+      <h3>Offline capture that matches how inspectors work</h3>
+      <p>
+        Inspections rarely happen where the signal is strong. SpaceCapture stores forms, photos, voice notes and signatures on the
+        device, so an inspector can finish a full walk in a basement, tunnel or remote site. When the phone reconnects, everything
+        syncs in the order it was captured, with nothing to re-enter at a desk.
+      </p>
+      <h3>Evidence attached to the finding, not to a folder</h3>
+      <p>
+        Each photo, video and voice note belongs to a specific finding, with its location and time. A reviewer opening the report
+        sees the issue, the proof and the inspector&apos;s rating together, instead of matching file names to a spreadsheet.
+      </p>
+      <h3>Forms that follow your process</h3>
+      <p>
+        Use a pre-built template for a safety, quality or compliance audit, or build your own in the visual form builder with
+        conditional fields, required photos and sign-off steps. Templates can be reused across projects, so every site is
+        inspected the same way.
+      </p>
+      <h3>Assets that identify themselves</h3>
+      <p>
+        Scan a QR code or barcode to open the right asset record, check its history and log the new finding against it. Geo-tagged
+        findings show where on a site each issue sits, which helps a second inspector return to the exact spot.
+      </p>
+
+      <div className="my-12 rounded-xl border border-slate-200 bg-slate-50 p-6">
+        <p className="text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Illustrative example</p>
+        <h2 className="!mt-0">A Worked Example: A Pre-Handover Walk</h2>
+        <p>
+          This scenario shows how the product is designed to be used. It is not a customer case study and contains no customer
+          results.
+        </p>
+        <ol className="list-decimal pl-6 space-y-3 marker:text-indigo-600 marker:font-bold">
+          <li>
+            <strong>Before the walk:</strong> The site manager opens the handover checklist template, assigns it to an inspector
+            and attaches the floor plan.
+          </li>
+          <li>
+            <strong>During the walk:</strong> The inspector works room by room with no signal in the basement. Each finding gets a
+            photo, a short voice note and a severity rating. The AI flags a likely crack in one photo for review.
+          </li>
+          <li>
+            <strong>After the walk:</strong> The phone reconnects and syncs. The supervisor reviews the flagged items, confirms
+            the real defects and assigns each one to a trade.
+          </li>
+          <li>
+            <strong>At sign-off:</strong> The inspector signs on the device and the signed PDF report is exported for the client.
+          </li>
+        </ol>
+        <p>
+          See what the output looks like in our{' '}
+          <Link href="/sample-inspection-reports" className="text-indigo-600 underline">
+            sample inspection reports
+          </Link>
+          , or build your own checklist with the{' '}
+          <Link href="/visual-form-builder" className="text-indigo-600 underline">
+            visual form builder
+          </Link>
+          .
+        </p>
+      </div>
+
+      <section className="my-12 rounded-2xl bg-slate-50 border border-slate-200 p-8">
+        <h2 className="!mt-0">Where Field Inspection Fits Across a Project</h2>
+        <p>
+          The same capture workflow can support different checkpoints, but the checklist should reflect the task. Before work starts, a pre-construction walk can record existing conditions. During delivery, quality and safety inspections capture observations and evidence. At handover, a punch-list walk records remaining items for review and closeout.
+        </p>
+        <p>
+          For facility teams, recurring inspections can be organized around assets and service history. For infrastructure and utility crews, offline capture matters when work takes place in tunnels, remote corridors or other locations where connection is unreliable. For insurance or property inspections, images and notes need to remain associated with the right location and report.
+        </p>
+        <p>
+          In each case, define the inspection purpose, required evidence, reviewer and next action before creating the form. This keeps the digital process aligned with the team's actual inspection criteria rather than adding fields that do not help a decision.
+        </p>
+        <p>
+          Explore the workflows for <a href="/industries/construction" className="text-indigo-700 underline">construction</a>, <a href="/industries/facility-management" className="text-indigo-700 underline">facility management</a> and <a href="/industries/insurance" className="text-indigo-700 underline">insurance inspections</a>.
+        </p>
+      </section>
+
       <ComparisonTable
         title="SpaceCapture vs Paper Field Inspections"
         features={[
@@ -277,6 +364,30 @@ export default function Page() {
       </div>
 
       <FaqSection items={faqs} />
+
+      <div className="mt-12 rounded-xl border border-slate-200 p-6">
+        <h2 className="!mt-0">Related Pages</h2>
+        <ul className="space-y-2">
+          <li>
+            <Link href="/offline-field-inspection-app" className="text-indigo-600 underline">
+              Offline field inspection app
+            </Link>{' '}
+            for sites with no signal
+          </li>
+          <li>
+            <Link href="/ai-defect-detection" className="text-indigo-600 underline">
+              AI defect detection
+            </Link>{' '}
+            for flagging issues in site photos
+          </li>
+          <li>
+            <Link href="/construction-inspection-software" className="text-indigo-600 underline">
+              Construction inspection software
+            </Link>{' '}
+            for QA/QC checklists
+          </li>
+        </ul>
+      </div>
 
       <StructuredData
         data={{
