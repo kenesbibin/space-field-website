@@ -2,7 +2,13 @@
 @plugin "@tailwindcss/typography";
 
 :root {
-  --navbar-height: 72px;
+  --navbar-height: 92px;
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --navbar-height: 124px;
+  }
 }
 
 /* Removed @media (prefers-color-scheme: dark) block to disable dark mode */

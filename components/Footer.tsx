@@ -188,7 +188,10 @@ export default function Footer() {
               <FooterLink href="/trust">Trust Center</FooterLink>
               <FooterLink href="/trust/hallucination-free">Hallucination-Free AI</FooterLink>
               <FooterLink href="/pricing">Pricing</FooterLink>
+              <FooterLink href="/help">Help & Documentation</FooterLink>
               <FooterLink href="/faq">Help & FAQ</FooterLink>
+              <FooterLink href="/resources/spacecapture-for-academia">SpaceCapture for Academia</FooterLink>
+              <FooterLink href="/resources/articles">Technical Articles</FooterLink>
               <FooterLink href="/sample-inspection-reports">Sample Inspection Reports</FooterLink>
               <FooterLink href="/blog/reduce-rework-ai-case-study">Case Study: Reduce Rework</FooterLink>
               <FooterLink href="/compare/raken">SpaceCapture vs Raken</FooterLink>

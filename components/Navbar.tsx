@@ -159,6 +159,12 @@ const productsMenuItems: {
   ],
   "AI Intelligence": [
     {
+      name: "Artificial Intelligence",
+      href: "/features/artificial-intelligence",
+      icon: BrainIcon,
+      description: "Edge computer vision, GraphRAG, and field AI.",
+    },
+    {
       name: "AI Detection Analysis",
       href: "/ai-detection",
       icon: BrainIcon,
@@ -370,6 +376,14 @@ const navGroups = [
           { name: 'Inspection Templates', href: '/resources/templates', icon: Layout, description: 'Explore forms and workflow templates.' },
           { name: 'Videos', href: '/videos', icon: Camera, description: 'Product and workflow videos.' },
           { name: 'ISO 9001 Guide', href: '/resources/iso-9001-guide', icon: ShieldCheck, description: 'Prepare digital evidence for quality reviews.' },
+        ],
+      },
+      {
+        heading: 'Documentation & Research',
+        items: [
+          { name: 'Help & Documentation', href: '/help', icon: FileText, description: 'Setup guides, API reference, and tutorials.' },
+          { name: 'SpaceCapture for Academia', href: '/resources/spacecapture-for-academia', icon: BrainIcon, description: 'Free student access, educator toolkits, and research.' },
+          { name: 'Technical Articles', href: '/resources/articles', icon: FileText, description: 'Research papers, guides, and field AI case studies.' },
         ],
       },
     ],

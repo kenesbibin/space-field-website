@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import CallToAction from "@/components/CallToAction";
-import { BookOpen, FileText, Calculator, ArrowRight, ShieldCheck, TrendingUp, Newspaper } from "lucide-react";
+import { BookOpen, FileText, Calculator, ArrowRight, ShieldCheck, TrendingUp, Newspaper, GraduationCap } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Resources & Field Operations Guides",
@@ -61,6 +61,30 @@ const ResourcesPage = () => {
       description: "Calculate the hidden ROI of switching from paper/manual forms to AI-driven automated inspection.",
       icon: <Calculator className="w-6 h-6 text-indigo-600" />,
       link: "/tools/switching-calculator",
+      color: "bg-indigo-50 text-indigo-600",
+    },
+    {
+      category: "Academia",
+      title: "SpaceCapture for Academia",
+      description: "Free student access, educator toolkits, and research licensing for universities and labs.",
+      icon: <GraduationCap className="w-6 h-6 text-purple-600" />,
+      link: "/resources/spacecapture-for-academia",
+      color: "bg-purple-50 text-purple-600",
+    },
+    {
+      category: "Research",
+      title: "Technical Articles & Papers",
+      description: "Filterable library of Edge AI benchmarks, GraphRAG guides, and industry case studies.",
+      icon: <FileText className="w-6 h-6 text-blue-600" />,
+      link: "/resources/articles",
+      color: "bg-blue-50 text-blue-600",
+    },
+    {
+      category: "Documentation",
+      title: "Help & Documentation Center",
+      description: "Search setup guides, Edge AI references, API endpoints, and step-by-step tutorials.",
+      icon: <BookOpen className="w-6 h-6 text-indigo-600" />,
+      link: "/help",
       color: "bg-indigo-50 text-indigo-600",
     },
   ];

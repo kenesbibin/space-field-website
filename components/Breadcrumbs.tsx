@@ -30,8 +30,16 @@ export default function Breadcrumbs() {
     };
   }, [pathname]);
 
-  // Don't show breadcrumbs on the home page
-  if (pathname === "/") return null;
+  // Don't show breadcrumbs on the home page or dedicated feature/resource/help pages
+  if (
+    pathname === "/" ||
+    pathname.startsWith("/features/artificial-intelligence") ||
+    pathname.startsWith("/resources/spacecapture-for-academia") ||
+    pathname.startsWith("/resources/articles") ||
+    pathname.startsWith("/help")
+  ) {
+    return null;
+  }
 
   const pathSegments = pathname.split("/").filter((segment) => segment !== "");
 
@@ -99,7 +107,7 @@ export default function Breadcrumbs() {
                 <ChevronRight className="w-5 h-5 text-slate-300 mx-1 flex-shrink-0" />
                 {item.isLast ? (
                   <span
-                    className="text-base font-bold text-slate-800 tracking-wide px-2 py-1 bg-white/50 rounded-md border border-slate-100 shadow-sm breadcrumb-animate"
+                    className="text-base font-bold text-slate-800 tracking-wide px-1 py-1 breadcrumb-animate"
                     aria-current="page"
                   >
                     {item.label}
