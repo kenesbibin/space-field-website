@@ -46,20 +46,18 @@ const nextConfig: NextConfig = {
       },
     ];
   },
-  async rewrites() {
+  async redirects() {
     return [
       {
         source: '/blogs',
         destination: '/blog',
+        permanent: true,
       },
       {
         source: '/blogs/:path*',
         destination: '/blog/:path*',
+        permanent: true,
       },
-    ];
-  },
-  async redirects() {
-    return [
       {
         source: '/contact',
         destination: '/request-a-demo',

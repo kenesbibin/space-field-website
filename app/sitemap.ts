@@ -101,10 +101,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		.filter((route) => !EXCLUDED_SEGMENTS.some((seg) => route === `/${seg}` || route.startsWith(`/${seg}/`)))
 		.sort();
 
-	const lastModified = new Date().toISOString();
-
 	return allRoutes.map((route) => ({
 		url: `${BASE_URL}${route}`,
-		lastModified,
 	}));
 }

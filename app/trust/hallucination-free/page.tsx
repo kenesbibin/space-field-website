@@ -253,7 +253,7 @@ const TrustPage = () => {
 
                 <div className="mt-10 text-center">
                     <a
-                        href="/trust"
+                        href="/security"
                         className="inline-flex items-center gap-2 text-sm font-semibold text-slate-600 hover:text-slate-900 transition-colors"
                     >
                         <Search className="w-4 h-4" />

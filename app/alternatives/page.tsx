@@ -24,6 +24,11 @@ const ALTERNATIVES = [
     excerpt: 'Add autonomous field intelligence to your construction workflows.',
   },
   {
+    slug: 'jobsite',
+    title: 'JobSite',
+    excerpt: 'Compare construction management workflows for general contractors and field teams.',
+  },
+  {
     slug: 'fieldwire',
     title: 'Fieldwire',
     excerpt: 'Replace manual task tracking with computer-vision verified field reports.',

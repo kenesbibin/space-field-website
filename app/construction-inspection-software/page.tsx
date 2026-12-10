@@ -78,7 +78,7 @@ export default function Page() {
           <strong>Conduct Inspection:</strong> Field staff complete the forms on tablets or phones, attaching photos to verify compliance.
         </li>
         <li className="pl-2">
-          <strong>Automate Issues:</strong> Any 'Failed' item instantly triggers a corrective action request assigned to the responsible party.
+          <strong>Automate Issues:</strong> Any &apos;Failed&apos; item instantly triggers a corrective action request assigned to the responsible party.
         </li>
         <li className="pl-2">
           <strong>Track & Close:</strong> Monitor progress via the dashboard and approve fixes remotely based on uploaded photo evidence.
@@ -102,6 +102,16 @@ export default function Page() {
         <strong>SpaceCapture</strong> allows you to standardize inspection workflows across all your projects. 
         </p>
       </div>
+
+      <section className="mb-12 rounded-xl border border-slate-200 bg-slate-50 p-6">
+        <h2 className="text-xl font-bold text-slate-900">Construction site inspection workflows</h2>
+        <p className="mt-2 text-slate-700">
+          For daily safety walks, site-level hazard checks, and field-ready compliance reports, see our{' '}
+          <Link href="/construction-site-inspections" className="font-semibold text-indigo-700 underline">
+            construction site inspection software guide
+          </Link>.
+        </p>
+      </section>
 
       <FaqSection items={faqs} />
     </SeoLandingPage>

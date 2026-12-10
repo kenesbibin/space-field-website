@@ -36,13 +36,6 @@ export const BLOG_ARTICLES: BlogArticle[] = [
     date: 'Oct 12, 2024'
   },
   {
-    slug: 'reduce-rework-computer-vision',
-    title: 'Real-Time Progress Tracking vs. Traditional Daily Logs',
-    excerpt: 'Understand the difference between automated progress tracking and manual daily reporting workflows.',
-    category: 'Mobile App',
-    date: 'Nov 24, 2024'
-  },
-  {
     slug: 'reduce-rework-ai-case-study',
     title: 'How Vertex Builders Reduced Site Rework by 40% using AI Detection',
     excerpt: 'See the Before & After. Discover how real-time AI monitoring transformed a chaotic worksite into a model of efficiency.',

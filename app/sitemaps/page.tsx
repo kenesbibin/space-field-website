@@ -1,6 +1,5 @@
-"use client";
-
 import React from 'react';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { 
   Home, 
@@ -9,19 +8,21 @@ import {
   Settings, 
   BookOpen, 
   Users, 
-  FileText, 
-  ShieldCheck, 
-  HelpCircle,
   LayoutGrid,
   Zap,
-  Hammer,
-  Truck,
-  Factory,
-  Droplets,
-  Wifi,
-  Wrench,
-  Globe
 } from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: 'HTML Sitemap',
+  description: 'Browse SpaceCapture pages by topic, including product features, industries, resources, and comparisons.',
+  alternates: {
+    canonical: 'https://spacecapture.ai/sitemaps',
+  },
+  robots: {
+    index: false,
+    follow: true,
+  },
+};
 
 const SITEMAP_SECTIONS = [
   {
@@ -32,7 +33,7 @@ const SITEMAP_SECTIONS = [
       { label: "About Us", href: "/about-us" },
       { label: "Pricing", href: "/pricing" },
       { label: "Request a Demo", href: "/request-a-demo" },
-      { label: "Contact / Trust Center", href: "/trust" },
+      { label: "Security & Trust", href: "/security" },
     ]
   },
   {
@@ -54,6 +55,7 @@ const SITEMAP_SECTIONS = [
     title: "Industries",
     icon: Building2,
     links: [
+      { label: "All Industries", href: "/industries" },
       { label: "Construction", href: "/industries/construction" },
       { label: "Oil & Gas", href: "/industries/oil-and-gas" },
       { label: "Manufacturing", href: "/industries/manufacturing" },

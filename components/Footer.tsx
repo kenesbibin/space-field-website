@@ -162,6 +162,7 @@ export default function Footer() {
           <div>
             <h3 className="text-sm font-bold text-white uppercase tracking-wider mb-6">Industries</h3>
             <ul className="space-y-4">
+              <FooterLink href="/industries">All Industries</FooterLink>
               <FooterLink href="/industries/construction">Construction</FooterLink>
               <FooterLink href="/industries/oil-and-gas">Oil & Gas</FooterLink>
               <FooterLink href="/industries/facility-management">Facility Management</FooterLink>
@@ -185,7 +186,7 @@ export default function Footer() {
               <FooterLink href="/security">Security & Data Protection</FooterLink>
               <FooterLink href="/customers">Customers</FooterLink>
               <FooterLink href="/privacy-policy">Privacy Policy</FooterLink>
-              <FooterLink href="/trust">Trust Center</FooterLink>
+              <FooterLink href="/security">Trust Center</FooterLink>
               <FooterLink href="/trust/hallucination-free">Hallucination-Free AI</FooterLink>
               <FooterLink href="/pricing">Pricing</FooterLink>
               <FooterLink href="/help">Help & Documentation</FooterLink>
@@ -206,7 +207,7 @@ export default function Footer() {
               <FooterLink href="/tools/free-online-cad-viewer">Free Online CAD Viewer</FooterLink>
               <FooterLink href="/app-download" className="text-blue-400 font-bold">Free Field App</FooterLink>
               <FooterLink href="/request-a-demo" className="text-blue-400 font-bold">Request a Demo</FooterLink>
-              <FooterLink href="/blogs" className="text-purple-400 font-bold flex items-center gap-2">
+              <FooterLink href="/blog" className="text-purple-400 font-bold flex items-center gap-2">
                 Blogs <ArrowRight className="w-3 h-3" />
               </FooterLink>
               <FooterLink href="/videos" className="text-purple-400 font-bold flex items-center gap-2">

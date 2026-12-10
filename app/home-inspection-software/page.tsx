@@ -223,6 +223,13 @@ export default function Page() {
           or 50, SpaceCapture scales with your business.
         </p>
         <p className="mt-4">
+          For scheduling, dispatch, and reporting across a multi-inspector firm, see our{' '}
+          <a href="/inspection-services-company" className="text-indigo-600 underline">
+            inspection services company software
+          </a>{' '}
+          page.
+        </p>
+        <p className="mt-4">
           For inspectors who also work on new construction, see our{' '}
           <a href="/construction-inspection-software" className="text-indigo-600 underline">
             construction inspection software

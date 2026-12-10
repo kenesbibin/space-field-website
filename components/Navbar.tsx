@@ -37,12 +37,19 @@ import {
   BookOpenCheck,
   Scale,
 } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 import NextImage from "next/image";
 
 
 // --- Configuration Data ---
 const industriesItems = [
+  {
+    name: "All Industries",
+    href: "/industries",
+    icon: Building2,
+    description: "Browse field inspection workflows by industry.",
+  },
   {
     name: "Construction",
     href: "/industries/construction",
@@ -109,7 +116,7 @@ const productsMenuItems: {
   [key: string]: {
     name: string;
     href: string;
-    icon: any;
+    icon: LucideIcon;
     description: string;
   }[];
 } = {
