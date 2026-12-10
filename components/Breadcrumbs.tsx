@@ -34,8 +34,12 @@ export default function Breadcrumbs() {
   if (
     pathname === "/" ||
     pathname.startsWith("/features/artificial-intelligence") ||
+    pathname.startsWith("/features/omniverse-integration") ||
     pathname.startsWith("/resources/spacecapture-for-academia") ||
     pathname.startsWith("/resources/articles") ||
+    pathname.startsWith("/resources/educational-videos") ||
+    pathname.startsWith("/resources/training-events") ||
+    pathname.startsWith("/purchase") ||
     pathname.startsWith("/help")
   ) {
     return null;

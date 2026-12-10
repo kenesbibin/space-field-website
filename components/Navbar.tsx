@@ -36,6 +36,7 @@ import {
   MessageSquare,
   BookOpenCheck,
   Scale,
+  Layers,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
@@ -172,6 +173,12 @@ const productsMenuItems: {
       description: "Edge computer vision, GraphRAG, and field AI.",
     },
     {
+      name: "Omniverse & 3D Digital Twin",
+      href: "/features/omniverse-integration",
+      icon: Layers,
+      description: "OpenUSD 3D visualization and VR walkthroughs.",
+    },
+    {
       name: "AI Detection Analysis",
       href: "/ai-detection",
       icon: BrainIcon,
@@ -272,6 +279,12 @@ const productsMenuItems: {
       href: "/hosting",
       icon: Server,
       description: "Deploy on-premise or in the cloud.",
+    },
+    {
+      name: "Purchase & Licensing",
+      href: "/purchase",
+      icon: ShieldCheck,
+      description: "Starter, Enterprise, and Academia licensing options.",
     },
   ],
   "Who We Serve": [
@@ -391,6 +404,8 @@ const navGroups = [
           { name: 'Help & Documentation', href: '/help', icon: FileText, description: 'Setup guides, API reference, and tutorials.' },
           { name: 'SpaceCapture for Academia', href: '/resources/spacecapture-for-academia', icon: BrainIcon, description: 'Free student access, educator toolkits, and research.' },
           { name: 'Technical Articles', href: '/resources/articles', icon: FileText, description: 'Research papers, guides, and field AI case studies.' },
+          { name: 'Educational Videos', href: '/resources/educational-videos', icon: Camera, description: 'Video demos, how-to walkthroughs, and labs.' },
+          { name: 'Training & Events', href: '/resources/training-events', icon: FileText, description: 'Courses, live webinars, and team workshops.' },
         ],
       },
     ],

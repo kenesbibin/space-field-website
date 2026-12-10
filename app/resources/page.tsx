@@ -87,6 +87,22 @@ const ResourcesPage = () => {
       link: "/help",
       color: "bg-indigo-50 text-indigo-600",
     },
+    {
+      category: "Learning",
+      title: "Educational Videos & Labs",
+      description: "Watch AI defect detection demos, mobile walkthroughs, and hands-on interactive labs.",
+      icon: <ArrowRight className="w-6 h-6 text-purple-600" />,
+      link: "/resources/educational-videos",
+      color: "bg-purple-50 text-purple-600",
+    },
+    {
+      category: "Training",
+      title: "Training & Events",
+      description: "Instructor-led courses, live webinars, Edge AI workshops, and custom team onboarding.",
+      icon: <BookOpen className="w-6 h-6 text-blue-600" />,
+      link: "/resources/training-events",
+      color: "bg-blue-50 text-blue-600",
+    },
   ];
 
   return (

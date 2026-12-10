@@ -189,6 +189,7 @@ export default function Footer() {
               <FooterLink href="/security">Trust Center</FooterLink>
               <FooterLink href="/trust/hallucination-free">Hallucination-Free AI</FooterLink>
               <FooterLink href="/pricing">Pricing</FooterLink>
+              <FooterLink href="/purchase">Purchase & Licensing</FooterLink>
               <FooterLink href="/help">Help & Documentation</FooterLink>
               <FooterLink href="/faq">Help & FAQ</FooterLink>
               <FooterLink href="/resources/spacecapture-for-academia">SpaceCapture for Academia</FooterLink>
