@@ -2,6 +2,7 @@ import React from 'react';
 import type { Metadata } from 'next';
 import CallToActionSection from '@/components/CallToAction';
 import IntegrationsSection from '@/components/IntegrationSection';
+import IntegrationCapabilitiesSection from '@/components/IntegrationCapabilitiesSection';
 import StructuredData from '@/components/seo/StructuredData';
 import { getServiceSchema } from '@/components/seo/ServiceSchema';
 import {
@@ -44,6 +45,7 @@ export default function IntegrationsPage() {
   return (
     <main className="w-full overflow-x-hidden">
       <IntegrationsSection />
+      <IntegrationCapabilitiesSection />
       <CallToActionSection/>
 
       <StructuredData

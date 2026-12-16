@@ -80,6 +80,14 @@ const ResourcesPage = () => {
       color: "bg-blue-50 text-blue-600",
     },
     {
+      category: "Briefs",
+      title: "White Papers & Architecture Guides",
+      description: "Download technical briefs on Edge Computer Vision, VeritasGraph, and OpenUSD 3D twins.",
+      icon: <FileText className="w-6 h-6 text-purple-600" />,
+      link: "/resources/white-papers",
+      color: "bg-purple-50 text-purple-600",
+    },
+    {
       category: "Documentation",
       title: "Help & Documentation Center",
       description: "Search setup guides, Edge AI references, API endpoints, and step-by-step tutorials.",

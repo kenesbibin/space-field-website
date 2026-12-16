@@ -52,6 +52,12 @@ const industriesItems = [
     description: "Browse field inspection workflows by industry.",
   },
   {
+    name: "Markets Overview",
+    href: "/markets",
+    icon: Globe,
+    description: "Explore all market segments powered by SpaceCapture.",
+  },
+  {
     name: "Construction",
     href: "/industries/construction",
     icon: Hammer,
@@ -100,6 +106,48 @@ const industriesItems = [
     description: "Fleet and delivery operations.",
   },
   {
+    name: "Supply Chains",
+    href: "/supply-chains",
+    icon: Truck,
+    description: "Warehouse audits, material QA, and network twins.",
+  },
+  {
+    name: "Warehouse Operations",
+    href: "/warehouse-operations",
+    icon: Factory,
+    description: "Rack integrity, conveyors, MHE, and dock QA.",
+  },
+  {
+    name: "Public Safety & Workforce",
+    href: "/social-processes",
+    icon: Users,
+    description: "Venue safety, PPE compliance, and urban audits.",
+  },
+  {
+    name: "Defense & Aerospace",
+    href: "/defense",
+    icon: ShieldCheck,
+    description: "Air-gapped Edge AI, MRO, and depot readiness.",
+  },
+  {
+    name: "Mining & Metals",
+    href: "/mining",
+    icon: HardHat,
+    description: "Open-pit haulage, underground AI, and plant QA.",
+  },
+  {
+    name: "Airports, Stations & Malls",
+    href: "/airports-stations-shopping-malls",
+    icon: Building2,
+    description: "Terminal safety, transit stations, and retail QA.",
+  },
+  {
+    name: "Ports & Terminals",
+    href: "/ports",
+    icon: Truck,
+    description: "Quay cranes, container yards, and berth audits.",
+  },
+  {
     name: "Oil & Gas",
     href: "/industries/oil-and-gas",
     icon: Droplets,
@@ -145,6 +193,12 @@ const productsMenuItems: {
       href: "/engagement-flows",
       icon: GitBranch,
       description: "Automate workflows and processes.",
+    },
+    {
+      name: "Business Processes",
+      href: "/business-processes",
+      icon: Zap,
+      description: "Streamline approvals, dispatch, and field ops.",
     },
     {
       name: "Access Control",
@@ -255,6 +309,12 @@ const productsMenuItems: {
       description: 'Follow capture through to an attributed answer.',
     },
     {
+      name: 'Platform Timeline',
+      href: '/features/timeline',
+      icon: BookOpenCheck,
+      description: 'Evolution from mobile forms to Edge AI and 3D twins.',
+    },
+    {
       name: 'Construction & Inspection Glossary',
       href: '/glossary',
       icon: FileText,
@@ -273,6 +333,12 @@ const productsMenuItems: {
       href: "/integrations",
       icon: Plug,
       description: "Connect with your existing tools and systems.",
+    },
+    {
+      name: "Integration Capabilities",
+      href: "/features/integration-capabilities",
+      icon: GitBranch,
+      description: "ERP, REST APIs, GIS, BIM, and OpenUSD 3D sync.",
     },
     {
       name: "Flexible Hosting",
@@ -404,6 +470,7 @@ const navGroups = [
           { name: 'Help & Documentation', href: '/help', icon: FileText, description: 'Setup guides, API reference, and tutorials.' },
           { name: 'SpaceCapture for Academia', href: '/resources/spacecapture-for-academia', icon: BrainIcon, description: 'Free student access, educator toolkits, and research.' },
           { name: 'Technical Articles', href: '/resources/articles', icon: FileText, description: 'Research papers, guides, and field AI case studies.' },
+          { name: 'White Papers', href: '/resources/white-papers', icon: FileText, description: 'In-depth briefs on Edge AI, GraphRAG, and 3D twins.' },
           { name: 'Educational Videos', href: '/resources/educational-videos', icon: Camera, description: 'Video demos, how-to walkthroughs, and labs.' },
           { name: 'Training & Events', href: '/resources/training-events', icon: FileText, description: 'Courses, live webinars, and team workshops.' },
         ],
@@ -700,7 +767,7 @@ export default function Navbar() {
           }`}
       >
         <div className="container mx-auto max-w-[1400px] px-4">
-          <div className="flex items-center justify-between rounded-2xl lg:border-2 lg:border-gray-300 lg:p-2.5 bg-transparent gap-6">
+          <div className="relative flex items-center justify-between rounded-2xl lg:border-2 lg:border-gray-300 lg:p-2.5 bg-transparent gap-6">
             {/* Logo */}
             <div className="flex items-center">
               <Link
@@ -726,7 +793,6 @@ export default function Navbar() {
                 return (
                   <div
                     key={group.label}
-                    className="relative"
                     onMouseEnter={() => handleNavMouseEnter(group.label)}
                     onMouseLeave={handleNavMouseLeave}
                   >
@@ -743,7 +809,7 @@ export default function Navbar() {
 
                     {isOpen && (
                       <div
-                        className="absolute left-1/2 top-full z-50 mt-2 max-h-[75vh] w-[min(90vw,900px)] -translate-x-1/2 overflow-y-auto rounded-2xl border border-slate-100 bg-white p-6 shadow-2xl shadow-blue-500/10"
+                        className="absolute left-1/2 top-full z-50 mt-2 max-h-[75vh] w-[min(92vw,960px)] -translate-x-1/2 overflow-y-auto rounded-2xl border border-slate-100 bg-white p-6 shadow-2xl shadow-blue-500/10"
                         onMouseEnter={() => hoverTimeoutRef.current && clearTimeout(hoverTimeoutRef.current)}
                       >
                         <div className="grid gap-7 md:grid-cols-2 xl:grid-cols-3">

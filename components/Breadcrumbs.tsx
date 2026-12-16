@@ -35,11 +35,23 @@ export default function Breadcrumbs() {
     pathname === "/" ||
     pathname.startsWith("/features/artificial-intelligence") ||
     pathname.startsWith("/features/omniverse-integration") ||
+    pathname.startsWith("/features/timeline") ||
+    pathname.startsWith("/features/integration-capabilities") ||
     pathname.startsWith("/resources/spacecapture-for-academia") ||
     pathname.startsWith("/resources/articles") ||
     pathname.startsWith("/resources/educational-videos") ||
     pathname.startsWith("/resources/training-events") ||
+    pathname.startsWith("/resources/white-papers") ||
     pathname.startsWith("/purchase") ||
+    pathname.startsWith("/markets") ||
+    pathname.startsWith("/supply-chains") ||
+    pathname.startsWith("/warehouse-operations") ||
+    pathname.startsWith("/social-processes") ||
+    pathname.startsWith("/defense") ||
+    pathname.startsWith("/mining") ||
+    pathname.startsWith("/airports-stations-shopping-malls") ||
+    pathname.startsWith("/ports") ||
+    pathname.startsWith("/business-processes") ||
     pathname.startsWith("/help")
   ) {
     return null;

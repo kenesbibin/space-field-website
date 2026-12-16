@@ -119,6 +119,7 @@ export default function Footer() {
                 <FooterLink href="/core-functions">Core Platform</FooterLink>
                 <FooterLink href="/visual-form-builder">Visual Form Builder</FooterLink>
                 <FooterLink href="/engagement-flows">Engagement Flows</FooterLink>
+                <FooterLink href="/business-processes">Business Processes</FooterLink>
                 <FooterLink href="/access-control">Access Control</FooterLink>
                 <FooterLink href="/reports">Deep Insights</FooterLink>
                 <FooterLink href="/integrations">Integrations</FooterLink>
@@ -163,6 +164,7 @@ export default function Footer() {
             <h3 className="text-sm font-bold text-white uppercase tracking-wider mb-6">Industries</h3>
             <ul className="space-y-4">
               <FooterLink href="/industries">All Industries</FooterLink>
+              <FooterLink href="/markets">Markets Overview</FooterLink>
               <FooterLink href="/industries/construction">Construction</FooterLink>
               <FooterLink href="/industries/oil-and-gas">Oil & Gas</FooterLink>
               <FooterLink href="/industries/facility-management">Facility Management</FooterLink>
@@ -173,6 +175,13 @@ export default function Footer() {
               <FooterLink href="/industries/utilities">Utilities</FooterLink>
               <FooterLink href="/industries/hvac">HVAC & Plumbing</FooterLink>
               <FooterLink href="/industries/logistics">Logistics</FooterLink>
+              <FooterLink href="/supply-chains">Supply Chains</FooterLink>
+              <FooterLink href="/warehouse-operations">Warehouse Operations</FooterLink>
+              <FooterLink href="/social-processes">Public Safety &amp; Workforce</FooterLink>
+              <FooterLink href="/defense">Defense &amp; Aerospace</FooterLink>
+              <FooterLink href="/mining">Mining &amp; Metals</FooterLink>
+              <FooterLink href="/airports-stations-shopping-malls">Airports, Stations &amp; Malls</FooterLink>
+              <FooterLink href="/ports">Ports &amp; Terminals</FooterLink>
             </ul>
           </div>
 
@@ -194,6 +203,7 @@ export default function Footer() {
               <FooterLink href="/faq">Help & FAQ</FooterLink>
               <FooterLink href="/resources/spacecapture-for-academia">SpaceCapture for Academia</FooterLink>
               <FooterLink href="/resources/articles">Technical Articles</FooterLink>
+              <FooterLink href="/resources/white-papers">White Papers</FooterLink>
               <FooterLink href="/sample-inspection-reports">Sample Inspection Reports</FooterLink>
               <FooterLink href="/blog/reduce-rework-ai-case-study">Case Study: Reduce Rework</FooterLink>
               <FooterLink href="/compare/raken">SpaceCapture vs Raken</FooterLink>
