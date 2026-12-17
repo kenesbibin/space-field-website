@@ -41,6 +41,7 @@ import {
 import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 import NextImage from "next/image";
+import { useLanguage, type SiteLanguage } from "@/components/TranslationProvider";
 
 
 // --- Configuration Data ---
@@ -652,10 +653,13 @@ export default function Navbar() {
   const [showEmailModal, setShowEmailModal] = useState(false);
   const [mobileEmailCopied, setMobileEmailCopied] = useState(false);
   const [phoneDropdownOpen, setPhoneDropdownOpen] = useState(false);
+  const [langDropdownOpen, setLangDropdownOpen] = useState(false);
   const [currentLocationIndex, setCurrentLocationIndex] = useState(0);
+  const { lang, setLang, isTranslating } = useLanguage();
 
   const dropdownRef = useRef<HTMLDivElement>(null);
   const phoneDropdownRef = useRef<HTMLDivElement>(null);
+  const langDropdownRef = useRef<HTMLDivElement>(null);
   const hoverTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
   useEffect(() => {
@@ -693,6 +697,12 @@ export default function Navbar() {
         !phoneDropdownRef.current.contains(event.target as Node)
       ) {
         setPhoneDropdownOpen(false);
+      }
+      if (
+        langDropdownRef.current &&
+        !langDropdownRef.current.contains(event.target as Node)
+      ) {
+        setLangDropdownOpen(false);
       }
     };
 
@@ -922,22 +932,105 @@ export default function Navbar() {
                 <div className="flex items-center gap-3">
                   {renderButton(SIGN_IN_URL, "Try for Free")}
                   {renderButton(DEMO_URL, "Request a Demo", false)}
+
+                  {/* AnyLogic-style Circular Language Switcher (EN / CN only) */}
+                  <div
+                    ref={langDropdownRef}
+                    translate="no"
+                    className="relative notranslate"
+                    onMouseEnter={() => setLangDropdownOpen(true)}
+                    onMouseLeave={() => setLangDropdownOpen(false)}
+                  >
+                    <button
+                      type="button"
+                      onClick={() => setLangDropdownOpen((prev) => !prev)}
+                      aria-label="Select language"
+                      aria-expanded={langDropdownOpen}
+                      title={
+                        lang === "en"
+                          ? "Switch language (EN / 中文)"
+                          : "切换语言 (EN / 中文)"
+                      }
+                      className={`h-10 w-10 rounded-full flex items-center justify-center text-xs font-bold tracking-wide transition-all cursor-pointer bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-sm hover:shadow-md ${
+                        isTranslating ? "animate-pulse" : ""
+                      }`}
+                    >
+                      {lang === "cn" ? "CN" : "EN"}
+                    </button>
+
+                    {langDropdownOpen && (
+                      <div className="absolute left-1/2 -translate-x-1/2 top-0 z-50 bg-white rounded-lg shadow-xl border border-slate-200 p-1.5 flex flex-col items-center gap-2">
+                        {(["en", "cn"] as SiteLanguage[]).map((code) => {
+                          const isActive = lang === code;
+                          const label =
+                            code === "cn" ? "中文 · Chinese" : "English";
+                          return (
+                            <div key={code} className="relative group">
+                              <span
+                                translate="no"
+                                className={`notranslate pointer-events-none absolute right-full mr-2.5 top-1/2 -translate-y-1/2 bg-slate-900 text-white text-xs font-medium px-3 py-1.5 rounded-lg shadow-lg whitespace-nowrap transition-opacity ${
+                                  code === "cn"
+                                    ? "opacity-100"
+                                    : "opacity-0 group-hover:opacity-100"
+                                }`}
+                              >
+                                {label}
+                              </span>
+                              <button
+                                type="button"
+                                translate="no"
+                                onClick={() => {
+                                  setLang(code);
+                                  setLangDropdownOpen(false);
+                                }}
+                                aria-label={
+                                  code === "en"
+                                    ? "Switch to English"
+                                    : "切换到简体中文"
+                                }
+                                className={`notranslate h-10 w-10 rounded-full flex items-center justify-center text-xs font-bold tracking-wide transition-all cursor-pointer ${
+                                  isActive
+                                    ? "bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-sm"
+                                    : "bg-white text-slate-800 border border-slate-700 hover:border-purple-600 hover:text-purple-600"
+                                }`}
+                              >
+                                {code.toUpperCase()}
+                              </button>
+                            </div>
+                          );
+                        })}
+                      </div>
+                    )}
+                  </div>
                 </div>
               </div>
 
-              {/* Mobile: Toggle Button */}
-              <button
-                className="rounded-lg border-2 border-gray-300 bg-white p-3 text-gray-700 transition-all hover:bg-gray-50 active:scale-95 cursor-pointer lg:hidden min-w-[44px] min-h-[44px] flex items-center justify-center"
-                onClick={() => setIsMenuOpen(!isMenuOpen)}
-                aria-label={isMenuOpen ? "Close menu" : "Open menu"}
-                aria-expanded={isMenuOpen}
-              >
-                {isMenuOpen ? (
-                  <X className="h-5 w-5" />
-                ) : (
-                  <Menu className="h-5 w-5" />
-                )}
-              </button>
+              {/* Mobile: Language Toggle + Hamburger Button */}
+              <div className="flex items-center gap-2 lg:hidden">
+                <button
+                  type="button"
+                  translate="no"
+                  onClick={() => setLang(lang === "en" ? "cn" : "en")}
+                  aria-label="Toggle language EN / CN"
+                  className={`notranslate h-10 w-10 rounded-full flex items-center justify-center text-xs font-bold tracking-wide transition-all cursor-pointer bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-sm ${
+                    isTranslating ? "animate-pulse" : ""
+                  }`}
+                >
+                  {lang === "cn" ? "CN" : "EN"}
+                </button>
+                <button
+                  className="rounded-lg border-2 border-gray-300 bg-white p-3 text-gray-700 transition-all hover:bg-gray-50 active:scale-95 cursor-pointer min-w-[44px] min-h-[44px] flex items-center justify-center"
+                  onClick={() => setIsMenuOpen(!isMenuOpen)}
+                  aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+                  aria-expanded={isMenuOpen}
+                >
+                  {isMenuOpen ? (
+                    <X className="h-5 w-5" />
+                  ) : (
+                    <Menu className="h-5 w-5" />
+                  )}
+                </button>
+              </div>
             </div>
           </div>
         </header>
