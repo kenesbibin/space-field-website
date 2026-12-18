@@ -10,8 +10,10 @@ import React, {
 } from "react";
 import { usePathname } from "next/navigation";
 import { ZH_DICTIONARY } from "@/lib/zh-dictionary";
+import { AR_DICTIONARY } from "@/lib/ar-dictionary";
 
-export type SiteLanguage = "en" | "cn";
+export type SiteLanguage = "en" | "cn" | "ar";
+type TranslatedLanguage = Exclude<SiteLanguage, "en">;
 
 interface TranslationContextValue {
   lang: SiteLanguage;
@@ -30,7 +32,22 @@ export function useLanguage() {
 }
 
 const STORAGE_LANG_KEY = "sc_lang";
-const STORAGE_CACHE_KEY = "sc_zh_cache_v2";
+const STORAGE_CACHE_KEYS: Record<TranslatedLanguage, string> = {
+  cn: "sc_zh_cache_v2",
+  ar: "sc_ar_cache_v3",
+};
+const DICTIONARIES: Record<TranslatedLanguage, Record<string, string>> = {
+  cn: ZH_DICTIONARY,
+  ar: AR_DICTIONARY,
+};
+const API_TARGETS: Record<TranslatedLanguage, string> = {
+  cn: "zh-CN",
+  ar: "ar",
+};
+const HTML_LANGS: Record<TranslatedLanguage, string> = {
+  cn: "zh-CN",
+  ar: "ar",
+};
 
 const SKIP_TAGS = new Set([
   "SCRIPT",
@@ -91,23 +108,34 @@ export default function TranslationProvider({
   const originalAttrMap = useRef<
     WeakMap<Element, { placeholder?: string; title?: string }>
   >(new WeakMap());
-  const clientCache = useRef<Record<string, string>>({});
+  const clientCaches = useRef<Record<TranslatedLanguage, Record<string, string>>>({
+    cn: {},
+    ar: {},
+  });
   const isApplyingRef = useRef(false);
+  const isFetchingRef = useRef(false);
+  const queuedPassRef = useRef(false);
   const langRef = useRef<SiteLanguage>("en");
   const debounceTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const translateFnRef = useRef<((targetLang: TranslatedLanguage) => Promise<void>) | null>(null);
 
-  // Hydrate saved language & translation cache
+  // Hydrate saved language & translation caches
   useEffect(() => {
     try {
-      const savedCache = localStorage.getItem(STORAGE_CACHE_KEY);
-      if (savedCache) {
-        clientCache.current = JSON.parse(savedCache) as Record<string, string>;
-      }
+      (["cn", "ar"] as TranslatedLanguage[]).forEach((code) => {
+        const saved = localStorage.getItem(STORAGE_CACHE_KEYS[code]);
+        if (saved) {
+          clientCaches.current[code] = JSON.parse(saved) as Record<
+            string,
+            string
+          >;
+        }
+      });
       const savedLang = localStorage.getItem(STORAGE_LANG_KEY);
-      if (savedLang === "cn") {
-        langRef.current = "cn";
+      if (savedLang === "cn" || savedLang === "ar") {
+        langRef.current = savedLang;
         queueMicrotask(() => {
-          setLangState("cn");
+          setLangState(savedLang);
         });
       }
     } catch {
@@ -115,16 +143,18 @@ export default function TranslationProvider({
     }
   }, []);
 
-  const persistCache = useCallback(() => {
+  const persistCache = useCallback((targetLang: TranslatedLanguage) => {
     try {
-      const entries = Object.entries(clientCache.current);
-      // Keep cache bounded to ~2500 entries
+      const entries = Object.entries(clientCaches.current[targetLang]);
+      // Keep cache bounded to ~2500 entries per language
       if (entries.length > 2500) {
-        clientCache.current = Object.fromEntries(entries.slice(-2000));
+        clientCaches.current[targetLang] = Object.fromEntries(
+          entries.slice(-2000)
+        );
       }
       localStorage.setItem(
-        STORAGE_CACHE_KEY,
-        JSON.stringify(clientCache.current)
+        STORAGE_CACHE_KEYS[targetLang],
+        JSON.stringify(clientCaches.current[targetLang])
       );
     } catch {
       // Ignore quota errors
@@ -161,6 +191,7 @@ export default function TranslationProvider({
       });
 
       document.documentElement.lang = "en";
+      document.documentElement.dir = "ltr";
     } finally {
       setTimeout(() => {
         isApplyingRef.current = false;
@@ -168,10 +199,19 @@ export default function TranslationProvider({
     }
   }, []);
 
-  const translateDomToChinese = useCallback(async () => {
-    if (typeof document === "undefined" || langRef.current !== "cn") return;
+  const translateDomToLanguage = useCallback(
+    async (targetLang: TranslatedLanguage) => {
+      if (typeof document === "undefined" || langRef.current !== targetLang) {
+        return;
+      }
 
-    document.documentElement.lang = "zh-CN";
+      if (isFetchingRef.current) {
+        queuedPassRef.current = true;
+        return;
+      }
+
+      document.documentElement.lang = HTML_LANGS[targetLang];
+      document.documentElement.dir = targetLang === "ar" ? "rtl" : "ltr";
 
     const textNodes: { node: Text; orig: string; trimmed: string }[] = [];
     const attrTargets: {
@@ -227,8 +267,10 @@ export default function TranslationProvider({
 
     // Resolve from dictionary & cache first
     const missingSet = new Set<string>();
+    const dict = DICTIONARIES[targetLang];
+    const cache = clientCaches.current[targetLang];
     const lookup = (text: string): string | undefined =>
-      ZH_DICTIONARY[text] || clientCache.current[text];
+      dict[text] || cache[text];
 
     for (const item of textNodes) {
       if (!lookup(item.trimmed)) missingSet.add(item.trimmed);
@@ -263,28 +305,36 @@ export default function TranslationProvider({
     const missing = Array.from(missingSet);
     if (missing.length === 0) return;
 
+    isFetchingRef.current = true;
     setIsTranslating(true);
     try {
       const BATCH = 80;
       for (let i = 0; i < missing.length; i += BATCH) {
-        if (langRef.current !== "cn") break;
+        if (langRef.current !== targetLang) break;
         const chunk = missing.slice(i, i + BATCH);
         const res = await fetch("/api/translate", {
           method: "POST",
           headers: { "Content-Type": "application/json" },
-          body: JSON.stringify({ texts: chunk, target: "zh-CN" }),
+          body: JSON.stringify({
+            texts: chunk,
+            target: API_TARGETS[targetLang],
+          }),
         });
         if (!res.ok) continue;
         const data = (await res.json()) as {
           translations?: Record<string, string>;
         };
         if (data.translations) {
-          Object.assign(clientCache.current, data.translations);
+          for (const [k, v] of Object.entries(data.translations)) {
+            if (v && v !== k) {
+              clientCaches.current[targetLang][k] = v;
+            }
+          }
         }
       }
-      persistCache();
+      persistCache(targetLang);
 
-      if (langRef.current === "cn") {
+      if (langRef.current === targetLang) {
         isApplyingRef.current = true;
         try {
           for (const item of textNodes) {
@@ -311,9 +361,24 @@ export default function TranslationProvider({
     } catch {
       // Fail gracefully without breaking UI
     } finally {
+      isFetchingRef.current = false;
       setIsTranslating(false);
+      if (queuedPassRef.current && langRef.current === targetLang) {
+        queuedPassRef.current = false;
+        setTimeout(() => {
+          if (langRef.current === targetLang) {
+            void translateFnRef.current?.(targetLang);
+          }
+        }, 50);
+      } else {
+        queuedPassRef.current = false;
+      }
     }
   }, [persistCache]);
+
+  useEffect(() => {
+    translateFnRef.current = translateDomToLanguage;
+  }, [translateDomToLanguage]);
 
   const setLang = useCallback(
     (nextLang: SiteLanguage) => {
@@ -327,33 +392,36 @@ export default function TranslationProvider({
       if (nextLang === "en") {
         restoreEnglish();
       } else {
-        void translateDomToChinese();
+        void translateDomToLanguage(nextLang);
       }
     },
-    [restoreEnglish, translateDomToChinese]
+    [restoreEnglish, translateDomToLanguage]
   );
 
-  // Re-run translation on route navigation or when lang switches to CN
+  // Re-run translation on route navigation or when lang switches
   useEffect(() => {
-    if (lang === "cn") {
+    if (lang === "cn" || lang === "ar") {
+      const activeLang = lang;
       const timer = setTimeout(() => {
-        void translateDomToChinese();
+        void translateDomToLanguage(activeLang);
       }, 60);
       return () => clearTimeout(timer);
     } else {
       document.documentElement.lang = "en";
+      document.documentElement.dir = "ltr";
     }
-  }, [lang, pathname, translateDomToChinese]);
+  }, [lang, pathname, translateDomToLanguage]);
 
-  // Watch dynamic DOM updates (tabs, dropdowns, modals, accordions) while in CN
+  // Watch dynamic DOM updates (tabs, dropdowns, modals, accordions) while translated
   useEffect(() => {
-    if (lang !== "cn" || typeof MutationObserver === "undefined") return;
+    if (lang === "en" || typeof MutationObserver === "undefined") return;
 
     const observer = new MutationObserver(() => {
-      if (isApplyingRef.current || langRef.current !== "cn") return;
+      if (isApplyingRef.current || langRef.current === "en") return;
+      const activeLang = langRef.current;
       if (debounceTimerRef.current) clearTimeout(debounceTimerRef.current);
       debounceTimerRef.current = setTimeout(() => {
-        void translateDomToChinese();
+        void translateDomToLanguage(activeLang);
       }, 120);
     });
 
@@ -366,7 +434,7 @@ export default function TranslationProvider({
       observer.disconnect();
       if (debounceTimerRef.current) clearTimeout(debounceTimerRef.current);
     };
-  }, [lang, translateDomToChinese]);
+  }, [lang, translateDomToLanguage]);
 
   return (
     <TranslationContext.Provider value={{ lang, setLang, isTranslating }}>
