@@ -948,16 +948,18 @@ export default function Navbar() {
                       aria-expanded={langDropdownOpen}
                       title={
                         lang === "en"
-                          ? "Switch language (EN / 中文 / العربية)"
+                          ? "Switch language (EN / 中文 / العربية / Tiếng Việt)"
                           : lang === "cn"
-                            ? "切换语言 (EN / 中文 / العربية)"
-                            : "تغيير اللغة (EN / 中文 / العربية)"
+                            ? "切换语言 (EN / 中文 / العربية / Tiếng Việt)"
+                            : lang === "ar"
+                              ? "تغيير اللغة (EN / 中文 / العربية / Tiếng Việt)"
+                              : "Đổi ngôn ngữ (EN / 中文 / العربية / Tiếng Việt)"
                       }
                       className={`h-10 w-10 rounded-full flex items-center justify-center text-xs font-bold tracking-wide transition-all cursor-pointer bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-sm hover:shadow-md ${
                         isTranslating ? "animate-pulse" : ""
                       }`}
                     >
-                      {lang.toUpperCase()}
+                      {lang === "vi" ? "VN" : lang.toUpperCase()}
                     </button>
 
                     {langDropdownOpen && (
@@ -967,52 +969,60 @@ export default function Navbar() {
                           lang === "ar" ? "left-0" : "right-0"
                         } z-50`}
                       >
-                        <div className="bg-white rounded-xl shadow-xl border border-slate-200 p-1.5 flex flex-col gap-1.5 min-w-[180px]">
-                          {(["en", "cn", "ar"] as SiteLanguage[]).map((code) => {
-                            const isActive = lang === code;
-                            const label =
-                              code === "cn"
-                                ? "中文 · Chinese"
-                                : code === "ar"
-                                  ? "العربية · Arabic"
-                                  : "English";
-                            return (
-                              <button
-                                key={code}
-                                type="button"
-                                translate="no"
-                                onClick={() => {
-                                  setLang(code);
-                                  setLangDropdownOpen(false);
-                                }}
-                                aria-label={
-                                  code === "en"
-                                    ? "Switch to English"
-                                    : code === "cn"
-                                      ? "切换到简体中文"
-                                      : "التبديل إلى العربية"
-                                }
-                                className={`notranslate w-full flex items-center gap-2.5 px-2 py-1.5 rounded-lg text-left transition-all cursor-pointer ${
-                                  isActive
-                                    ? "bg-purple-50 text-purple-900 font-semibold"
-                                    : "text-slate-700 hover:bg-slate-50"
-                                }`}
-                              >
-                                <span
-                                  className={`h-8 w-8 rounded-full flex items-center justify-center text-xs font-bold tracking-wide shrink-0 ${
+                        <div className="bg-white rounded-xl shadow-xl border border-slate-200 p-1.5 flex flex-col gap-1.5 min-w-[200px]">
+                          {(["en", "cn", "ar", "vi"] as SiteLanguage[]).map(
+                            (code) => {
+                              const isActive = lang === code;
+                              const badge =
+                                code === "vi" ? "VN" : code.toUpperCase();
+                              const label =
+                                code === "cn"
+                                  ? "中文 · Chinese"
+                                  : code === "ar"
+                                    ? "العربية · Arabic"
+                                    : code === "vi"
+                                      ? "Tiếng Việt · Vietnamese"
+                                      : "English";
+                              return (
+                                <button
+                                  key={code}
+                                  type="button"
+                                  translate="no"
+                                  onClick={() => {
+                                    setLang(code);
+                                    setLangDropdownOpen(false);
+                                  }}
+                                  aria-label={
+                                    code === "en"
+                                      ? "Switch to English"
+                                      : code === "cn"
+                                        ? "切换到简体中文"
+                                        : code === "ar"
+                                          ? "التبديل إلى العربية"
+                                          : "Chuyển sang Tiếng Việt"
+                                  }
+                                  className={`notranslate w-full flex items-center gap-2.5 px-2 py-1.5 rounded-lg text-left transition-all cursor-pointer ${
                                     isActive
-                                      ? "bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-sm"
-                                      : "bg-white text-slate-800 border border-slate-600"
+                                      ? "bg-purple-50 text-purple-900 font-semibold"
+                                      : "text-slate-700 hover:bg-slate-50"
                                   }`}
                                 >
-                                  {code.toUpperCase()}
-                                </span>
-                                <span className="text-xs font-medium whitespace-nowrap">
-                                  {label}
-                                </span>
-                              </button>
-                            );
-                          })}
+                                  <span
+                                    className={`h-8 w-8 rounded-full flex items-center justify-center text-xs font-bold tracking-wide shrink-0 ${
+                                      isActive
+                                        ? "bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-sm"
+                                        : "bg-white text-slate-800 border border-slate-600"
+                                    }`}
+                                  >
+                                    {badge}
+                                  </span>
+                                  <span className="text-xs font-medium whitespace-nowrap">
+                                    {label}
+                                  </span>
+                                </button>
+                              );
+                            }
+                          )}
                         </div>
                       </div>
                     )}
@@ -1027,15 +1037,21 @@ export default function Navbar() {
                   translate="no"
                   onClick={() =>
                     setLang(
-                      lang === "en" ? "cn" : lang === "cn" ? "ar" : "en"
+                      lang === "en"
+                        ? "cn"
+                        : lang === "cn"
+                          ? "ar"
+                          : lang === "ar"
+                            ? "vi"
+                            : "en"
                     )
                   }
-                  aria-label="Toggle language EN / CN / AR"
+                  aria-label="Toggle language EN / CN / AR / VN"
                   className={`notranslate h-10 w-10 rounded-full flex items-center justify-center text-xs font-bold tracking-wide transition-all cursor-pointer bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-sm ${
                     isTranslating ? "animate-pulse" : ""
                   }`}
                 >
-                  {lang.toUpperCase()}
+                  {lang === "vi" ? "VN" : lang.toUpperCase()}
                 </button>
                 <button
                   className="rounded-lg border-2 border-gray-300 bg-white p-3 text-gray-700 transition-all hover:bg-gray-50 active:scale-95 cursor-pointer min-w-[44px] min-h-[44px] flex items-center justify-center"

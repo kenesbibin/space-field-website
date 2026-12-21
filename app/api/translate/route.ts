@@ -11,6 +11,12 @@ function normalizeTerms(text: string, target: string): string {
       .replace(/منظمة العفو الدولية/g, "AI")
       .replace(/VeritasGraph\s*خرقة/gi, "VeritasGraph RAG");
   }
+  if (target === "vi") {
+    return text
+      .replace(/Chụp không gian/gi, "SpaceCapture")
+      .replace(/Thu thập không gian/gi, "SpaceCapture")
+      .replace(/VeritasGraph\s*giẻ rách/gi, "VeritasGraph RAG");
+  }
   return text
     .replace(/太空捕捉/g, "SpaceCapture")
     .replace(/Veritas[Gg]raph\s*抹布/g, "VeritasGraph RAG")

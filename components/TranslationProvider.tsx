@@ -11,8 +11,9 @@ import React, {
 import { usePathname } from "next/navigation";
 import { ZH_DICTIONARY } from "@/lib/zh-dictionary";
 import { AR_DICTIONARY } from "@/lib/ar-dictionary";
+import { VI_DICTIONARY } from "@/lib/vi-dictionary";
 
-export type SiteLanguage = "en" | "cn" | "ar";
+export type SiteLanguage = "en" | "cn" | "ar" | "vi";
 type TranslatedLanguage = Exclude<SiteLanguage, "en">;
 
 interface TranslationContextValue {
@@ -35,18 +36,22 @@ const STORAGE_LANG_KEY = "sc_lang";
 const STORAGE_CACHE_KEYS: Record<TranslatedLanguage, string> = {
   cn: "sc_zh_cache_v2",
   ar: "sc_ar_cache_v3",
+  vi: "sc_vi_cache_v1",
 };
 const DICTIONARIES: Record<TranslatedLanguage, Record<string, string>> = {
   cn: ZH_DICTIONARY,
   ar: AR_DICTIONARY,
+  vi: VI_DICTIONARY,
 };
 const API_TARGETS: Record<TranslatedLanguage, string> = {
   cn: "zh-CN",
   ar: "ar",
+  vi: "vi",
 };
 const HTML_LANGS: Record<TranslatedLanguage, string> = {
   cn: "zh-CN",
   ar: "ar",
+  vi: "vi",
 };
 
 const SKIP_TAGS = new Set([
@@ -111,6 +116,7 @@ export default function TranslationProvider({
   const clientCaches = useRef<Record<TranslatedLanguage, Record<string, string>>>({
     cn: {},
     ar: {},
+    vi: {},
   });
   const isApplyingRef = useRef(false);
   const isFetchingRef = useRef(false);
@@ -122,7 +128,7 @@ export default function TranslationProvider({
   // Hydrate saved language & translation caches
   useEffect(() => {
     try {
-      (["cn", "ar"] as TranslatedLanguage[]).forEach((code) => {
+      (["cn", "ar", "vi"] as TranslatedLanguage[]).forEach((code) => {
         const saved = localStorage.getItem(STORAGE_CACHE_KEYS[code]);
         if (saved) {
           clientCaches.current[code] = JSON.parse(saved) as Record<
@@ -132,7 +138,7 @@ export default function TranslationProvider({
         }
       });
       const savedLang = localStorage.getItem(STORAGE_LANG_KEY);
-      if (savedLang === "cn" || savedLang === "ar") {
+      if (savedLang === "cn" || savedLang === "ar" || savedLang === "vi") {
         langRef.current = savedLang;
         queueMicrotask(() => {
           setLangState(savedLang);
@@ -400,7 +406,7 @@ export default function TranslationProvider({
 
   // Re-run translation on route navigation or when lang switches
   useEffect(() => {
-    if (lang === "cn" || lang === "ar") {
+    if (lang !== "en") {
       const activeLang = lang;
       const timer = setTimeout(() => {
         void translateDomToLanguage(activeLang);
